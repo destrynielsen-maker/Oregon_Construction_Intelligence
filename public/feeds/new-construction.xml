@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-7649-01</guid>
+      <title>[Eugene] 8.55 KWDC roof mounted Array W/Battery storage &amp; NEW 200AMP service disconnect.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7649-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-7649-01
+Issued: 2026-11-30
+Address: 530 MAR LP, Eugene, OR
+Contractor: ADVANCED ENERGY SYSTEM
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|25-8085-01</guid>
       <title>[Eugene] Construction of new single family dwelling.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-8085-01&amp;pdf=False</link>
@@ -3962,20 +3976,6 @@ Contractor: Lennar Northwest LLC
 Valuation: 487987.93
 Units: </description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-1312-01</guid>
-      <title>[Eugene] 3-Story triplex with shared access. 1510 High St Unit A-C (increasing east to west).</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-1312-01&amp;pdf=False</link>
-      <description>Category: MULTIFAMILY
-Score: 58
-Permit: 26-1312-01
-Issued: 2026-10-08
-Address: 1510 HIGH ST UNIT A, Eugene, OR
-Contractor: RAVI32 LLC
-Valuation: 1517590.96
-Units: </description>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
