@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:31:23+00:00",
+  "generated_at": "2026-11-30T00:49:47+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -920,18 +920,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 40000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "RG BROS GENERAL CONSTRUCTION L",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 25000.5,
       "jurisdictions": [
         "Eugene"
       ],
