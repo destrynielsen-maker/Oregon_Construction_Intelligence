@@ -5,6 +5,26 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606221</guid>
+      <title>[Bend] New stick-built single-family dwelling.
+***COB Water*** SN
+***No Conditions*** SN
+***No Active SIMPs*** SN
+***Grading/Stormwater marked on Checklist, route to Engineering*** SN
+***Per site plan, impervious surface 5,000+, route to Engineering*** SN
+*Driveway over 150' added Fire Review* -MP</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 28
+Permit: PRNC202606221
+Issued: 2026-11-30
+Address: 1697 NW WILD RYE CIR, BEND, OR 97703
+Contractor: PACWEST DEVELOPMENT
+Valuation: 913413.98
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-7649-01</guid>
       <title>[Eugene] 8.55 KWDC roof mounted Array W/Battery storage &amp; NEW 200AMP service disconnect.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7649-01&amp;pdf=False</link>
@@ -3956,24 +3976,6 @@ Issued: 2026-10-09
 Address: 61076 NE GIVE PL, BEND, OR 97701
 Contractor: Hayden Homes
 Valuation: 296662.27
-Units: </description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603623</guid>
-      <title>[Bend] Bachelor View HS 21 (WHC) Leverich Farmhouse_ GL_ Combo Building Permit 
-
-Using first house in subdivision to bypass waiting for 
-*sprinklers required* 
-*HB2306 pre-plat 2*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603623
-Issued: 2026-10-09
-Address: 19273 SW CLOUD CHASER PL, BEND, OR 97702
-Contractor: Lennar Northwest LLC
-Valuation: 487987.93
 Units: </description>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:43:41+00:00",
+  "generated_at": "2026-12-01T18:40:08+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -444,6 +444,18 @@
         "Eugene"
       ],
       "top_score": 53
+    },
+    {
+      "contractor": "PACWEST DEVELOPMENT",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 913413.98,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 28
     },
     {
       "contractor": "RUNDLE CONSTRUCTION & DEVELOP",
