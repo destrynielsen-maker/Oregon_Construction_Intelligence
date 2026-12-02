@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
+      <title>[Eugene] Construction of R-4, Condition 2 residential care facility with 16 sleeping units.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2112-01&amp;pdf=False</link>
+      <description>Category: COMMERCIAL
+Score: 48
+Permit: 25-2112-01
+Issued: 2026-12-01
+Address: 5060 W PORT ST, Eugene, OR
+Contractor: DORMAN CONSTRUCTION
+Valuation: 1721164.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606221</guid>
       <title>[Bend] New stick-built single-family dwelling.
 ***COB Water*** SN
@@ -3958,26 +3972,6 @@ Contractor:
 Valuation: 363187.53
 Units: 1</description>
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605504</guid>
-      <title>[Bend] New construction, single family home.  Parkside place lot 50
-***Avion Water*** SN 
-***Fill Lot*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN
-***Grading marked on Checklist, route to Engineering*** SN
-***Impervious Coverage 50+%*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605504
-Issued: 2026-10-09
-Address: 61076 NE GIVE PL, BEND, OR 97701
-Contractor: Hayden Homes
-Valuation: 296662.27
-Units: </description>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

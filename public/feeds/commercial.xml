@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
+      <title>[Eugene] Construction of R-4, Condition 2 residential care facility with 16 sleeping units.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2112-01&amp;pdf=False</link>
+      <description>Category: COMMERCIAL
+Score: 48
+Permit: 25-2112-01
+Issued: 2026-12-01
+Address: 5060 W PORT ST, Eugene, OR
+Contractor: DORMAN CONSTRUCTION
+Valuation: 1721164.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-050493-000-00-co</guid>
       <title>[Portland] PSU DORM - BIKE HUB - New 757 sf bike hub structure to serve new residence hall *** w/26-007138-CO &amp; 26-050504-MT ***</title>
       <link>https://www.portlandmaps.com/detail/permit/5273510_did/</link>
@@ -3746,20 +3760,6 @@ Issued: 2025-05-19
 Address: 4928 NE 11TH AVE, PORTLAND, OR
 Contractor: 
 Valuation: 60000.0
-Units: </description>
-      <pubDate>Mon, 19 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-011077-000-00-co</guid>
-      <title>[Portland] PDOX PS: CONSTRUCT NEW PATIO DECK, IN GROUND HOT TUB, FIRE PIT, FREESTANDING SAUNA STRUCTURE, OUTDOOR SHOWER, AND PREFAB GREENHOUSE&lt;120 SF. W 25-011084-CO.***Cesspool decommission required, call inspection #842 prior to concrete placement***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5124612_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-011077-000-00-CO
-Issued: 2025-05-19
-Address: 4928 NE 11TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 160000.0
 Units: </description>
       <pubDate>Mon, 19 May 2025 00:00:00 +0000</pubDate>
     </item>
