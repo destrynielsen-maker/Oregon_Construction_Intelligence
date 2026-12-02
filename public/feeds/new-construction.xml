@@ -33,6 +33,59 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606685</guid>
+      <title>[Bend] PT421- TBD NE Terra Pl- single family dwelling
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606685
+Issued: 2026-12-01
+Address: 3132 NE TERRA PL, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 484397.95
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606472</guid>
+      <title>[Bend] New construction of a 2-story SFD w/ 3-car garage
+***Lot 45***
+***FILL LOT***
+**Avion Water District**SF
+**No conditions**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606472
+Issued: 2026-12-01
+Address: 21275 SE ROSENGARTH DR, BEND, OR 97702
+Contractor: 44 North Homes
+Valuation: 401013.91
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605974</guid>
+      <title>[Bend] Acadia Pointe HS 114_ Ashland Farmhouse _ GL_ Combo Building Permit 
+
+
+*CoB water--meter needed*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202605974
+Issued: 2026-12-01
+Address: 63139 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 433491.84
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606221</guid>
       <title>[Bend] New stick-built single-family dwelling.
 ***COB Water*** SN
@@ -3920,58 +3973,6 @@ Contractor:
 Valuation: 48045.0
 Units: </description>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-020844-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF NEW SINGLE FAMILY DWELLING WITH A DETACHED ADU.  ON SHARED LOT/ 2 STORY/ NO GARAGE/ SLOPED LOT/ PT MT*/ TRUSSES/   *ADDED ELECTRICAL*
-W/ 26-020844/63-RS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5242678_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-020844-000-00-RS
-Issued: 2026-10-13
-Address: SE CRYSTAL SPRINGS BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 133065.0
-Units: 1</description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202508465</guid>
-      <title>[Bend] Two sets of duplexes/townhomes will be built on this lot and later divided into four separate lots/townhomes. **Middle Housing Land Division (PLLD20250332).
-Other duplex permit PRNC202506726
-
-***PRNC202506727 - ***Plans reviewed under this permit***
-      PRNC202508465 (clone)
-
-***COB Water (meter added)*** SN
-***Demo Permit Condition*** SN
-***No Active SIMPs*** SN
-***Needs Addressing*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202508465
-Issued: 2026-10-12
-Address: 1113 NE 5TH ST, BEND, OR 97701
-Contractor: Spring River Builders, LLC
-Valuation: 360363.68
-Units: </description>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008702-000-00-co</guid>
-      <title>[Portland] CAMERON CARE MLK - new 2-story building will be a 4,200 sf and contain a 16-bed residential treatment facility.**w. 26-008706-MT</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230015_did/</link>
-      <description>Category: COMMERCIAL
-Score: 35
-Permit: 2026-008702-000-00-CO
-Issued: 2026-10-12
-Address: 4841 NE M L KING BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 851072.0
-Units: </description>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

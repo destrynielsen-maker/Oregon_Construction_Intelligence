@@ -19,6 +19,59 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606685</guid>
+      <title>[Bend] PT421- TBD NE Terra Pl- single family dwelling
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606685
+Issued: 2026-12-01
+Address: 3132 NE TERRA PL, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 484397.95
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606472</guid>
+      <title>[Bend] New construction of a 2-story SFD w/ 3-car garage
+***Lot 45***
+***FILL LOT***
+**Avion Water District**SF
+**No conditions**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606472
+Issued: 2026-12-01
+Address: 21275 SE ROSENGARTH DR, BEND, OR 97702
+Contractor: 44 North Homes
+Valuation: 401013.91
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605974</guid>
+      <title>[Bend] Acadia Pointe HS 114_ Ashland Farmhouse _ GL_ Combo Building Permit 
+
+
+*CoB water--meter needed*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202605974
+Issued: 2026-12-01
+Address: 63139 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 433491.84
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606221</guid>
       <title>[Bend] New stick-built single-family dwelling.
 ***COB Water*** SN
@@ -3914,54 +3967,6 @@ Issued: 2026-08-24
 Address: 2392 WILSON DR, Eugene, OR
 Contractor: NEIL KELLY COMPANY
 Valuation: 40000.0
-Units: </description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603983</guid>
-      <title>[Bend] PT416 - 3156 NE Terra Pl - Single Family Dwelling
-***Avion Water*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603983
-Issued: 2026-08-24
-Address: 3156 NE TERRA PL, BEND, OR 97701
-Contractor: PAHLISCH HOMES
-Valuation: 307887.98
-Units: </description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202507526</guid>
-      <title>[Bend] New single family home Sky Vista lot 41
-***COB Water*** SN
-***No Conditions*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202507526
-Issued: 2026-08-24
-Address: 21246 BEALL DR, BEND, OR 97701
-Contractor: STONE BRIDGE HOMES NW LLC
-Valuation: 444507.1
-Units: </description>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|gresham|bldr-26-02076</guid>
-      <title>[Gresham] Butler Creek Subdivision- Clearwater Homes</title>
-      <link>https://greshamor-energovweb.tylerhost.net/apps/SelfService/#/permit/a4873058-455a-4931-86e2-d08510232e27</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BLDR-26-02076
-Issued: 2026-08-24
-Address: 3675 SW RODLUN RD GRESHAM OR 97080
-Contractor: 
-Valuation: 
 Units: </description>
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
     </item>

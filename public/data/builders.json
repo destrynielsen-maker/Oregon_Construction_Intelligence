@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T12:43:43+00:00",
+  "generated_at": "2026-12-02T18:41:46+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 21,
-      "single_family": 15,
+      "permits_90d": 22,
+      "single_family": 16,
       "multifamily": 6,
       "commercial": 0,
-      "combined_valuation": 8674778.67,
+      "combined_valuation": 9159176.620000001,
       "jurisdictions": [
         "Bend"
       ],
@@ -15,11 +15,11 @@
     },
     {
       "contractor": "Lennar Northwest LLC",
-      "permits_90d": 14,
-      "single_family": 13,
+      "permits_90d": 15,
+      "single_family": 14,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 5427960.25,
+      "combined_valuation": 5861452.09,
       "jurisdictions": [
         "Bend"
       ],
@@ -296,6 +296,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 861285.45,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 23
+    },
+    {
+      "contractor": "44 North Homes",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 827020.84,
       "jurisdictions": [
         "Bend"
       ],
@@ -732,18 +744,6 @@
         "Beaverton"
       ],
       "top_score": 20
-    },
-    {
-      "contractor": "44 North Homes",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 426006.93,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 23
     },
     {
       "contractor": "THE RECLAIMED HOME LLC DBA NW",
