@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-6708-01</guid>
+      <title>[Eugene] New workshop accessory structure</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6708-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-6708-01
+Issued: 2026-12-01
+Address: 255 KNAPP LN, Eugene, OR
+Contractor: STONEWOOD CONSTRUCTION
+Valuation: 53160.0
+Units: </description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606221</guid>
       <title>[Bend] New stick-built single-family dwelling.
 ***COB Water*** SN
@@ -3950,20 +3964,6 @@ Contractor:
 Valuation: 
 Units: </description>
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-1864-01</guid>
-      <title>[Eugene] New single family dwelling</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-1864-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-1864-01
-Issued: 2026-08-21
-Address: 1223 E 30TH AVE, Eugene, OR
-Contractor: HARVEY &amp; PRICE CO
-Valuation: 357457.62
-Units: </description>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

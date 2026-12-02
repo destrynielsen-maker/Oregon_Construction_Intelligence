@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:59:43+00:00",
+  "generated_at": "2026-12-02T06:49:47+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -838,6 +838,18 @@
       "combined_valuation": 86383.45,
       "jurisdictions": [
         "Bend"
+      ],
+      "top_score": 23
+    },
+    {
+      "contractor": "STONEWOOD CONSTRUCTION",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 53160.0,
+      "jurisdictions": [
+        "Eugene"
       ],
       "top_score": 23
     },
