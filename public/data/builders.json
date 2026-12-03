@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T18:41:46+00:00",
+  "generated_at": "2026-12-03T01:01:42+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 22,
-      "single_family": 16,
+      "permits_90d": 21,
+      "single_family": 15,
       "multifamily": 6,
       "commercial": 0,
-      "combined_valuation": 9159176.620000001,
+      "combined_valuation": 8585693.43,
       "jurisdictions": [
         "Bend"
       ],
@@ -26,18 +26,6 @@
       "top_score": 48
     },
     {
-      "contractor": "BEND-REDMOND HABITAT FOR HUMANITY contractor",
-      "permits_90d": 13,
-      "single_family": 0,
-      "multifamily": 13,
-      "commercial": 0,
-      "combined_valuation": 5764376.42,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 53
-    },
-    {
       "contractor": "Lennar Northwest, LLC",
       "permits_90d": 10,
       "single_family": 8,
@@ -50,28 +38,16 @@
       "top_score": 48
     },
     {
-      "contractor": "STONE BRIDGE HOMES NW LLC",
-      "permits_90d": 7,
-      "single_family": 7,
-      "multifamily": 0,
+      "contractor": "BEND-REDMOND HABITAT FOR HUMANITY contractor",
+      "permits_90d": 9,
+      "single_family": 0,
+      "multifamily": 9,
       "commercial": 0,
-      "combined_valuation": 3593036.98,
+      "combined_valuation": 3867135.3,
       "jurisdictions": [
         "Bend"
       ],
-      "top_score": 28
-    },
-    {
-      "contractor": "DR Horton, Inc",
-      "permits_90d": 7,
-      "single_family": 3,
-      "multifamily": 4,
-      "commercial": 0,
-      "combined_valuation": 2211031.98,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
+      "top_score": 53
     },
     {
       "contractor": "Hallie Development Comopany",
@@ -86,16 +62,16 @@
       "top_score": 23
     },
     {
-      "contractor": "D.R. HORTON",
-      "permits_90d": 7,
-      "single_family": 1,
-      "multifamily": 6,
+      "contractor": "STONE BRIDGE HOMES NW LLC",
+      "permits_90d": 6,
+      "single_family": 6,
+      "multifamily": 0,
       "commercial": 0,
-      "combined_valuation": 1984405.03,
+      "combined_valuation": 3046860.12,
       "jurisdictions": [
         "Bend"
       ],
-      "top_score": 48
+      "top_score": 28
     },
     {
       "contractor": "CHRISTIANSEN'S CONTRACTING",
@@ -182,6 +158,18 @@
       "top_score": 48
     },
     {
+      "contractor": "DR Horton, Inc",
+      "permits_90d": 4,
+      "single_family": 3,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 1401795.95,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
+    },
+    {
       "contractor": "Heritage Homes of Molalla",
       "permits_90d": 3,
       "single_family": 3,
@@ -228,6 +216,18 @@
         "Bend"
       ],
       "top_score": 23
+    },
+    {
+      "contractor": "D.R. HORTON",
+      "permits_90d": 3,
+      "single_family": 1,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 908063.1599999999,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "CS CONSTRUCTION",
@@ -778,18 +778,6 @@
       "combined_valuation": 351734.31,
       "jurisdictions": [
         "Bend"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "HELIKSON HOMES LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 245228.0,
-      "jurisdictions": [
-        "Eugene"
       ],
       "top_score": 23
     },
