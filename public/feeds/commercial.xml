@@ -5,6 +5,21 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202607235</guid>
+      <title>[Bend] This permit is for 155 engineered carports with full foundation systems and all electrical, solar and landscaping changes.
+Tech: Julie O. ****This is a permit to capture all of the carports. It is my understanding there will be solar panels on top of the carports, so this will be the rough-ins only for that. The panel systems will be a separate permit.**** [joconnor @ 10/30/2026 9:41 AM]</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202607235
+Issued: 2026-12-02
+Address: 20067 SE EASTON PL, BEND, OR 97702
+Contractor: 
+Valuation: 423500.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
       <title>[Eugene] Construction of R-4, Condition 2 residential care facility with 16 sleeping units.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2112-01&amp;pdf=False</link>
@@ -3748,20 +3763,6 @@ Contractor:
 Valuation: 42000.0
 Units: </description>
       <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-011084-000-00-co</guid>
-      <title>[Portland] PDOX PS: CONSTRUCT AN EGRESS WALKWAY AND FREESTANDING STORAGE STRUCTURE FOR OUTDOOR DECK. W 25-011077-CO.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5124619_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-011084-000-00-CO
-Issued: 2025-05-19
-Address: 4928 NE 11TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 60000.0
-Units: </description>
-      <pubDate>Mon, 19 May 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

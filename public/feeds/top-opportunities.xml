@@ -5,6 +5,21 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202607235</guid>
+      <title>[Bend] This permit is for 155 engineered carports with full foundation systems and all electrical, solar and landscaping changes.
+Tech: Julie O. ****This is a permit to capture all of the carports. It is my understanding there will be solar panels on top of the carports, so this will be the rough-ins only for that. The panel systems will be a separate permit.**** [joconnor @ 10/30/2026 9:41 AM]</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202607235
+Issued: 2026-12-02
+Address: 20067 SE EASTON PL, BEND, OR 97702
+Contractor: 
+Valuation: 423500.0
+Units: </description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
       <title>[Eugene] Construction of R-4, Condition 2 residential care facility with 16 sleeping units.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2112-01&amp;pdf=False</link>
@@ -3962,20 +3977,6 @@ Issued: 2026-09-04
 Address: 10335 SE YUKON ST, PORTLAND, OR
 Contractor: 
 Valuation: 154550.0
-Units: 1</description>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-077007-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - (BUILDING A) NEW 5 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5193251_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-077007-000-00-RS
-Issued: 2026-09-04
-Address: 10335 SE YUKON ST, PORTLAND, OR
-Contractor: 
-Valuation: 151845.0
 Units: 1</description>
       <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
     </item>
