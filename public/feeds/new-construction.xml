@@ -5,6 +5,25 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202605697</guid>
+      <title>[Bend] New SFR
+**Lot 57**
+**FILL LOT**
+**No active SIMP**
+**CoB water**
+*Stormwater marked on checklist, route to engineering**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 18
+Permit: PRNC202605697
+Issued: 2026-12-03
+Address: 61226 SW GROTTO PL, BEND, OR 97702
+Contractor: 
+Valuation: 492863.25
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202607235</guid>
       <title>[Bend] This permit is for 155 engineered carports with full foundation systems and all electrical, solar and landscaping changes.
 Tech: Julie O. ****This is a permit to capture all of the carports. It is my understanding there will be solar panels on top of the carports, so this will be the rough-ins only for that. The panel systems will be a separate permit.**** [joconnor @ 10/30/2026 9:41 AM]</title>
@@ -3956,20 +3975,6 @@ Contractor:
 Valuation: 394501.29
 Units: 1</description>
       <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|25-2877-01</guid>
-      <title>[Eugene] Construction of new warehouse and office building</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2877-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 25-2877-01
-Issued: 2026-10-13
-Address: 29854 CECIL AVE, Eugene, OR
-Contractor: BINEHAM CONSTRUCTION
-Valuation: 489995.0
-Units: </description>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

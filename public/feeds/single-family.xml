@@ -5,6 +5,25 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202605697</guid>
+      <title>[Bend] New SFR
+**Lot 57**
+**FILL LOT**
+**No active SIMP**
+**CoB water**
+*Stormwater marked on checklist, route to engineering**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 18
+Permit: PRNC202605697
+Issued: 2026-12-03
+Address: 61226 SW GROTTO PL, BEND, OR 97702
+Contractor: 
+Valuation: 492863.25
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-054033-000-00-rs</guid>
       <title>[Portland] SINGLE PDF - NEW SINGLE FAMILY RESIDENCE ON LOT 15 OF PR 26-038713 / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX * MT, AND PT PERMITS SEPARATE**DFS FOR ROOF TRUSSES***ADDED ELECTRICAL***</title>
       <link>https://www.portlandmaps.com/detail/permit/5277185_did/</link>
@@ -3953,20 +3972,6 @@ Issued: 2026-08-25
 Address: 60927 SE APOLLO PL, BEND, OR 97702
 Contractor: PAHLISCH HOMES
 Valuation: 379650.9
-Units: </description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|beaverton|r2026-01592</guid>
-      <title>[Beaverton] LOLICH FARMS SCHOLLS HEIGHTS LOT 109</title>
-      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: R2026-01592
-Issued: 2026-08-25
-Address: 12760 SW DOUBLETOP DR BEAVERTON OR 97007
-Contractor: South Cooper Mountain Owner LLC
-Valuation: 323890.56
 Units: </description>
       <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
     </item>
