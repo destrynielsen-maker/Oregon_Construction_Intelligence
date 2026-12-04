@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|portland|2026-054033-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - NEW SINGLE FAMILY RESIDENCE ON LOT 15 OF PR 26-038713 / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX * MT, AND PT PERMITS SEPARATE**DFS FOR ROOF TRUSSES***ADDED ELECTRICAL***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5277185_did/</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 2026-054033-000-00-RS
+Issued: 2026-12-02
+Address: N POLK AVE, PORTLAND, OR
+Contractor: 
+Valuation: 234728.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-052035-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - NEW SINGLE FAMILY RESIDENCE ON LOT 16 OF PR 26-038713 / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE**DFS FOR ROOF TRUSSES</title>
+      <link>https://www.portlandmaps.com/detail/permit/5275117_did/</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 2026-052035-000-00-RS
+Issued: 2026-12-02
+Address: N POLK AVE, PORTLAND, OR
+Contractor: 
+Valuation: 234728.0
+Units: 1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-6708-01</guid>
       <title>[Eugene] New workshop accessory structure</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6708-01&amp;pdf=False</link>
@@ -3940,34 +3968,6 @@ Address: 12760 SW DOUBLETOP DR BEAVERTON OR 97007
 Contractor: South Cooper Mountain Owner LLC
 Valuation: 323890.56
 Units: </description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-009041-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - MHLD: NEW 2 OF 2 (UNIT B) SINGLE FAMILY RESIDENCES ON SHARED LOT WITH AN EXISTING SFR (COTTAGE CLUSTER). LOT TO BE DIVIDED UNDER FUTURE MHLD / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE w/26-009040-RS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230367_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-009041-000-00-RS
-Issued: 2026-08-25
-Address: 8019 N ST JOHNS AVE, PORTLAND, OR
-Contractor: 
-Valuation: 216020.0
-Units: 1</description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-009040-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - MHLD: NEW 1 OF 2 (UNIT A) SINGLE FAMILY RESIDENCES ON SHARED LOT WITH AN EXISTING SFR (COTTAGE CLUSTER). LOT TO BE DIVIDED UNDER FUTURE MHLD / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE w/26-009041-RS Septic Decommissioning Required.  Call for Inspection 842.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230366_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-009040-000-00-RS
-Issued: 2026-08-25
-Address: 8019 N ST JOHNS AVE, PORTLAND, OR
-Contractor: 
-Valuation: 216020.0
-Units: 1</description>
       <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
