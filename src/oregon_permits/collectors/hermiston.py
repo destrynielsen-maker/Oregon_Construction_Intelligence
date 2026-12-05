@@ -23,6 +23,11 @@ class HermistonCollector:
     month_names = {n.casefold(): i for i, n in enumerate(calendar.month_name) if i}
     date_re = r"\d{1,2}/\d{1,2}/(?:\d{4}|\d{2})(?!\d)"
     number_re = re.compile(r"^407-\d{2}-\d{6}-DWL$", re.I)
+    structural_number_re = re.compile(r"^407-\d{2}-\d{6}-STR$", re.I)
+    non_primary_structural = re.compile(
+        r"\b(?:temporary|foundation only|accessory dwelling|ADU|remodel|renovation|"
+        r"tenant improvement|demolition|stand[- ]alone fire|detached accessory)\b", re.I
+    )
     permit_re = re.compile(r"^ *Permit:\s*([A-Z0-9-]+) *$", re.M | re.I)
 
     @staticmethod
@@ -123,19 +128,46 @@ class HermistonCollector:
                 if not issued or not month <= issued <= min(today, expected_end):
                     raise RuntimeError("Hermiston report contains a missing, out-of-month, or future issue date")
                 newest_source_date = max(newest_source_date or issued, issued)
-                if not self.number_re.fullmatch(number):
+                dwelling = self.number_re.fullmatch(number)
+                structural = self.structural_number_re.fullmatch(number)
+                if not dwelling and not structural:
                     continue
                 kind = re.search(r"Type of Work:[ \t]*(.*?)\s{2,}Category of Construction:[ \t]*(.*?)\s{2,}Sq Footage:", block, re.I)
                 if not kind:
-                    raise RuntimeError("Hermiston dwelling record lacks work-type or category fields")
-                if [v.strip().casefold() for v in kind.groups()] != ["new", "single family dwelling"]:
+                    raise RuntimeError("Hermiston building record lacks work-type or category fields")
+                work, use = (part.strip().casefold() for part in kind.groups())
+                if work != "new":
+                    continue
+                if dwelling and use == "single family dwelling":
+                    permit_type, building_use, report_kind = "Residential Structural - Dwelling", "Single Family Dwelling", "residential"
+                elif structural and use in {"multi-family", "multifamily"}:
+                    permit_type, building_use, report_kind = "Multifamily Structural", "Multi-family", "residential"
+                elif structural and use == "commercial":
+                    permit_type, building_use, report_kind = "Commercial Structural", "Commercial", "commercial"
+                else:
                     continue
                 address = re.search(r"Site Addr:[ \t]*(.*?)\s{2,}Valuation:", block, re.I)
                 desc = re.search(r"Work Desc:[ \t]*([^\n]+)", block, re.I)
                 if not address or not address[1].strip() or not desc:
-                    raise RuntimeError("Hermiston dwelling record lacks address or description")
-                # Do not confuse a primary dwelling with a detached or accessory-only permit.
-                if not re.search(r"\b(?:SFD|SFR|single[- ]family|single family dwelling|new home|new residence)\b", desc[1], re.I):
+                    raise RuntimeError("Hermiston building record lacks address or description")
+                description = desc[1].strip()
+                units = None
+                if dwelling:
+                    if not re.search(r"\b(?:SFD|SFR|single[- ]family|single family dwelling|new home|new residence)\b", description, re.I):
+                        continue
+                    units = 1
+                elif self.non_primary_structural.search(description):
+                    continue
+                elif building_use == "Multi-family":
+                    if not re.search(r"\b(?:multi[ -]?family|apartments?|condominiums?|townhomes?|duplex|triplex|fourplex)\b", description, re.I):
+                        continue
+                    reported_units = re.search(r"\b(\d+)\s*[- ]\s*(?:dwelling\s+)?units?\b", description, re.I)
+                    if reported_units:
+                        units = int(reported_units[1])
+                elif not (
+                    re.search(r"\b(?:new|construct(?:ion)?|build)\b", description, re.I)
+                    and re.search(r"\b(?:building|warehouse|office|retail|store|facility|shop)\b", description, re.I)
+                ):
                     continue
                 value = re.search(r"Valuation:[ \t]*\$([\d,.]+)", block, re.I)
                 # CCB is a license listing, not a confirmed role. Deliberately do not
@@ -143,15 +175,15 @@ class HermistonCollector:
                 ccb_listed = bool(re.search(r"^ *CCB\s+\d+\s*:", block, re.M | re.I))
                 found.append(Permit(
                     state="OR", jurisdiction=self.name, permit_number=number.upper(),
-                    issued_date=issued.isoformat(), permit_type="Residential Structural - Dwelling",
-                    building_use="Single Family Dwelling", address=address[1].strip(),
-                    project_name=desc[1].strip(), units=1,
+                    issued_date=issued.isoformat(), permit_type=permit_type,
+                    building_use=building_use, address=address[1].strip(),
+                    project_name=description, units=units,
                     valuation=float(value[1].replace(",", "")) if value else None,
                     status="Issued", source_name="City of Hermiston Building Department",
                     source_url=f"{url}#page={page_num}",
                     raw={
-                        "work_proposed": "New", "type_of_use": "Single Family Dwelling",
-                        "report_kind": "residential", "source_building_family_authoritative": True,
+                        "work_proposed": "New", "type_of_use": building_use,
+                        "report_kind": report_kind, "source_building_family_authoritative": True,
                         "source_new_construction_subtype": True, "source_issued_validated": True,
                         "ccb_entry_present": ccb_listed, "contractor_role": "unverified",
                         "report_sha256":hashlib.sha256(content).hexdigest(),
@@ -181,7 +213,7 @@ class HermistonCollector:
         return CollectionResult(
             self.name, list(existing.values()), self.source_url,
             f"Hermiston official monthly collection; {len(reports)} monthly issued structural PDF(s), "
-            f"latest permit of any type {freshest}; qualifying new primary single-family "
-            "dwelling permits only. Trade, alter/remodel, accessory, multifamily and "
-            "commercial records not ingested; CCB listings are not confirmed contractor roles.",
+            f"latest permit of any type {freshest}; qualifying new primary single-family, "
+            "multifamily and commercial building permits. Trade, alter/remodel, accessory and "
+            "temporary structures remain outside scope; CCB listings do not establish contractor roles.",
         )
