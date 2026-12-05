@@ -1,0 +1,76 @@
+name: Ontario official-issued source check (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/collectors/ontario.py'
+      - 'tests/test_ontario.py'
+      - '.github/workflows/ontario-source-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.head_ref == 'collector/ontario-official-issued' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run repository tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+      - name: Verify official issue date and isolated history preservation
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import json
+          import shutil
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+          from oregon_permits import pipeline
+          from oregon_permits.classify import classify_permit
+          from oregon_permits.collectors.ontario import OntarioCollector
+          from oregon_permits.storage import load_permits
+
+          collector = OntarioCollector()
+          observed = collector.collect()
+          controls = {p.permit_number: p for p in observed.permits}
+          official = controls['653-26-000270-STR']
+          assert official.issued_date == '2026-11-03'
+          assert official.raw['official_opened_date'] == '2026-10-15'
+          assert official.raw['issuing_agency_code'] == '653'
+          assert all(classify_permit(p).qualifies for p in observed.permits)
+          assert not {'653-26-000287-STR', '653-26-000321-STR', '653-26-000323-STR'} & controls.keys()
+          with TemporaryDirectory() as folder:
+              root = Path(folder)
+              shutil.copytree('data', root / 'data')
+              shutil.copytree('public', root / 'public')
+              history = root / 'data/permits.json'
+              before = load_permits(history)
+              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', return_value=observed):
+                  pipeline.run(root)
+                  after = load_permits(history)
+                  pipeline.run(root)
+                  replay = load_permits(history)
+              assert set(before) <= set(after)
+              assert all(permit.to_dict() == after[key].to_dict() for key, permit in before.items())
+              def source_facts(records):
+                  return {key: {field: value for field, value in permit.to_dict().items()
+                                if field != 'last_seen_at'} for key, permit in records.items()}
+              assert source_facts(after) == source_facts(replay)
+              assert official.key in after
+              assert replay[official.key].last_seen_at >= after[official.key].last_seen_at
+              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', side_effect=RuntimeError('controlled source failure')):
+                  pipeline.run(root)
+              assert source_facts(load_permits(history)) == source_facts(replay)
+              print(json.dumps({'source':observed.note, 'accepted':len(controls),
+                                'control':official.permit_number, 'official_issue':official.issued_date,
+                                'history_preserved':len(before), 'production_writes':0}))
