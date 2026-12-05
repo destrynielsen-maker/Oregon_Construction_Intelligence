@@ -21,6 +21,7 @@ EASTERN_ISSUERS = {
     "Ontario": "ontario",
     "La Grande": "la-grande",
     "Baker City": "baker-city",
+    "Pendleton": "pendleton",
 }
 FORMULA_PREFIXES = ("=", "+", "-", "@", "＝", "＋", "－", "＠")
 
@@ -71,7 +72,7 @@ def write_scout_exports(data: Path, public_rows: list[dict], generated_at: str) 
             continue
         csv_name = f"{stem}.csv"
         payload = {"generated_at": generated_at, "issuer": issuer, "permits": rows}
-        json_path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+        json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         content = _csv_bytes(SCOUT_FIELDS, rows)
         (data / csv_name).write_bytes(content)
         (data / f"{csv_name}.html").write_text(
