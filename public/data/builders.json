@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:43:20+00:00",
+  "generated_at": "2026-12-05T23:06:40+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -228,6 +228,19 @@
         "Bend"
       ],
       "top_score": 48
+    },
+    {
+      "contractor": "HAYDEN HOMES LLC",
+      "permits_90d": 3,
+      "single_family": 1,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 628979.2,
+      "jurisdictions": [
+        "Bend",
+        "Redmond"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "CS CONSTRUCTION",
@@ -531,6 +544,18 @@
       "top_score": 53
     },
     {
+      "contractor": "PAHLISCH SELECT INC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 696604.34,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 50
+    },
+    {
       "contractor": "Craftsman Homes by Design",
       "permits_90d": 1,
       "single_family": 0,
@@ -699,6 +724,18 @@
       "top_score": 23
     },
     {
+      "contractor": "44 NORTH HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 468386.82,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "PALMER HOMES",
       "permits_90d": 1,
       "single_family": 1,
@@ -711,6 +748,18 @@
       "top_score": 23
     },
     {
+      "contractor": "HERITAGE HOMES OF MOLALLA OREGON INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 459510.19,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "H & B Developers",
       "permits_90d": 1,
       "single_family": 0,
@@ -721,6 +770,18 @@
         "Bend"
       ],
       "top_score": 48
+    },
+    {
+      "contractor": "PARKER NORTHWEST BUILDERS INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 444620.76,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 20
     },
     {
       "contractor": "Holt Homes",
@@ -793,18 +854,6 @@
         "Bend"
       ],
       "top_score": 38
-    },
-    {
-      "contractor": "HAYDEN HOMES LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 234034.42,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 23
     },
     {
       "contractor": "EMERALD EXCAVATING",

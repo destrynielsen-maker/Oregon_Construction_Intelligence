@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
+      <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-21&amp;EndDate=2026-12-05&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 711-26-001988-DWL
+Issued: 2026-12-04
+Address: 1930 SW 22ND ST REDMOND, OR 97756
+Contractor: PAHLISCH SELECT INC
+Valuation: 696604.34
+Units: 2</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202604969</guid>
       <title>[Bend] Tenant: Parkside Multi Family - Bldg I
 Tech: Darcy
@@ -683,6 +697,34 @@ Contractor:
 Valuation: 160333.0
 Units: 1</description>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-001296-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) TOWNHOME 1058 SQ FT DWL W/461 SQFT GARAGE 32 SQFT PORCH/DECK (3 BED/2 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-06&amp;EndDate=2026-11-20&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-001296-DWL
+Issued: 2026-11-13
+Address: 2858 NW STERLING DR REDMOND, OR 97756
+Contractor: HAYDEN HOMES LLC
+Valuation: 220023.91
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-001250-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) TOWNHOME 800 SQ FT DWL W/461 SQFT GARAGE 40 SQFT PORCH/DECK (2 BED/2 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-06&amp;EndDate=2026-11-20&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-001250-DWL
+Issued: 2026-11-13
+Address: 2862 NW STERLING DR REDMOND, OR 97756
+Contractor: HAYDEN HOMES LLC
+Valuation: 174920.87
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202601170</guid>
@@ -4013,54 +4055,6 @@ Contractor:
 Valuation: 193497.0
 Units: 1</description>
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-014053-000-00-rs</guid>
-      <title>[Portland] ***13D SPRINKLERS REQUIRED PER FIRE***
-FULL PDOX MHLD NEW 2 OF 4 UNIT COTTAGE CLUSTER TO INCLUDE AN EXISTING HOUSE.  SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ROOF TRUSS DFS/  *SEE 26-002373-RS DEMO* *W/ 26-014048/53/55/57-RS W/ 26-014059-SD *ADDED ELECTRICAL AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5235603_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-014053-000-00-RS
-Issued: 2026-09-02
-Address: 5905 NE GOING ST, PORTLAND, OR
-Contractor: 
-Valuation: 193497.0
-Units: 1</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-014048-000-00-rs</guid>
-      <title>[Portland] ***13D SPRINKLERS REQUIRED PER FIRE***
-FULL PDOX MHLD NEW 1 OF 4 UNIT COTTAGE CLUSTER TO INCLUDE AN EXISTING HOUSE.  SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ROOF TRUSS DFS/ *SEE 26-002373-RS DEMO* *W/ 26-014048/53/55/57-RS W/ 26-014059-SD   *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5235598_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-014048-000-00-RS
-Issued: 2026-09-02
-Address: 5905 NE GOING ST, PORTLAND, OR
-Contractor: 
-Valuation: 193497.0
-Units: 1</description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202600955</guid>
-      <title>[Bend] Construction of new single family dwelling.
-*PRDE202600879 - Demolition permit*
-*PRNC202600972 - new duplex *
-**No expired permits**
-*COB water 1"*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 53
-Permit: PRNC202600955
-Issued: 2026-08-28
-Address: 139 NW ST HELENS PL, BEND, OR 97703
-Contractor: Craftsman Homes by Design
-Valuation: 614590.82
-Units: </description>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
