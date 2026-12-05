@@ -1,0 +1,80 @@
+name: La Grande and Baker City source checks (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/collectors/ontario.py'
+      - 'tests/test_oregon_epermitting_issuers.py'
+      - '.github/workflows/eastern-epermitting-source-acceptance.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.head_ref == 'collector/la-grande-baker-official-issued' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        issuer: [la-grande, baker-city]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Test shared permit workflow and issuer boundaries
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p test_ontario.py -v
+          python -m unittest discover -s tests -p test_oregon_epermitting_issuers.py -v
+      - name: Read and reconcile the official electronic permit window
+        env:
+          ISSUER: ${{ matrix.issuer }}
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import json
+          import os
+          import shutil
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+          from oregon_permits import pipeline
+          from oregon_permits.classify import classify_permit
+          from oregon_permits.collectors.ontario import BakerCityCollector, LaGrandeCollector
+          from oregon_permits.storage import load_permits
+
+          options = {
+              'la-grande': (LaGrandeCollector, '489-26-001058-STR', '2026-11-12'),
+              'baker-city': (BakerCityCollector, '124-26-000942-STR', '2026-11-18'),
+          }
+          cls, control, issued = options[os.environ['ISSUER']]
+          collector = cls()
+          observed = collector.collect()
+          entries = {permit.permit_number: permit for permit in observed.permits}
+          assert entries[control].issued_date == issued
+          assert all(permit.jurisdiction == collector.name and classify_permit(permit).qualifies
+                     for permit in entries.values())
+
+          with TemporaryDirectory() as folder:
+              root = Path(folder)
+              shutil.copytree('data', root / 'data')
+              shutil.copytree('public', root / 'public')
+              history = root / 'data/permits.json'
+              before = load_permits(history)
+              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(cls, 'collect', return_value=observed):
+                  pipeline.run(root)
+                  after = load_permits(history)
+                  pipeline.run(root)
+                  replay = load_permits(history)
+              assert set(before) <= set(after) == set(replay)
+              assert all(p.to_dict() == after[key].to_dict() for key, p in before.items())
+              assert entries[control].key in after
+              assert all(replay[key].issued_date == permit.issued_date for key, permit in after.items())
+              print(json.dumps({'source': observed.note, 'official_control': control, 'issue_date': issued,
+                                'accepted': len(entries), 'retained': len(before), 'production_writes': 0}))
