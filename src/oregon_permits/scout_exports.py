@@ -22,6 +22,7 @@ EASTERN_ISSUERS = {
     "La Grande": "la-grande",
     "Baker City": "baker-city",
     "Pendleton": "pendleton",
+    "Redmond": "redmond",
 }
 FORMULA_PREFIXES = ("=", "+", "-", "@", "＝", "＋", "－", "＠")
 

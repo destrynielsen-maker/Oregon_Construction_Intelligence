@@ -74,10 +74,11 @@ class ScoutExportTests(TestCase):
             self.permit("Portland", "west-01"),
             self.permit("Hermiston", "407-26-000609-STR", issued_date="2026-09-10"),
             self.permit("Pendleton", "673-26-000662-STR", issued_date="2026-11-09"),
+            self.permit("Redmond", "711-26-001988-DWL", issued_date="2026-12-04"),
         ]
         targets = {
             "hermiston": [rows[0], rows[7]], "malheur-county": [rows[1]], "ontario": [rows[2]],
-            "la-grande": [rows[3]], "baker-city": [rows[4]], "pendleton": [rows[8]],
+            "la-grande": [rows[3]], "baker-city": [rows[4]], "pendleton": [rows[8]], "redmond": [rows[9]],
         }
         with TemporaryDirectory() as temporary:
             public = Path(temporary)

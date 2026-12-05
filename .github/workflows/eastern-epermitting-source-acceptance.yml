@@ -1,4 +1,4 @@
-name: La Grande and Baker City source checks (no deployment)
+name: Redmond source checks (no deployment)
 on:
   pull_request:
     branches: [main]
@@ -10,14 +10,14 @@ permissions:
   contents: read
 jobs:
   source:
-    if: github.head_ref == 'collector/la-grande-baker-official-issued' && github.event.pull_request.head.repo.full_name == github.repository
+    if: github.head_ref == 'collector/redmond-issued' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
       fail-fast: false
       max-parallel: 1
       matrix:
-        issuer: [la-grande, baker-city]
+        issuer: [redmond]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,8 +30,8 @@ jobs:
         env:
           PYTHONPATH: src
         run: |
-          python -m unittest discover -s tests -p test_ontario.py -v
-          python -m unittest discover -s tests -p test_oregon_epermitting_issuers.py -v
+          python -m unittest discover -s tests -p test_scout_exports.py -v
+          python -m unittest discover -s tests -p test_redmond.py -v
       - name: Read and reconcile the official electronic permit window
         env:
           ISSUER: ${{ matrix.issuer }}
@@ -47,17 +47,20 @@ jobs:
           from oregon_permits import pipeline
           from oregon_permits.classify import classify_permit
           from oregon_permits.collectors.ontario import BakerCityCollector, LaGrandeCollector
+          from oregon_permits.collectors.redmond import RedmondCollector
           from oregon_permits.storage import load_permits
 
           options = {
               'la-grande': (LaGrandeCollector, '489-26-001058-STR', '2026-11-12'),
               'baker-city': (BakerCityCollector, '124-26-000942-STR', '2026-11-18'),
+              'redmond': (RedmondCollector, '711-26-001774-DWL', '2026-11-09'),
           }
           cls, control, issued = options[os.environ['ISSUER']]
           collector = cls()
           observed = collector.collect()
           entries = {permit.permit_number: permit for permit in observed.permits}
           assert entries[control].issued_date == issued
+          assert entries['711-26-001988-DWL'].issued_date == '2026-12-04'
           assert all(permit.jurisdiction == collector.name and classify_permit(permit).qualifies
                      for permit in entries.values())
 

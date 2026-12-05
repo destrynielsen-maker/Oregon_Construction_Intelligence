@@ -8,9 +8,10 @@ from .hermiston import HermistonCollector
 from .malheur import MalheurCollector
 from .ontario import BakerCityCollector, LaGrandeCollector, OntarioCollector
 from .pendleton import PendletonCollector
+from .redmond import RedmondCollector
 
 COLLECTORS = [
     PortlandCollector(), EugeneCollector(), BendCollector(), HillsboroCollector(),
     GreshamCollector(), BeavertonCollector(), HermistonCollector(), MalheurCollector(), OntarioCollector(),
-    LaGrandeCollector(), BakerCityCollector(), PendletonCollector(),
+    LaGrandeCollector(), BakerCityCollector(), PendletonCollector(), RedmondCollector(),
 ]
