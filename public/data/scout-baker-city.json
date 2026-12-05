@@ -1,1 +1,30 @@
-{"generated_at":"2026-12-05T22:18:25+00:00","issuer":"Baker City","permits":[{"key":"OR|baker city|124-26-000942-str","state":"OR","jurisdiction":"Baker City","permit_number":"124-26-000942-STR","issued_date":"2026-11-18","permit_type":"Commercial Structural","building_use":"Industrial","project_name":"Foundation and Shell only for 12000 sft potato chip processing, packaging, warehousing, and distribution facility","address":"225 SETTLERS LP RD, BAKER CITY OR 97814","units":null,"valuation":null,"contractor":null,"owner":null,"status":"Permit Issued","source_name":"Baker City/Baker County Building Department, Oregon ePermitting","source_url":"https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=000R4&agencyCode=BAKER_CITY&IsToShowInspection=","classification":"COMMERCIAL","qualifies":true,"score":30,"new_construction_confidence":"HIGH","first_seen_at":"2026-12-05T22:04:20+00:00","last_seen_at":"2026-12-05T22:18:25+00:00"}]}
+{
+  "generated_at": "2026-12-05T22:43:20+00:00",
+  "issuer": "Baker City",
+  "permits": [
+    {
+      "key": "OR|baker city|124-26-000942-str",
+      "state": "OR",
+      "jurisdiction": "Baker City",
+      "permit_number": "124-26-000942-STR",
+      "issued_date": "2026-11-18",
+      "permit_type": "Commercial Structural",
+      "building_use": "Industrial",
+      "project_name": "Foundation and Shell only for 12000 sft potato chip processing, packaging, warehousing, and distribution facility",
+      "address": "225 SETTLERS LP RD, BAKER CITY OR 97814",
+      "units": null,
+      "valuation": null,
+      "contractor": null,
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Baker City/Baker County Building Department, Oregon ePermitting",
+      "source_url": "https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=000R4&agencyCode=BAKER_CITY&IsToShowInspection=",
+      "classification": "COMMERCIAL",
+      "qualifies": true,
+      "score": 30,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-05T22:04:20+00:00",
+      "last_seen_at": "2026-12-05T22:43:20+00:00"
+    }
+  ]
+}
