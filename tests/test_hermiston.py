@@ -56,6 +56,22 @@ class HermistonTests(unittest.TestCase):
         self.assertTrue(row.raw["ccb_entry_present"])
         self.assertNotIn("DEMO COMPANY", str(row.to_dict()))
 
+    def test_new_primary_multifamily_and_commercial_only(self):
+        rows, _ = self.parse([
+            entry("407-26-000290-STR", use="Multi-family", desc="12 UNIT 3-STORY MULTI FAMILY COMPLEX"),
+            entry("407-26-000293-STR", use="Multi-family", desc="3 STORY 12 UNIT APARTMENT BUILDING"),
+            entry("407-26-000609-STR", use="Commercial", desc="New industrial warehouse building with 4 loading dock bays"),
+            entry("407-26-001077-STR", use="Commercial", desc="TEMPORARY SALES OFFICE- 180 DAYS"),
+            entry("407-26-000523-FIRE", use="Multi-family", desc="Stand Alone Fire Sprinkler System"),
+            entry("407-26-000901-STR", use="Commercial", work="Alteration", desc="New partitions in existing warehouse building"),
+        ])
+        self.assertEqual([row.permit_number for row in rows],
+                         ["407-26-000290-STR", "407-26-000293-STR", "407-26-000609-STR"])
+        self.assertEqual([row.units for row in rows], [12, 12, None])
+        self.assertEqual([classify_permit(row).classification for row in rows],
+                         ["MULTIFAMILY", "MULTIFAMILY", "COMMERCIAL"])
+        self.assertTrue(all(row.status == "Issued" and row.qualifies and row.contractor is None for row in rows))
+
     def test_future_issue_and_month_mismatch_fail_closed(self):
         with self.assertRaisesRegex(RuntimeError, "future issue date"):
             self.parse([entry("407-26-000100-DWL")], today=date(2026, 10, 25))

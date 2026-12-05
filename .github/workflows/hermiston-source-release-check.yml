@@ -12,7 +12,9 @@ permissions:
   contents: read
 jobs:
   source:
-    if: github.head_ref == 'independent/hermiston-production'
+    if: >-
+      github.head_ref == 'independent/hermiston-production' ||
+      (github.head_ref == 'collector/hermiston-primary-structural' && github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -46,6 +48,13 @@ jobs:
           assert observed.permits and all(classify_permit(p).qualifies for p in observed.permits)
           assert len({p.key for p in observed.permits})==len(observed.permits)
           assert len({p.raw['report_period_start'] for p in observed.permits})>=2
+          controls = {p.permit_number: p for p in observed.permits}
+          residences = {'407-26-000290-STR', '407-26-000293-STR'}
+          if '${{ github.head_ref }}' == 'collector/hermiston-primary-structural':
+              assert all(controls[number].issued_date == '2026-09-23' for number in residences)
+              assert sum(controls[number].units for number in residences) == 24
+              assert controls['407-26-000609-STR'].issued_date == '2026-09-10'
+              assert '407-26-001077-STR' not in controls
           print(json.dumps({'source_count':len(observed.permits),'latest_eligible':max(p.issued_date for p in observed.permits),'note':observed.note}))
           with TemporaryDirectory() as tmp:
               root=Path(tmp)
