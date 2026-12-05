@@ -62,8 +62,15 @@ jobs:
                   replay = load_permits(history)
               assert set(before) <= set(after)
               assert all(permit.to_dict() == after[key].to_dict() for key, permit in before.items())
-              assert {k:v.to_dict() for k,v in after.items()} == {k:v.to_dict() for k,v in replay.items()}
+              def source_facts(records):
+                  return {key: {field: value for field, value in permit.to_dict().items()
+                                if field != 'last_seen_at'} for key, permit in records.items()}
+              assert source_facts(after) == source_facts(replay)
               assert official.key in after
+              assert replay[official.key].last_seen_at >= after[official.key].last_seen_at
+              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', side_effect=RuntimeError('controlled source failure')):
+                  pipeline.run(root)
+              assert source_facts(load_permits(history)) == source_facts(replay)
               print(json.dumps({'source':observed.note, 'accepted':len(controls),
                                 'control':official.permit_number, 'official_issue':official.issued_date,
                                 'history_preserved':len(before), 'production_writes':0}))
