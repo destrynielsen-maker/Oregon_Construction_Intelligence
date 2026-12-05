@@ -23,6 +23,7 @@ EASTERN_ISSUERS = {
     "Baker City": "baker-city",
     "Pendleton": "pendleton",
     "Redmond": "redmond",
+    "Deschutes County": "deschutes-county",
 }
 FORMULA_PREFIXES = ("=", "+", "-", "@", "＝", "＋", "－", "＠")
 
