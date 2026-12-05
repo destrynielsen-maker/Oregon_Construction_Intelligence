@@ -5,6 +5,22 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202604969</guid>
+      <title>[Bend] Tenant: Parkside Multi Family - Bldg I
+Tech: Darcy
+New construction of a 3-story wood framed apartment building.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604969
+Issued: 2026-12-04
+Address: 21492 OCONNOR WAY, BEND, OR 97701
+Contractor: 
+Valuation: 901542.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-003861-000-00-rs</guid>
       <title>[Portland] FULL PDOX MHLD BATCH NEW 4 UNIT TOWNHOUSES UNIT 4 OF 4 ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARAGE FLAT LOT/ COMPLEX/ *ET PT MT SEPARATE*
 *SEE 25-030723-RS DEMO**W/ 26-003852/53/56/61-RS W/ 26-003865-SD</title>
@@ -3937,29 +3953,6 @@ Issued: 2026-09-09
 Address: 470 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
 Contractor: SPRING RIVER BUILDERS LLC
 Valuation: 
-Units: </description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202506727</guid>
-      <title>[Bend] Two sets of duplexes/townhomes will be built on this lot and later divided into four separate lots/townhomes. **Middle Housing Land Division (PLLD20250332).
-Other duplex permit PRNC202506726
-
-***PRNC202506727 Lot 3 - ***Plans reviewed under this permit***
-      PRNC202508465  Lot 4 (clone)
-
-***COB Water (meter added)*** SN
-***Demo Permit Condition*** SN
-***No Active SIMPs*** SN
-***Needs Addressing*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202506727
-Issued: 2026-09-09
-Address: 1123 NE 5TH ST, BEND, OR 97701
-Contractor: Spring River Builders, LLC
-Valuation: 360363.68
 Units: </description>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
     </item>

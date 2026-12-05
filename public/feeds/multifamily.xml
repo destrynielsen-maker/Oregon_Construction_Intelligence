@@ -5,6 +5,22 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202604969</guid>
+      <title>[Bend] Tenant: Parkside Multi Family - Bldg I
+Tech: Darcy
+New construction of a 3-story wood framed apartment building.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604969
+Issued: 2026-12-04
+Address: 21492 OCONNOR WAY, BEND, OR 97701
+Contractor: 
+Valuation: 901542.0
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-003861-000-00-rs</guid>
       <title>[Portland] FULL PDOX MHLD BATCH NEW 4 UNIT TOWNHOUSES UNIT 4 OF 4 ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARAGE FLAT LOT/ COMPLEX/ *ET PT MT SEPARATE*
 *SEE 25-030723-RS DEMO**W/ 26-003852/53/56/61-RS W/ 26-003865-SD</title>
@@ -4044,21 +4060,6 @@ Issued: 2026-08-26
 Address: 5721 SE WOODSTOCK BLVD, PORTLAND, OR
 Contractor: 
 Valuation: 186873.0
-Units: 1</description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-079144-000-00-rs</guid>
-      <title>[Portland] FULL PDOX NEW 4 OF 5 UNIT ATTACHED TOWN HOUSES ON SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEXE/  TRUSSES/ SEE 25-038447-RS DEMO*
-W/ 25-079134/37/42/44/45-RS W/ 25-079149-SD  *ADDED ELECTRICAL PLUMBIMG AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5195495_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-079144-000-00-RS
-Issued: 2026-08-26
-Address: 5721 SE WOODSTOCK BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 146629.0
 Units: 1</description>
       <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
     </item>

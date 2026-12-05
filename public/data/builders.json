@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T12:32:52+00:00",
+  "generated_at": "2026-12-05T18:31:25+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 21,
-      "single_family": 15,
+      "permits_90d": 22,
+      "single_family": 16,
       "multifamily": 6,
       "commercial": 0,
-      "combined_valuation": 8585693.43,
+      "combined_valuation": 8966092.3,
       "jurisdictions": [
         "Bend"
       ],
@@ -261,6 +261,19 @@
       "commercial": 0,
       "combined_valuation": 1212155.4100000001,
       "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 28
+    },
+    {
+      "contractor": "SIMPLICITY HOMES LLC",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1009175.74,
+      "jurisdictions": [
+        "Bend",
         "Eugene"
       ],
       "top_score": 28
@@ -708,18 +721,6 @@
         "Bend"
       ],
       "top_score": 48
-    },
-    {
-      "contractor": "SIMPLICITY HOMES LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 449946.01,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
     },
     {
       "contractor": "Holt Homes",

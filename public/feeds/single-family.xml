@@ -5,6 +5,44 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202605931</guid>
+      <title>[Bend] NEW CONSTRUCTION SINGLE-FAMILY RESIDENCE WITH ATTACHED GARAGE
+rte to engineering for wood village
+Avion water
+PRNC202605966 ADU
+PREL202605932 temp power
+no expireds chw</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 28
+Permit: PRNC202605931
+Issued: 2026-12-04
+Address: 20013 PINEWOOD RD, UNIT:1, BEND, OR 97702
+Contractor: SIMPLICITY HOMES LLC
+Valuation: 559229.73
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606336</guid>
+      <title>[Bend] PT420 - TBD NE Terra Pl - Single Family Dwelling 
+***Used lot 419 (PRNC202605564) for conditions)*** SN
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606336
+Issued: 2026-12-04
+Address: 3140 NE TERRA PL, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 380398.87
+Units: </description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202605697</guid>
       <title>[Bend] New SFR
 **Lot 57**
@@ -3943,37 +3981,6 @@ Contractor:
 Valuation: 173319.0
 Units: 1</description>
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-039873-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - UNIT 1 of 2 NEW DETACHED SINGLE FAMILY DWELLINGS ON SHARED LOT WITH EXISTING SFR TO REMAIN, 2-STORY, NO GARAGE, FLAT LOT, COMPLEX,  W/25-039886 RS  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5154596_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2025-039873-000-00-RS
-Issued: 2026-08-27
-Address: 4442 SE 28TH PL, PORTLAND, OR
-Contractor: 
-Valuation: 173319.0
-Units: 1</description>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603987</guid>
-      <title>[Bend] EST241 - 60927 SE Apollo Pl - Single Family Dwelling
-***Avion Water*** SN
-***No Conditions (see comments)*** SN
-***No relevant SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603987
-Issued: 2026-08-25
-Address: 60927 SE APOLLO PL, BEND, OR 97702
-Contractor: PAHLISCH HOMES
-Valuation: 379650.9
-Units: </description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
