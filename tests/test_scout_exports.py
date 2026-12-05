@@ -73,10 +73,11 @@ class ScoutExportTests(TestCase):
             self.permit("Ontario", "in-review", qualifies=False),
             self.permit("Portland", "west-01"),
             self.permit("Hermiston", "407-26-000609-STR", issued_date="2026-09-10"),
+            self.permit("Pendleton", "673-26-000662-STR", issued_date="2026-11-09"),
         ]
         targets = {
             "hermiston": [rows[0], rows[7]], "malheur-county": [rows[1]], "ontario": [rows[2]],
-            "la-grande": [rows[3]], "baker-city": [rows[4]],
+            "la-grande": [rows[3]], "baker-city": [rows[4]], "pendleton": [rows[8]],
         }
         with TemporaryDirectory() as temporary:
             public = Path(temporary)
@@ -91,7 +92,11 @@ class ScoutExportTests(TestCase):
                     stem = f"scout-{slug}"
                     csv_path = data / f"{stem}.csv"
                     csv_rows = self.read_csv(csv_path)
-                    payload = json.loads((data / f"{stem}.json").read_text(encoding="utf-8"))
+                    json_text = (data / f"{stem}.json").read_text(encoding="utf-8")
+                    payload = json.loads(json_text)
+                    for permit in expected:
+                        self.assertTrue(any(f'"permit_number": "{permit.permit_number}"' in line
+                                            for line in json_text.splitlines()))
                     html_text = (data / f"{stem}.csv.html").read_text(encoding="utf-8")
                     content = unescape(re.search(r"<pre>(.*?)</pre>", html_text, re.S)[1])
                     self.assertEqual(content.encode("utf-8"), csv_path.read_bytes())
