@@ -17,9 +17,13 @@ Sales-oriented public building-permit intelligence for Oregon.
 
 - `public/index.html` — sortable/filterable lead dashboard
 - `public/data/permits.json` — qualifying new-construction permits
+- `public/data/permits.csv` — the statewide qualifying permit IDs, issue dates, project details, reported contractors, valuation and source links
+- `public/data/scout-index.html` — eastern issuer JSON, CSV, and browser-readable copies of the CSV using the same permit IDs and `issued_date` values as the dashboard
 - `public/data/sources.json` — collector health/freshness
 - `public/data/builders.json` — 90-day contractor rollups when contractor data is available
 - RSS: all new construction, multifamily, single family, commercial, and top opportunities
+
+CSV text that could be interpreted as a spreadsheet formula is escaped with a leading apostrophe. Source evidence and original date values remain available in the JSON exports.
 
 ## Local run
 

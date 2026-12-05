@@ -1,0 +1,57 @@
+name: Oregon direct Scout export check (no deployment)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/dashboard.py'
+      - 'src/oregon_permits/scout_exports.py'
+      - 'tests/test_scout_exports.py'
+      - '.github/workflows/scout-static-export-check.yml'
+permissions:
+  contents: read
+jobs:
+  exports:
+    if: github.head_ref == 'export/scout-eastern-oregon' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check exported fields, identity and generated reader
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -p test_scout_exports.py -v
+      - name: Reconcile existing public Oregon snapshot with the new CSV
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import csv
+          import json
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from oregon_permits.dashboard import write_public_data
+          from oregon_permits.models import Permit
+
+          snapshot = json.loads(Path('public/data/permits.json').read_text())
+          rows = snapshot['permits']
+          original = [Permit.from_dict(row) for row in rows]
+          sources = json.loads(Path('public/data/sources.json').read_text())['sources']
+          def identity(row):
+              return row['state'], row['jurisdiction'], row['permit_number'], row['issued_date']
+          with TemporaryDirectory() as temp:
+              public = Path(temp)
+              write_public_data(public, original, sources, snapshot['generated_at'])
+              current = public / 'data'
+              with (current / 'permits.csv').open(newline='', encoding='utf-8') as stream:
+                  csv_rows = list(csv.DictReader(stream))
+              assert list(map(identity, rows)) == list(map(identity, csv_rows))
+              assert json.loads((current / 'permits.json').read_text()) == snapshot
+              scope = json.loads((current / 'scout-ontario.json').read_text())['permits']
+              permit = next(row for row in scope if row['permit_number'] == '653-26-000270-STR')
+              assert permit['issued_date'] == '2026-11-03'
+              print(f'Statewide CSV matched {len(csv_rows)} records and Ontario’s official source date.')
