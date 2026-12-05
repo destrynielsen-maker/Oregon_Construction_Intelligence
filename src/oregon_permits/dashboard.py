@@ -4,13 +4,16 @@ from collections import defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 from .models import Permit
+from .scout_exports import write_scout_exports
 
 def write_public_data(public_dir: Path, permits: list[Permit], sources: list[dict], generated_at: str) -> None:
     qualified=[p for p in permits if p.qualifies]
+    public_rows = [p.to_dict() for p in qualified]
     data=public_dir/"data"; data.mkdir(parents=True,exist_ok=True)
-    (data/"permits.json").write_text(json.dumps({"generated_at":generated_at,"permits":[p.to_dict() for p in qualified]},indent=2),encoding="utf-8")
+    (data/"permits.json").write_text(json.dumps({"generated_at":generated_at,"permits":public_rows},indent=2),encoding="utf-8")
     (data/"sources.json").write_text(json.dumps({"generated_at":generated_at,"sources":sources},indent=2),encoding="utf-8")
     (data/"builders.json").write_text(json.dumps({"generated_at":generated_at,"builders":builder_rollups(qualified)},indent=2),encoding="utf-8")
+    write_scout_exports(data, public_rows, generated_at)
 
 def builder_rollups(permits: list[Permit]) -> list[dict]:
     cutoff=(date.today()-timedelta(days=90)).isoformat()
