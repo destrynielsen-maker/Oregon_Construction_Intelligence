@@ -1,4 +1,4 @@
-"""Ontario issuer 653 building permits from Oregon's public ePermitting workflow."""
+"""Issued primary building permits from Oregon's public ePermitting workflow."""
 from datetime import date, datetime, timedelta
 import re
 from types import SimpleNamespace
@@ -15,7 +15,7 @@ _CAP_HOME = "/oregon/Cap/CapHome.aspx"
 _CAP_DETAIL = "/oregon/Cap/CapDetail.aspx"
 _SEARCH = "ctl00$PlaceHolderMain$btnNewSearch"
 _GRID = "ctl00_PlaceHolderMain_dgvPermitList_gdvPermitList"
-_NUMBER = re.compile(r"653-\d{2}-\d{6}-(?:STR|DWL)")
+_NUMBER = re.compile(r"(\d{3})-\d{2}-\d{6}-(?:STR|DWL)")
 _COUNT = re.compile(r"Showing\s+(\d+)-(\d+)\s+of\s+(\d+)")
 _PAGING = re.compile(r"javascript:__doPostBack\('([^']+)',''\)")
 _ISSUED = re.compile(r"\bMarked as Permit Issued on (\d{1,2}/\d{1,2}/\d{4})\b", re.I)
@@ -41,14 +41,15 @@ def _civil_date(value):
     return datetime.strptime(value, "%m/%d/%Y").date()
 
 
-class OntarioCollector:
-    name = "Ontario"
+class _PublicEPermittingCollector:
     source_url = f"https://{_HOST}{_CAP_HOME}?module=Building&TabName=Building"
     freshness_days = 30
     opened_lookback_days = 60
     search_window_days = 15
     max_search_pages = 20
     max_response_bytes = 2_000_000
+    building_uses = _BUILDING_USE
+    required_description_patterns = {}
 
     @staticmethod
     def _official(url, path):
@@ -121,19 +122,20 @@ class OntarioCollector:
             number, status, permit_type, agency = (_text(cells[i]) for i in (2, 3, 4, 5))
             if not number:
                 raise RuntimeError("Oregon ePermitting public result lacks an identifier")
-            selected = bool(_NUMBER.fullmatch(number)) and agency == "ONTARIO"
+            permit_number = _NUMBER.fullmatch(number)
+            selected = bool(permit_number and permit_number[1] == self.issuer_code and agency == self.agency_code)
             item = SimpleNamespace(number=number, selected=selected)
             if selected:
                 opened = _civil_date(_text(cells[7]))
                 if not start <= opened <= end:
-                    raise RuntimeError("Ontario opened date is outside the verified search window")
+                    raise RuntimeError(f"{self.name} opened date is outside the verified search window")
                 link = cells[2].find("a", href=True)
                 if not link:
-                    raise RuntimeError("Ontario primary structural record has no public detail link")
+                    raise RuntimeError(f"{self.name} primary structural record has no public detail link")
                 url = self._official(urljoin(result_url, link["href"]), _CAP_DETAIL)
                 args = parse_qs(urlsplit(url).query)
-                if args.get("agencyCode") != ["ONTARIO"] or args.get("Module") != ["Building"]:
-                    raise RuntimeError("Ontario detail link does not identify the expected issuing authority")
+                if args.get("agencyCode") != [self.agency_code] or args.get("Module") != ["Building"]:
+                    raise RuntimeError(f"{self.name} detail link does not identify the expected issuing authority")
                 item = SimpleNamespace(number=number, selected=True, opened=opened, status=status,
                                        permit_type=permit_type, address=_text(cells[9]), url=url)
             rows.append(item)
@@ -142,7 +144,7 @@ class OntarioCollector:
     def _window(self, session, start, end):
         home = self._request(session, "GET", self.source_url, _CAP_HOME)
         response = self._post_form(session, home, _SEARCH, {
-            "txtGSCity": "Ontario", "txtGSStartDate": start.strftime("%m/%d/%Y"),
+            "txtGSCity": self.search_city, "txtGSStartDate": start.strftime("%m/%d/%Y"),
             "txtGSEndDate": end.strftime("%m/%d/%Y"),
         })
         seen = {}
@@ -153,37 +155,36 @@ class OntarioCollector:
             if not counts and re.search(r"\b(?:no records found|your search did not return any results)\b",
                                         _text(document), re.I):
                 if seen:
-                    raise RuntimeError("Ontario pagination lost earlier public results")
+                    raise RuntimeError(f"{self.name} pagination lost earlier public results")
                 return []
             if len(counts) != 1:
-                raise RuntimeError("Ontario result count is missing or ambiguous")
+                raise RuntimeError(f"{self.name} result count is missing or ambiguous")
             first, last, reported_total = counts.pop()
             if total is None:
                 total = reported_total
             rows = self._search_rows(document, response.url, start, end)
             if first != len(seen) + 1 or total != reported_total or len(rows) != last - first + 1:
-                raise RuntimeError("Ontario page rows do not reconcile to the public result count")
+                raise RuntimeError(f"{self.name} page rows do not reconcile to the public result count")
             for item in rows:
                 if item.number in seen:
-                    raise RuntimeError("Ontario public paging repeated a record")
+                    raise RuntimeError(f"{self.name} public paging repeated a record")
                 seen[item.number] = item
             if last == total:
                 return list(seen.values())
             controls = {a.get("href") for a in document.find_all("a", href=True) if _text(a) == "Next >"}
             action = _PAGING.fullmatch(next(iter(controls))) if len(controls) == 1 else None
             if not action:
-                raise RuntimeError("Ontario public Next control is unavailable")
+                raise RuntimeError(f"{self.name} public Next control is unavailable")
             response = self._post_form(session, response, action[1])
-        raise RuntimeError("Ontario public result limit exceeded; coverage retained")
+        raise RuntimeError(f"{self.name} public result limit exceeded; coverage retained")
 
-    @staticmethod
-    def _property(document, name, *, optional=False):
+    def _property(self, document, name, *, optional=False):
         pattern = re.compile(rf"^\s*{re.escape(name)}:\s*$")
         matches = document.find_all(string=pattern)
         if not matches and optional:
             return None
         if len(matches) != 1:
-            raise RuntimeError(f"Ontario public detail lacks a unique {name}")
+            raise RuntimeError(f"{self.name} public detail lacks a unique {name}")
         if name == "Project Description":
             label = matches[0].parent
             heading = label if label.name == "h1" else label.find_parent("h1")
@@ -191,59 +192,62 @@ class OntarioCollector:
             return _text(value) if value else None
         return _text(matches[0].parent.parent).removeprefix(name + ":").strip()
 
-    @staticmethod
-    def _issue_date(markup):
+    def _issue_date(self, markup):
         workflow = BeautifulSoup(markup, "html.parser")
         headers = workflow.find_all(string=re.compile(r"^\s*Permit Issuance\s*$"))
         if not headers:
             return None
         if len(headers) != 1 or not headers[0].parent.find_parent("tr"):
-            raise RuntimeError("Ontario permit issuance task is ambiguous")
+            raise RuntimeError(f"{self.name} permit issuance task is ambiguous")
         task = headers[0].parent.find_parent("tr").find_next_sibling("tr")
         dates = {_civil_date(value) for value in _ISSUED.findall(_text(task))} if task else set()
         if len(dates) > 1:
-            raise RuntimeError("Ontario permit has conflicting official issuance events")
+            raise RuntimeError(f"{self.name} permit has conflicting official issuance events")
         return next(iter(dates), None)
+
+    def _record_matches(self, document, number):
+        return bool(re.search(rf"\bRecord\s+{re.escape(number)}\b", _text(document)))
 
     def _permit(self, session, record, today):
         detail = self._request(session, "GET", record.url, _CAP_DETAIL)
         document = BeautifulSoup(detail.text, "html.parser")
-        if not re.search(rf"\bRecord\s+{re.escape(record.number)}\b", _text(document)):
-            raise RuntimeError("Ontario public detail does not match the search permit")
+        if not self._record_matches(document, record.number):
+            raise RuntimeError(f"{self.name} public detail does not match the search permit")
         work = self._property(document, "Type of Work")
         use = self._property(document, "Category of Construction")
-        family = _BUILDING_USE.get(use.casefold())
+        family = self.building_uses.get(use.casefold())
         if work.casefold() != "new" or not family:
             return None
         desc = self._property(document, "Project Description", optional=True)
         if not desc:
-            raise RuntimeError("Ontario new primary record lacks its public work description")
-        if _NO_PRIMARY.search(desc):
+            raise RuntimeError(f"{self.name} new primary record lacks its public work description")
+        work_pattern = self.required_description_patterns.get(use.casefold())
+        if _NO_PRIMARY.search(desc) or (work_pattern and not work_pattern.search(desc)):
             return None
         workflow = self._request(session, "POST", f"https://{_HOST}{_CAP_DETAIL}/GetProcessingData",
                                  _CAP_DETAIL + "/GetProcessingData",
-                                 json={"agencyCode": "ONTARIO", "moduleName": "Building"},
+                                 json={"agencyCode": self.agency_code, "moduleName": "Building"},
                                  headers={"Referer": detail.url, "Origin": f"https://{_HOST}",
                                           "Accept": "application/json"})
         markup = workflow.json().get("d")
         if not isinstance(markup, str):
-            raise RuntimeError("Ontario public workflow response changed")
+            raise RuntimeError(f"{self.name} public workflow response changed")
         issued = self._issue_date(markup)
         if not issued:
             if record.status == "Permit Issued":
-                raise RuntimeError("Ontario issued status lacks its official issuance event")
+                raise RuntimeError(f"{self.name} issued status lacks its official issuance event")
             return None
         if not record.opened <= issued <= today:
-            raise RuntimeError("Ontario issuance date conflicts with record opening or refresh date")
+            raise RuntimeError(f"{self.name} issuance date conflicts with record opening or refresh date")
         report_kind, units = family
         return Permit(
             state="OR", jurisdiction=self.name, permit_number=record.number, issued_date=issued.isoformat(),
             permit_type=record.permit_type, building_use=use, project_name=desc, address=record.address,
-            units=units, status=record.status, source_name="City of Ontario, Oregon ePermitting",
+            units=units, status=record.status, source_name=self.source_name,
             source_url=record.url, raw={
                 "work_proposed": "New", "type_of_use": use, "report_kind": report_kind,
                 "source_building_family_authoritative": True, "source_new_construction_subtype": True,
-                "source_issued_validated": True, "issuing_agency_code": "653",
+                "source_issued_validated": True, "issuing_agency_code": self.issuer_code,
                 "official_opened_date": record.opened.isoformat(),
                 "source_event": "Permit Issuance: Permit Issued",
             },
@@ -262,7 +266,7 @@ class OntarioCollector:
             end = min(cursor + timedelta(days=self.search_window_days - 1), today)
             for entry in self._window(session, cursor, end):
                 if entry.number in scanned:
-                    raise RuntimeError("Ontario record appeared in overlapping opened-date results")
+                    raise RuntimeError(f"{self.name} record appeared in overlapping opened-date results")
                 scanned.add(entry.number)
                 if entry.selected:
                     permit = self._permit(session, entry, today)
@@ -273,8 +277,45 @@ class OntarioCollector:
             self.name,
             sorted(permits.values(), key=lambda p: (p.issued_date, p.permit_number), reverse=True),
             self.source_url,
-            f"City of Ontario issuer 653 new primary buildings with a verified Permit Issued event. "
+            f"{self.authority_name} issuer {self.issuer_code} new primary buildings with a verified Permit Issued event. "
             f"Public candidate coverage is limited to records opened {start} through {today} "
             f"({len(scanned)} result identities reconciled before issuer/scope filtering). "
-            "Issuance date comes from the public workflow. Older applications issued later may fall outside this opening window.",
+            "Issuance date comes from the public workflow. Older applications issued later may fall outside this opening window."
+            f"{self.geographic_coverage}",
         )
+
+
+class OntarioCollector(_PublicEPermittingCollector):
+    name = "Ontario"
+    search_city = "Ontario"
+    agency_code = "ONTARIO"
+    issuer_code = "653"
+    authority_name = "City of Ontario"
+    source_name = "City of Ontario, Oregon ePermitting"
+    geographic_coverage = ""
+
+
+class LaGrandeCollector(_PublicEPermittingCollector):
+    name = "La Grande"
+    search_city = "La Grande"
+    agency_code = "LAGRANDE"
+    issuer_code = "489"
+    authority_name = "City of La Grande/Union County Building Division"
+    source_name = "City of La Grande/Union County Building Division, Oregon ePermitting"
+    geographic_coverage = " Coverage describes the La Grande jobsite-city search. Other Union County places require separate checks."
+
+
+class BakerCityCollector(_PublicEPermittingCollector):
+    name = "Baker City"
+    search_city = "Baker City"
+    agency_code = "BAKER_CITY"
+    issuer_code = "124"
+    authority_name = "Baker City/Baker County Building Department"
+    source_name = "Baker City/Baker County Building Department, Oregon ePermitting"
+    building_uses = _BUILDING_USE | {"industrial": ("commercial", None)}
+    required_description_patterns = {"industrial": re.compile(r"\b(?:shell|building)\b", re.I)}
+    geographic_coverage = " Coverage describes the Baker City jobsite-city search within a countywide issuing program."
+
+    def _record_matches(self, document, number):
+        record_label = document.find("span", id="ctl00_PlaceHolderMain_lblPermitNumber")
+        return record_label is not None and _text(record_label) == number
