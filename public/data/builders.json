@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:06:40+00:00",
+  "generated_at": "2026-12-05T23:26:01+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -448,6 +448,30 @@
       "top_score": 58
     },
     {
+      "contractor": "CUSTOM PLUS HEATING & AC INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1218809.27,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "PACIFIC NW HEATING & COOLING INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1156346.63,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 30
+    },
+    {
       "contractor": "Best Builds LLC",
       "permits_90d": 1,
       "single_family": 0,
@@ -458,6 +482,18 @@
         "Bend"
       ],
       "top_score": 58
+    },
+    {
+      "contractor": "KOVA LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1017882.23,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 30
     },
     {
       "contractor": "TREVIN DUEY CONSTRUCTION INC",
@@ -520,6 +556,18 @@
       "top_score": 28
     },
     {
+      "contractor": "DESCHUTES CUSTOM HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 861715.56,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "WILDISH BUILDING CO",
       "permits_90d": 1,
       "single_family": 0,
@@ -530,6 +578,18 @@
         "Eugene"
       ],
       "top_score": 43
+    },
+    {
+      "contractor": "HAPPEN BUILT LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 828287.46,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "Scoria Builders LLC",
@@ -544,6 +604,30 @@
       "top_score": 53
     },
     {
+      "contractor": "JP MECHANICAL INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 748860.73,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
+    },
+    {
+      "contractor": "BEND ELECTRIC INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 718483.07,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "PAHLISCH SELECT INC",
       "permits_90d": 1,
       "single_family": 0,
@@ -554,6 +638,18 @@
         "Redmond"
       ],
       "top_score": 50
+    },
+    {
+      "contractor": "BEND PLUMBING & HEATING INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 680884.6,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "Craftsman Homes by Design",
@@ -592,6 +688,18 @@
       "top_score": 28
     },
     {
+      "contractor": "CASCADE HEATING & SPECIALTIES INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 650611.44,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
+    },
+    {
       "contractor": "SUN FOREST CONSTRUCTION LTD",
       "permits_90d": 1,
       "single_family": 1,
@@ -626,6 +734,18 @@
         "Bend"
       ],
       "top_score": 28
+    },
+    {
+      "contractor": "TIMBERLINE CONSTRUCTION OF BEND LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 614107.3,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "R HANSEN CONSTRUCTION LLC",
@@ -698,6 +818,18 @@
         "Bend"
       ],
       "top_score": 28
+    },
+    {
+      "contractor": "Professional Heating & Cooling Inc",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 536902.54,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "BINEHAM CONSTRUCTION",
@@ -820,6 +952,18 @@
       "top_score": 23
     },
     {
+      "contractor": "HIGH DESERT HEATING & COOLING LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 380845.5,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 20
+    },
+    {
       "contractor": "MARKUS-THOMPSON CONSTRUCTION",
       "permits_90d": 1,
       "single_family": 0,
@@ -830,6 +974,18 @@
         "Eugene"
       ],
       "top_score": 48
+    },
+    {
+      "contractor": "DESCHUTES VACUUM & SHEET METAL INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 353983.54,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 20
     },
     {
       "contractor": "Ryan Fifer - FULL DRAW RENOVATIONS LLC",
