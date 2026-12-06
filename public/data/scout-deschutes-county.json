@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:32:22+00:00",
+  "generated_at": "2026-12-06T18:31:22+00:00",
   "issuer": "Deschutes County",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004552-dwl",
@@ -48,7 +48,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-005305-dwl",
@@ -72,7 +72,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003881-dwl",
@@ -96,7 +96,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-002297-dwl",
@@ -120,7 +120,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004338-dwl",
@@ -144,7 +144,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004802-dwl",
@@ -168,7 +168,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003885-dwl",
@@ -192,7 +192,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-006078-dwl",
@@ -216,7 +216,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003596-dwl",
@@ -240,7 +240,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004696-dwl",
@@ -264,7 +264,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004426-dwl",
@@ -288,7 +288,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004529-dwl",
@@ -312,7 +312,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004741-dwl",
@@ -336,7 +336,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004153-dwl",
@@ -360,7 +360,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-001733-dwl",
@@ -384,7 +384,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     }
   ]
 }

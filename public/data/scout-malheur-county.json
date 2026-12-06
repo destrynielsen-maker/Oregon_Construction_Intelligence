@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:32:22+00:00",
+  "generated_at": "2026-12-06T18:31:22+00:00",
   "issuer": "Malheur County",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001033-str",
@@ -48,7 +48,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-25-001299-str",
@@ -72,7 +72,7 @@
       "score": 35,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000975-str",
@@ -96,7 +96,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000966-str",
@@ -120,7 +120,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000965-str",
@@ -144,7 +144,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000964-str",
@@ -168,7 +168,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-06T12:32:22+00:00"
+      "last_seen_at": "2026-12-06T18:31:22+00:00"
     }
   ]
 }
