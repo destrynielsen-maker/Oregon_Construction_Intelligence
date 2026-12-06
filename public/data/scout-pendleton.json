@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:31:22+00:00",
+  "generated_at": "2026-12-06T19:46:27+00:00",
   "issuer": "Pendleton",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T22:43:20+00:00",
-      "last_seen_at": "2026-12-06T18:31:22+00:00"
+      "last_seen_at": "2026-12-06T19:46:27+00:00"
     },
     {
       "key": "OR|pendleton|673-26-000712-dwl",
@@ -48,7 +48,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T22:43:20+00:00",
-      "last_seen_at": "2026-12-06T18:31:22+00:00"
+      "last_seen_at": "2026-12-06T19:46:27+00:00"
     },
     {
       "key": "OR|pendleton|673-26-000662-str",
@@ -72,7 +72,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T22:43:20+00:00",
-      "last_seen_at": "2026-12-06T18:31:22+00:00"
+      "last_seen_at": "2026-12-06T19:46:27+00:00"
     }
   ]
 }
