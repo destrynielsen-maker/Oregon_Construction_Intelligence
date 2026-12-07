@@ -316,13 +316,19 @@
       const status = healthLabels[source.status] ? source.status : 'error';
       const note = source.note ? '<p>' + esc(source.note) + '</p>' : '';
       const retained = source.cached_records == null ? '' : '<p>' + source.cached_records.toLocaleString() +
-        ' retained source records · ' + (source.cached_qualifying_records ?? 0).toLocaleString() + ' qualifying</p>';
+        (source.cached_records === 1 ? ' retained source record · ' : ' retained source records · ') +
+        (source.cached_qualifying_records ?? 0).toLocaleString() + ' qualifying</p>';
+      const retainedDates = source.cached_newest_permit_date
+        ? '<dt>Earliest retained official issue</dt><dd>' + esc(source.cached_oldest_permit_date) + '</dd>' +
+          '<dt>Latest retained official issue</dt><dd>' + esc(source.cached_newest_permit_date) + '</dd>'
+        : '';
       return `<article class="health-item">
         <h3>${name} <span class="source-${status}">${esc(healthLabels[source.status] || 'Status unavailable')}</span></h3>
         <p class="muted">Published types: ${esc(types)}</p>
         <p>${(source.records_seen ?? 0).toLocaleString()} source records · ${(source.qualifying_records ?? 0).toLocaleString()} qualifying</p>
         <dl class="health-dates">
           <dt>Latest source date</dt><dd>${esc(source.newest_permit_date || 'Unavailable')}</dd>
+          ${retainedDates}
           <dt>Last attempt</dt><dd>${esc(dateForDisplay(source.last_attempt_at))}</dd>
           <dt>Last success</dt><dd>${esc(dateForDisplay(source.last_success_at))}</dd>
           <dt>Technical status</dt><dd>${esc(source.technical_status || 'Unavailable')}</dd>
