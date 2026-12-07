@@ -85,7 +85,8 @@ def _preserve_bend_recovery_observation(current: Permit, old: Permit | None, gen
         raw[key] = [*events, {"observed_at": generated, **evidence}]
     return kept
 
-def _success(result, qualified: int, prev: dict | None, generated: str, today: date, threshold: int) -> dict:
+def _success(result, qualified: int, prev: dict | None, generated: str, today: date, threshold: int,
+             existing: dict[str, Permit]) -> dict:
     dates=_dates(result.permits); newest=max(dates) if dates else None; oldest=min(dates) if dates else None
     age=(today-date.fromisoformat(newest)).days if newest else None
     freshness="fresh" if age is not None and age<=threshold else ("stale" if age is not None else "unknown")
@@ -96,11 +97,25 @@ def _success(result, qualified: int, prev: dict | None, generated: str, today: d
         if drop>=.80: volume="degraded"
         elif drop>=.50: volume="warning"
     status="no_data" if not result.permits else ("stale" if freshness=="stale" else ("degraded" if volume=="degraded" else ("warning" if volume=="warning" else "healthy")))
-    return {"source":result.source,"status":status,"technical_status":"ok","freshness_status":freshness,"volume_status":volume,
+    health = {"source":result.source,"status":status,"technical_status":"ok","freshness_status":freshness,"volume_status":volume,
             "records_seen":len(result.permits),"qualifying_records":qualified,"newest_permit_date":newest,"oldest_permit_date":oldest,
             "days_since_newest_permit":age,"freshness_threshold_days":threshold,"previous_records_seen":prev_count,
             "record_count_change_pct":None if change is None else round(change,1),"last_attempt_at":generated,"last_success_at":generated,
             "cached_data_available":bool(result.permits),"source_url":result.source_url,"note":result.note}
+
+    if not result.permits:
+        retained = [permit for permit in existing.values() if permit.jurisdiction == result.source]
+        if retained:
+            qualifying = [permit for permit in retained if classify_permit(permit).qualifies]
+            official_dates = _dates([
+                permit for permit in qualifying
+                if (permit.raw or {}).get("issued_date_basis") != "first_observed_issued"
+            ])
+            health.update(cached_data_available=True, cached_records=len(retained),
+                          cached_qualifying_records=len(qualifying),
+                          cached_oldest_permit_date=min(official_dates, default=None),
+                          cached_newest_permit_date=max(official_dates, default=None))
+    return health
 
 def _fail(collector, exc: Exception, prev: dict | None, existing: dict[str,Permit], generated: str, today: date) -> dict:
     cached=[p for p in existing.values() if p.jurisdiction==collector.name]; dates=_dates(cached)
@@ -140,7 +155,8 @@ def run(root: Path) -> dict:
                 classify_permit(p); qualified+=int(p.qualifies)
                 p.first_seen_at=old.first_seen_at if old and old.first_seen_at else generated
                 p.last_seen_at=generated; existing[p.key]=p
-            statuses.append(_success(result,qualified,prev,generated,now.date(),getattr(collector,"freshness_days",30)))
+            statuses.append(_success(result,qualified,prev,generated,now.date(),
+                                     getattr(collector,"freshness_days",30),existing))
         except Exception as exc:
             statuses.append(_fail(collector,exc,prev,existing,generated,now.date()))
     permits=list(existing.values())

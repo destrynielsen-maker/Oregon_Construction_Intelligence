@@ -5,6 +5,8 @@ on:
     paths:
       - 'src/oregon_permits/collectors/ontario.py'
       - 'tests/test_oregon_epermitting_issuers.py'
+      - 'src/oregon_permits/pipeline.py'
+      - 'tests/test_eastern_oregon_source_health.py'
       - '.github/workflows/eastern-epermitting-source-acceptance.yml'
 permissions:
   contents: read
@@ -78,3 +80,22 @@ jobs:
               assert all(replay[key].issued_date == permit.issued_date for key, permit in after.items())
               print(json.dumps({'source': observed.note, 'official_control': control, 'issue_date': issued,
                                 'accepted': len(entries), 'retained': len(before), 'production_writes': 0}))
+
+  retained-source-health:
+    if: github.head_ref == 'fix/eastern-oregon-retained-source-health' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Test the empty-window retention and public exports
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p 'test_eastern_oregon_source_health.py' -v
+          python tests/test_eastern_oregon_source_health.py --hosted-replay
