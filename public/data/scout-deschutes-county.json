@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:46:27+00:00",
+  "generated_at": "2026-12-07T00:47:32+00:00",
   "issuer": "Deschutes County",
   "permits": [
     {
@@ -18,13 +18,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004552-dwl",
@@ -42,13 +42,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-005305-dwl",
@@ -66,13 +66,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003881-dwl",
@@ -90,13 +90,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-002297-dwl",
@@ -114,13 +114,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004338-dwl",
@@ -138,13 +138,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004802-dwl",
@@ -162,13 +162,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003885-dwl",
@@ -186,13 +186,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-006078-dwl",
@@ -210,13 +210,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=3",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=3",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003596-dwl",
@@ -234,13 +234,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004696-dwl",
@@ -258,13 +258,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004426-dwl",
@@ -282,13 +282,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004529-dwl",
@@ -306,13 +306,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004741-dwl",
@@ -330,13 +330,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=2",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004153-dwl",
@@ -354,13 +354,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-001733-dwl",
@@ -378,13 +378,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=1",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     }
   ]
 }

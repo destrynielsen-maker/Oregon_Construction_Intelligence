@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:46:27+00:00",
+  "generated_at": "2026-12-07T00:47:32+00:00",
   "issuer": "Redmond",
   "permits": [
     {
@@ -18,13 +18,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-22&EndDate=2026-12-06&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-23&EndDate=2026-12-07&sort=permitID&sortdir=ASC&page=5",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -42,13 +42,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=4",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=4",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|redmond|711-26-001250-dwl",
@@ -66,13 +66,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=4",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=4",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|redmond|711-26-001877-dwl",
@@ -90,13 +90,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=5",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|redmond|711-26-001661-dwl",
@@ -114,13 +114,13 @@
       "owner": null,
       "status": "Permit Issued/Under Insp",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=5",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     },
     {
       "key": "OR|redmond|711-26-001774-dwl",
@@ -138,13 +138,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-07&EndDate=2026-11-21&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-08&EndDate=2026-11-22&sort=permitID&sortdir=ASC&page=5",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-06T19:46:27+00:00"
+      "last_seen_at": "2026-12-07T00:47:32+00:00"
     }
   ]
 }
