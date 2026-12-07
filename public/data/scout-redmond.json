@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:35:53+00:00",
+  "generated_at": "2026-12-07T18:33:10+00:00",
   "issuer": "Redmond",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -48,7 +48,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     },
     {
       "key": "OR|redmond|711-26-001250-dwl",
@@ -72,7 +72,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     },
     {
       "key": "OR|redmond|711-26-001877-dwl",
@@ -96,7 +96,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     },
     {
       "key": "OR|redmond|711-26-001661-dwl",
@@ -120,7 +120,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     },
     {
       "key": "OR|redmond|711-26-001774-dwl",
@@ -144,7 +144,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-07T12:35:53+00:00"
+      "last_seen_at": "2026-12-07T18:33:10+00:00"
     }
   ]
 }
