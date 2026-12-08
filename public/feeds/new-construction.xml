@@ -49,6 +49,21 @@ Units: </description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|portland|2026-049912-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF NEW SINGLE FAMILY RESIDENCE ON SHARED LOT/ 2 STORY/ WITH GARAGE/FLAT LOT/ COMPLEX/ TRUSSES/  W/ DETACHED 2 STORY SHARED WALL 2 UNIT ADU. 
+ W/ 26-049912/23-RS  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5272918_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-049912-000-00-RS
+Issued: 2026-12-04
+Address: 8890 N DRUMMOND AVE, PORTLAND, OR
+Contractor: 
+Valuation: 319847.0
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-001502-000-00-rs</guid>
       <title>[Portland] FULL PDOX -  UNITS U &amp; V ATTACHED STACKED 2-FAMILY DWELLING (ATTACHED TO UNITS S AND T) / 2 STORIES / NO GARAGES / FLAT LOT / COMPLEX / *** ET PT MT SEPARATE w/ 26-001474/76/78/81/82/83/84/86/87/90/91/93/95/97/99/500/02/03 *** ALLOWED BY 2023 ORSC SECTION R320.3 ***</title>
       <link>https://www.portlandmaps.com/detail/permit/5222554_did/</link>
@@ -88,21 +103,6 @@ Address: 4311 NE PRESCOTT ST, PORTLAND, OR
 Contractor: 
 Valuation: 371664.0
 Units: 2</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-049912-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF NEW SINGLE FAMILY RESIDENCE ON SHARED LOT/ 2 STORY/ WITH GARAGE/FLAT LOT/ COMPLEX/ TRUSSES/  W/ DETACHED 2 STORY SHARED WALL 2 UNIT ADU. 
- W/ 26-049912/23-RS  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5272918_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-049912-000-00-RS
-Issued: 2026-12-04
-Address: 8890 N DRUMMOND AVE, PORTLAND, OR
-Contractor: 
-Valuation: 319847.0
-Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1763,20 +1763,6 @@ Units: </description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-004529-dwl</guid>
-      <title>[Deschutes County] NEW SFD WITH ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 247-26-004529-DWL
-Issued: 2026-11-17
-Address: 66444 REBECCA LN BEND, OR 97701
-Contractor: 
-Valuation: 488617.67
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-120669-dw</guid>
       <title>[Salem] NSFD 3BED/2BATH NSFD Lot 24</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1226981&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -1788,6 +1774,20 @@ Address: 5711 HEADWATERS ST SE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-004529-dwl</guid>
+      <title>[Deschutes County] NEW SFD WITH ATTACHED GARAGE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 247-26-004529-DWL
+Issued: 2026-11-17
+Address: 66444 REBECCA LN BEND, OR 97701
+Contractor: 
+Valuation: 488617.67
+Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2104,42 +2104,14 @@ Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|la grande|489-26-001058-str</guid>
-      <title>[La Grande] New SFD - 3 bedroom, 2 bathrooms under master plan review</title>
-      <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=000XG&amp;agencyCode=LAGRANDE&amp;IsToShowInspection=</link>
+      <guid isPermaLink="false">OR|salem|26-118031-dw</guid>
+      <title>[Salem] NSFD 3BED/2.5BATH EAST PARK LOT 614</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224283&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 489-26-001058-STR
+Permit: 26-118031-DW
 Issued: 2026-11-12
-Address: 1106 Y AVE, La Grande OR 97850
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118021-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH EAST PARK LOT 574</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224273&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118021-DW
-Issued: 2026-11-12
-Address: 462 REDMOND ST NE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118024-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH EAST PARK LOT 575</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224276&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118024-DW
-Issued: 2026-11-12
-Address: 466 REDMOND ST NE, Salem, OR
+Address: 483 PIETRO ST NE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -2160,17 +2132,45 @@ Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|salem|26-118031-dw</guid>
-      <title>[Salem] NSFD 3BED/2.5BATH EAST PARK LOT 614</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224283&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|salem|26-118024-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH EAST PARK LOT 575</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224276&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-118031-DW
+Permit: 26-118024-DW
 Issued: 2026-11-12
-Address: 483 PIETRO ST NE, Salem, OR
+Address: 466 REDMOND ST NE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-118021-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH EAST PARK LOT 574</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224273&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-118021-DW
+Issued: 2026-11-12
+Address: 462 REDMOND ST NE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|la grande|489-26-001058-str</guid>
+      <title>[La Grande] New SFD - 3 bedroom, 2 bathrooms under master plan review</title>
+      <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=000XG&amp;agencyCode=LAGRANDE&amp;IsToShowInspection=</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 489-26-001058-STR
+Issued: 2026-11-12
+Address: 1106 Y AVE, La Grande OR 97850
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2218,6 +2218,20 @@ Address: 3265 SW 45TH ST REDMOND, OR 97756
 Contractor: HERITAGE HOMES OF MOLALLA OREGON INC
 Valuation: 459510.19
 Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-116068-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 10</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1222255&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-116068-DW
+Issued: 2026-11-10
+Address: 2690 SOAPSTONE AV SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2330,20 +2344,6 @@ Address: 18876 CHOCTAW RD BEND, OR 97702
 Contractor: 
 Valuation: 375416.37
 Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-116068-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 10</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1222255&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-116068-DW
-Issued: 2026-11-10
-Address: 2690 SOAPSTONE AV SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3266,17 +3266,17 @@ Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-031006-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW SINGLE FAMILY RES WITH ATTACHED GARAGE/ SINGLE STORY/ SIMPLE / FLAT LOT *** ET PT MT SEPARATE</title>
-      <link>https://www.portlandmaps.com/detail/permit/5253255_did/</link>
+      <guid isPermaLink="false">OR|salem|26-118803-dw</guid>
+      <title>[Salem] NSFD 4BED/4BATH New residential single family house</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1225075&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 2026-031006-000-00-RS
+Permit: 26-118803-DW
 Issued: 2026-11-02
-Address: 7016 SE KNIGHT ST, PORTLAND, OR
+Address: 1912 STRONG RD SE, Salem, OR
 Contractor: 
-Valuation: 252275.0
-Units: 1</description>
+Valuation: 
+Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3294,17 +3294,17 @@ Units: </description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|salem|26-118803-dw</guid>
-      <title>[Salem] NSFD 4BED/4BATH New residential single family house</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1225075&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|portland|2026-031006-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - NEW SINGLE FAMILY RES WITH ATTACHED GARAGE/ SINGLE STORY/ SIMPLE / FLAT LOT *** ET PT MT SEPARATE</title>
+      <link>https://www.portlandmaps.com/detail/permit/5253255_did/</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-118803-DW
+Permit: 2026-031006-000-00-RS
 Issued: 2026-11-02
-Address: 1912 STRONG RD SE, Salem, OR
+Address: 7016 SE KNIGHT ST, PORTLAND, OR
 Contractor: 
-Valuation: 
-Units: </description>
+Valuation: 252275.0
+Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3322,28 +3322,14 @@ Units: </description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-032956-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW SINGLE-FAMILY RESIDENCE ON LOT WITH EXISTING SFR (DETACHED DUPLEX) / 2-STORY W/GARAGE ON FIRST LEVEL / SLOPED LOT / COMPLEX *** DEFERRED SUBMITTAL ROOF TRUSSES *** ET, MT, AND PT PERMITS SEPARATE**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5255276_did/</link>
+      <guid isPermaLink="false">OR|salem|26-113076-dw</guid>
+      <title>[Salem] NSFD 4BED/3BATH New SFR townhouse Lot 7 SWEETBRIAR</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219172&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: 2026-032956-000-00-RS
+Permit: 26-113076-DW
 Issued: 2026-10-30
-Address: 9956 N JAMES ST, PORTLAND, OR
-Contractor: 
-Valuation: 211029.0
-Units: 1</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-113066-dw</guid>
-      <title>[Salem] NSFD 4BED/3BATH New Townhouse LOT 5</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219162&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 26-113066-DW
-Issued: 2026-10-30
-Address: 2327 TINA AV NW, Salem, OR
+Address: 2335 TINA AV NW, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -3364,17 +3350,31 @@ Units: </description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|salem|26-113076-dw</guid>
-      <title>[Salem] NSFD 4BED/3BATH New SFR townhouse Lot 7 SWEETBRIAR</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219172&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|salem|26-113066-dw</guid>
+      <title>[Salem] NSFD 4BED/3BATH New Townhouse LOT 5</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219162&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: 26-113076-DW
+Permit: 26-113066-DW
 Issued: 2026-10-30
-Address: 2335 TINA AV NW, Salem, OR
+Address: 2327 TINA AV NW, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-032956-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - NEW SINGLE-FAMILY RESIDENCE ON LOT WITH EXISTING SFR (DETACHED DUPLEX) / 2-STORY W/GARAGE ON FIRST LEVEL / SLOPED LOT / COMPLEX *** DEFERRED SUBMITTAL ROOF TRUSSES *** ET, MT, AND PT PERMITS SEPARATE**</title>
+      <link>https://www.portlandmaps.com/detail/permit/5255276_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-032956-000-00-RS
+Issued: 2026-10-30
+Address: 9956 N JAMES ST, PORTLAND, OR
+Contractor: 
+Valuation: 211029.0
+Units: 1</description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
