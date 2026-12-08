@@ -1,0 +1,120 @@
+name: Salem source acceptance (read only)
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/collectors/salem.py'
+      - 'src/oregon_permits/collectors/__init__.py'
+      - 'tests/test_salem.py'
+      - '.github/workflows/salem-source-acceptance.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run focused Salem and existing repository checks
+        run: python -m unittest discover -s tests -v
+      - name: Reconcile repeat official issuance searches and individual evidence
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+          import csv
+          import json
+          import shutil
+          import xml.etree.ElementTree as ET
+          import requests
+
+          from oregon_permits import pipeline
+          from oregon_permits.classify import classify_permit
+          from oregon_permits.collectors.salem import SalemCollector
+          from oregon_permits.storage import load_permits
+
+          collector = SalemCollector()
+          collector.page_size = 12
+          through = date(2026, 12, 7)
+          result = collector.collect(through=through)
+          second = collector.collect(through=through)
+          expected = {
+              "26-108574-DW": ("2026-11-19", "551 BROWNING AV SE", "MULTIFAMILY", "11/19/2026"),
+              "26-120669-DW": ("2026-11-17", "5711 HEADWATERS ST SE", "SINGLE_FAMILY", "11/17/2026"),
+              "26-113704-BP": ("2026-10-29", "4410 COMMERCIAL ST SE", "COMMERCIAL", "10/29/2026"),
+          }
+          by_id = {permit.permit_number: permit for permit in result.permits}
+          assert result == second, "official fixed-window searches differed"
+          assert len(by_id) == len(result.permits) >= 3
+          assert expected.keys() <= by_id.keys()
+          assert not {"26-116624-BP", "26-118468-BP", "26-117405-DW"} & by_id.keys()
+          for number, (issue_date, site, kind, evidence_date) in expected.items():
+              permit = classify_permit(by_id[number])
+              assert (permit.issued_date, permit.classification) == (issue_date, kind)
+              assert permit.address.startswith(site)
+              evidence = requests.get(permit.source_url, timeout=30)
+              evidence.raise_for_status()
+              assert number in evidence.text and site in evidence.text and evidence_date in evidence.text
+          earlier = collector.collect(through=date(2026, 11, 6))
+          assert "26-113704-BP" in {permit.permit_number for permit in earlier.permits}
+          assert "26-108574-DW" not in {permit.permit_number for permit in earlier.permits}
+
+          def export_map(rows):
+              return {(row["jurisdiction"], row["permit_number"]): row["issued_date"] for row in rows}
+
+          def feeds(directory):
+              return {
+                  path.name: {
+                      node.findtext("guid"): node.findtext("pubDate")
+                      for node in ET.parse(path).findall("./channel/item")
+                  }
+                  for path in directory.glob("*.xml")
+              }
+
+          with TemporaryDirectory() as temp:
+              root = Path(temp)
+              shutil.copytree("data", root / "data")
+              shutil.copytree("public", root / "public")
+              history_path = root / "data" / "permits.json"
+              before = load_permits(history_path)
+              old_feeds = feeds(root / "public/feeds")
+              old_use = export_map(json.loads((root / "public/data/permits.json").read_text())["permits"])
+              with patch.object(pipeline, "COLLECTORS", [collector]), patch.object(collector, "collect", return_value=result):
+                  summary = pipeline.run(root)
+              after = load_permits(history_path)
+              assert before.keys() <= after.keys()
+              assert all(after[key].issued_date == permit.issued_date for key, permit in before.items())
+              data = root / "public/data"
+              published = export_map(json.loads((data / "permits.json").read_text())["permits"])
+              with (data / "permits.csv").open(newline="", encoding="utf-8") as stream:
+                  assert published == export_map(csv.DictReader(stream))
+              assert old_use.items() <= published.items()
+              assert {number for city, number in published if city == "Salem"} == by_id.keys()
+              new_feeds = feeds(root / "public/feeds")
+              assert len(old_feeds) == 5 and old_feeds.keys() == new_feeds.keys()
+              for name, original in old_feeds.items():
+                  updated = new_feeds[name]
+                  additions = updated.keys() - original.keys()
+                  assert all(guid.startswith("OR|salem|") for guid in additions)
+                  assert len(original.keys() - updated.keys()) <= len(additions)
+                  assert all(original[guid] == updated[guid] for guid in original.keys() & updated.keys())
+              assert all(f"OR|salem|{number.lower()}" in new_feeds["new-construction.xml"] for number in by_id)
+              print(result.note)
+              print("Salem permits:", len(by_id), "Newest:", max(permit.issued_date for permit in by_id.values()))
+              print("Controls:", [(number, by_id[number].issued_date) for number in expected])
+              print("Before and after historical permits:", len(before), len(after))
+              print("Source health:", summary["sources"][0])
+          PY
