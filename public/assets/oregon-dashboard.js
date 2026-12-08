@@ -60,6 +60,9 @@
       (hostname === 'services.arcgis.com' &&
         pathname === '/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query' &&
         /^FOLDERRSN = [1-9]\d*$/.test(searchParams.get('where') || '')) ||
+      (hostname === 'maps.medfordmaps.org' &&
+        pathname === '/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query' &&
+        /^PERMIT_NO = 'BRNW\d{2}-\d{5}'$/.test(searchParams.get('where') || '')) ||
       (hostname === 'greshamor-energovweb.tylerhost.net' && hash.startsWith('#/permit/'));
     const specificPage =
       (hostname === 'webapps.deschutes.org' && pathname === '/CDDPermits/' && searchParams.has('page')) ||
