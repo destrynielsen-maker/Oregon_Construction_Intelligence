@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03515</guid>
+      <title>[Medford] 2 STY : 4/3</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03515%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03515
+Issued: 2026-12-07
+Address: 1639 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202605931</guid>
       <title>[Bend] NEW CONSTRUCTION SINGLE-FAMILY RESIDENCE WITH ATTACHED GARAGE
 rte to engineering for wood village
@@ -254,6 +268,34 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03246</guid>
+      <title>[Medford] 1 STY : 3/2 **DEF**</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03246%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03246
+Issued: 2026-12-04
+Address: 188 MELLECKER WAY, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03247</guid>
+      <title>[Medford] 1 STY : 3/2 - **DEF**</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03247%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03247
+Issued: 2026-12-04
+Address: 194 MELLECKER WAY, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004638-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
@@ -410,6 +452,34 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02602</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02602%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02602
+Issued: 2026-12-01
+Address: 1632 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03352</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03352%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03352
+Issued: 2026-12-01
+Address: 1638 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005305-dwl</guid>
       <title>[Deschutes County] NEW SFD WITH GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
@@ -498,6 +568,20 @@ Contractor: THE RECLAIMED HOME LLC DBA NW
 Valuation: 415098.0
 Units: </description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000652-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 3 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-000652-DWL
+Issued: 2026-11-25
+Address: 58 NE HILL VIEW DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 363138.84
+Units: 1</description>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004338-dwl</guid>
@@ -730,6 +814,34 @@ Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001159-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001159-DWL
+Issued: 2026-11-23
+Address: 1046 SE COLUMBIA DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 246186.69
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001160-dwl</guid>
+      <title>[Hermiston] 4 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=7</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001160-DWL
+Issued: 2026-11-23
+Address: 1095 SE COLUMBIA DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 353070.6
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606320</guid>
       <title>[Bend] PT367 - TBD NE Brownstone Pl - Single Family Dwelling
 ***Avion Water***
@@ -804,6 +916,34 @@ Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02592</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02592%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02592
+Issued: 2026-11-20
+Address: 1607 RESA LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02625</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02625%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02625
+Issued: 2026-11-20
+Address: 1629 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004426-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
@@ -842,6 +982,20 @@ Issued: 2026-11-19
 Address: 64855 MCGRATH RD BEND, OR 97701
 Contractor: 
 Valuation: 90774.72
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03765</guid>
+      <title>[Medford] 1 STY : 4/3</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03765%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03765
+Issued: 2026-11-19
+Address: 3075 UMPQUA DR, Medford, OR
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -944,6 +1098,20 @@ Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03623</guid>
+      <title>[Medford] 1 STY : 4/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03623%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03623
+Issued: 2026-11-17
+Address: 3036 SKY LAKES DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004741-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
@@ -969,6 +1137,20 @@ Address: 6617 SE 30TH AVE, PORTLAND, OR
 Contractor: 
 Valuation: 75000.0
 Units: </description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02498</guid>
+      <title>[Medford] 2 STY : 4/4.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02498%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02498
+Issued: 2026-11-16
+Address: 5702 AUTUMN PARK DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1017,6 +1199,48 @@ Address: 6223 EVANGELISTA ST S, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001155-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001155-DWL
+Issued: 2026-11-13
+Address: 1230 NE EMERALD DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 241940.04
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001156-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001156-DWL
+Issued: 2026-11-13
+Address: 1232 NE EMERALD DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 241940.04
+Units: 1</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-000974-str</guid>
+      <title>[Malheur County] New SFD- 4 Bedroom, 2 - full baths 1- 1/2 bath 1,637 sq ft dwelling, 550 sq ft garage,  120 sq ft covered patio</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 541-26-000974-STR
+Issued: 2026-11-13
+Address: 823 N 4TH ST, NYSSA, OR 97913
+Contractor: 
+Valuation: 331334.34
+Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1129,6 +1353,62 @@ Score: 15
 Permit: 489-26-001058-STR
 Issued: 2026-11-12
 Address: 1106 Y AVE, La Grande OR 97850
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-001187-str</guid>
+      <title>[Malheur County] New SFD- 3 bed room 2 full bath 1454 Sq ft dwelling 475 sq ft garage, 680 sq ft RB Garage Bay, 186 sq ft covered patios.  2,795</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=20</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 541-26-001187-STR
+Issued: 2026-11-12
+Address: 902 14TH ST, VALE, OR 97918
+Contractor: 
+Valuation: 326932.15
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-001166-str</guid>
+      <title>[Malheur County] New Construction single Family Home- 3 bedroom 2 full bath, 1,601 sq ft dwelling, 492 sq ft garage, 560 sq ft boat garage, 25 sq</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 541-26-001166-STR
+Issued: 2026-11-12
+Address: 939 SIERRA ST, VALE, OR 97918
+Contractor: 
+Valuation: 356662.99
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02595</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02595%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02595
+Issued: 2026-11-12
+Address: 4223 BELLA ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02623</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02623%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02623
+Issued: 2026-11-12
+Address: 4231 BELLA ST, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1275,6 +1555,34 @@ Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-001176-str</guid>
+      <title>[Malheur County] New SFD-4 bedroom 2 full bath</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=20</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 541-26-001176-STR
+Issued: 2026-11-10
+Address: 829 N 4TH ST, NYSSA, OR 97913
+Contractor: 
+Valuation: 277194.86
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw25-02980</guid>
+      <title>[Medford] 2 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW25-02980%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW25-02980
+Issued: 2026-11-10
+Address: 4096 FIELDBROOK AVE, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-4391-01</guid>
       <title>[Eugene] Remove existing fireplace install new gas fireplace with new framed bump out.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4391-01&amp;pdf=False</link>
@@ -1348,6 +1656,48 @@ Units: 1</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001072-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001072-DWL
+Issued: 2026-11-09
+Address: 1099 SE ALEXANDER CT, HERMISTON, OR 97838
+Contractor: 
+Valuation: 236354.04
+Units: 1</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001073-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001073-DWL
+Issued: 2026-11-09
+Address: 1087 SE ALEXANDER CT, HERMISTON, OR 97838
+Contractor: 
+Valuation: 353070.6
+Units: 1</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03555</guid>
+      <title>[Medford] 1 STY : 3/2.5 ATTACHED 3 CAR GARAGE</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03555%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03555
+Issued: 2026-11-09
+Address: 212 RESERVE CIR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202605057</guid>
       <title>[Bend] Bachelor View HS 35_ Maggie GL_ Combo Building Permit 
 
@@ -1396,6 +1746,20 @@ Address: 3757 DOGWOOD DR S, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02787</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02787%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02787
+Issued: 2026-11-06
+Address: 856 WOODBRIDGE DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1468,6 +1832,20 @@ Units: </description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02844</guid>
+      <title>[Medford] 1 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02844%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02844
+Issued: 2026-11-05
+Address: 3025 SKY LAKES DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606053</guid>
       <title>[Bend] Building New Detached unit_Murphy Crossing Lot 5, unit 9
 no master plan chw
@@ -1515,6 +1893,20 @@ Address: 5651 HEADWATERS ST SE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03325</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03325%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03325
+Issued: 2026-11-04
+Address: 3052 SKY LAKES DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1627,6 +2019,20 @@ Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001081-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=5</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001081-DWL
+Issued: 2026-11-03
+Address: 1217 SE KIMBER DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 349299.96
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202605762</guid>
       <title>[Bend] B&amp;C DW 301. New construction single story residence
 *no expired permits or special conditions*
@@ -1682,6 +2088,34 @@ Issued: 2026-11-02
 Address: 7016 SE KNIGHT ST, PORTLAND, OR
 Contractor: 
 Valuation: 252275.0
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001071-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BEDROOM SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001071-DWL
+Issued: 2026-11-02
+Address: 1123 SE COLUMBIA DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 353070.6
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-001119-str</guid>
+      <title>[Malheur County] New SFD-2 bedroom 2 full bathroom 1,740 sq ft dwelling, 759 sq ft garage, 576 sq ft covered patio</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 541-26-001119-STR
+Issued: 2026-11-02
+Address: 963 SOUTH ST, VALE, OR 97918
+Contractor: 
+Valuation: 380513.97
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3375,553 +3809,6 @@ Contractor: CLOUDCREST HOMES LLC
 Valuation: 566708.7
 Units: </description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|25-5936-01</guid>
-      <title>[Eugene] Detached Single-Family Dwelling</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-5936-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 25-5936-01
-Issued: 2026-09-22
-Address: 819 HORN LN, Eugene, OR
-Contractor: 
-Valuation: 109215.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-055163-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW 30' X 33'-3" STORAGE BUILDING *** DEFERRED SUBMITTAL ROOF TRUSSES ***ANY ET PT OR MT SEPARATE***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5170546_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2025-055163-000-00-RS
-Issued: 2026-09-22
-Address: 5120 NE 102ND AVE, PORTLAND, OR
-Contractor: 
-Valuation: 87379.0
-Units: </description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4408-01</guid>
-      <title>[Eugene] Single-Family Dwelling</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4408-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-4408-01
-Issued: 2026-09-21
-Address: 1792 CARMEL AVE, Eugene, OR
-Contractor: AKAMAI BUILDERS LLC
-Valuation: 162118.0
-Units: </description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2023-107835-000-00-rs</guid>
-      <title>[Portland] TEST for Easier Uploads Go-live - Leigh
-Can be used to test scheduling inspections.</title>
-      <link>https://www.portlandmaps.com/detail/permit/4993944_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2023-107835-000-00-RS
-Issued: 2026-09-21
-Address: 8922 N WESTANNA AVE, PORTLAND, OR
-Contractor: 
-Valuation: 1255.0
-Units: 1</description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604944</guid>
-      <title>[Bend] New SFD - Ollin DW 277 Leavitt
-no expired/conditions chw</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202604944
-Issued: 2026-09-20
-Address: 3362 NW LEAVITT LN, BEND, OR 97703
-Contractor: Ollin Construction LLC
-Valuation: 606271.02
-Units: </description>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604248</guid>
-      <title>[Bend] New Custom Home Build
-***Avion Water (voided water meter permit)*** SN
-***Lot 17 per site plan*** SN
-***Fill Lot*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN
-***Stormwater checked on Checklist, route to Engineering*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202604248
-Issued: 2026-09-20
-Address: 60881 RIVER RIM DR, BEND, OR 97702
-Contractor: SUN FOREST CONSTRUCTION LTD
-Valuation: 644746.21
-Units: </description>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202600178</guid>
-      <title>[Bend] Re-issue approved Master PROT202508120 for "LOT 4" (of a four lot MHLD) at Hiatus Pelton development.
- - - Due to architectural design features required for this corner lot, the plans will be revised during review and no longer a true reissue (mpaule)
-**No expired or conditions, see comments**
-**No active SIMP**
-**CoB water district**SF
-**Addressing**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202600178
-Issued: 2026-09-20
-Address: 785 SW PELTON PL, BEND, OR 97702
-Contractor: Mike Barrett
-Valuation: 86383.45
-Units: </description>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604570</guid>
-      <title>[Bend] EST255 - 60928 SE Apollo Pl - Single Family Dwelling 
-
-**Avion Water**
-**No active SIMP**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202604570
-Issued: 2026-09-18
-Address: 60928 SE APOLLO PL, BEND, OR 97702
-Contractor: PAHLISCH HOMES
-Valuation: 505419.45
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603596</guid>
-      <title>[Bend] New single family residence. 3,192 living sq footage. 61130 parkwood ct bend, or 97702
-
-*avion water*
-**no relevant conditions/no active SIMPs*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202603596
-Issued: 2026-09-18
-Address: 61134 PARKWOOD CT, BEND, OR 97702
-Contractor: CTL CONSTRUCTION, INC.
-Valuation: 642665.09
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603679</guid>
-      <title>[Bend] New Construction-SFD-RE50
-*Lot 50*
-*HB2306 Pre plat Path 2, conditions added*
-*No active SIMP*SF
-*Avion water*SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603679
-Issued: 2026-09-18
-Address: 61797 SE CAMELLIA ST, BEND, OR 97702
-Contractor: MONTEVISTA HOMES
-Valuation: 323274.38
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4917-01</guid>
-      <title>[Eugene] New Manufactured Home in Park</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4917-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 26-4917-01
-Issued: 2026-09-18
-Address: 3260 CINDY ST UNIT 4, Eugene, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-030560-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW 257 SQFT DETACHED ART STUDIO WITH BATHROOM *** ET PT MT SEPARATE W/ 26 030557 000 00 RS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5252792_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-030560-000-00-RS
-Issued: 2026-09-18
-Address: 2517 SE 14TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 45212.0
-Units: </description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-030557-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NSFR WITH ATTACHED ADU, ROOF TOP PATIO AND DETACHED BIKE STORAGE/ 2 STORY/NO GARAGE/ COMPLEX/ FLAT LOT/ *** ET PT MT SEPARATE W/ 26 030560 000 00 RS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5252789_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-030557-000-00-RS
-Issued: 2026-09-18
-Address: 2517 SE 14TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 429894.0
-Units: 2</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|malheur county|541-26-000975-str</guid>
-      <title>[Malheur County] New SFD- 3 bedroom 2 full bath dwelling. 1,444 sq ft dwelling 483 sq ft garage and 160 sq ft covered patio.</title>
-      <link>https://bldgmalheurco.org/wp-content/uploads/2026/10/PermitsIssuedDetailSummarySept2026.pdf#page=26</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 541-26-000975-STR
-Issued: 2026-09-18
-Address: 817 N 4TH ST, NYSSA, OR 97913
-Contractor: 
-Valuation: 294041.69
-Units: 1</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|malheur county|541-26-000966-str</guid>
-      <title>[Malheur County] New SFD- 3 bedroom 2 full bath dwelling. 1,444 sq ft dwelling 483 sq ft garage and 168 sq ft covered patio.</title>
-      <link>https://bldgmalheurco.org/wp-content/uploads/2026/10/PermitsIssuedDetailSummarySept2026.pdf#page=25</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 541-26-000966-STR
-Issued: 2026-09-18
-Address: 912 14TH ST, VALE, OR 97918
-Contractor: 
-Valuation: 294326.01
-Units: 1</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|malheur county|541-26-000965-str</guid>
-      <title>[Malheur County] New SFD- 3 bedroom 2 full bath dwelling. 1,415 sq ft dwelling 656 sq ft garage and 100 sq ft covered patio.</title>
-      <link>https://bldgmalheurco.org/wp-content/uploads/2026/10/PermitsIssuedDetailSummarySept2026.pdf#page=25</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 541-26-000965-STR
-Issued: 2026-09-18
-Address: 922 14TH ST, VALE, OR 97918
-Contractor: 
-Valuation: 299102.72
-Units: 1</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|malheur county|541-26-000964-str</guid>
-      <title>[Malheur County] New SFD- 3 bedroom 2 full bath dwelling. 1,263 sq ft dwelling 615 sq ft garage and 112 sq ft covered patio.</title>
-      <link>https://bldgmalheurco.org/wp-content/uploads/2026/10/PermitsIssuedDetailSummarySept2026.pdf#page=25</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 541-26-000964-STR
-Issued: 2026-09-18
-Address: 910 CAMPBELL ST, VALE, OR 97918
-Contractor: 
-Valuation: 269875.49
-Units: 1</description>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603122</guid>
-      <title>[Bend] EST 143 - 20905 SE Denver Dr - Single Family 
-***Avion Water***
-***No Conditions*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603122
-Issued: 2026-09-17
-Address: 20905 SE DENVER DR, BEND, OR 97702
-Contractor: PAHLISCH HOMES
-Valuation: 407334.15
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603077</guid>
-      <title>[Bend] EST134 - 20748 SE Scout Pl - Single Family Dwelling 
-
-*avion water* 
-*Is A Fill Lot*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202603077
-Issued: 2026-09-17
-Address: 20748 SE SCOUT PL, BEND, OR 97702
-Contractor: PAHLISCH HOMES
-Valuation: 321448.29
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505582</guid>
-      <title>[Bend] Unit 3. Refer to PRSIMP 202502361
-*No conditions*
-*Active SIMP, PRSIMP202502361*SF 
-*CoB water, meter on SIMP*
-*verify addressing at issuance*SF
-*grading marked, route to Engineering*
-
-Unit 1 - PRNC202505578
-Unit 2 - PRNC202505580
-Unit 3 - PRNC202505582</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505582
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:310, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 270000.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505580</guid>
-      <title>[Bend] Unit 2. Refer to PRSIMP 202502361
-*No conditions*
-*Active SIMP, PRSIMP202502361*SF 
-*CoB water, meter on SIMP*
-*verify addressing at issuance*SF
-*grading marked, route to Engineering*
-
-Unit 1 - PRNC202505578
-Unit 2 - PRNC202505580
-Unit 3 - PRNC202505582</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505580
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:311, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294258.99
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505578</guid>
-      <title>[Bend] Unit 1. Refer to PRSIMP 202502361
-*No conditions*
-*CoB water, meter on SIMP*
-*verify addressing at issuance*
-*grading marked, route to Engineering*
-
-Unit 1 - PRNC202505578
-Unit 2 - PRNC202505580
-Unit 3 - PRNC202505582</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505578
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:312, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294258.99
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505567</guid>
-      <title>[Bend] Lot 18, Unit 4. Refer to PRSIMP202502353.
-
-*no conditions/see comments*
-*grading checked--route to engineering* 
-*multiple units - route to addressing*
-*CoB water - water meter being handled on SIMP* 
-
-****SPECIAL INSPECTION****
-Open permit PRNC202604662 for accessory structure previously started
-PRNC202503293 - Unit 1 
-PRNC202505561 - Unit 2 
-PRNC202505563 - Unit 3 
-PRNC202505567 - Unit 4</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505567
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:309, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294223.45
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505563</guid>
-      <title>[Bend] Lot 18, Unit 3. Refer to PRSIMP202502353.
-
-*no conditions/see comments*
-*grading checked--route to engineering* 
-*multiple units - route to addressing*
-*CoB water - water meter being handled on SIMP* 
-
-****SPECIAL INSPECTION****
-PRNC202604662 for accessory structure previously started
-PRNC202503293 - Unit 1 
-PRNC202505561 - Unit 2 
-PRNC202505563 - Unit 3
-PRNC202505567 - Unit 4</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505563
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:306, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294223.45
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505561</guid>
-      <title>[Bend] LOT 18, Unit 2. Refer to PRSIMP202502353.
-
-*no conditions*
-*grading checked--route to engineering* 
-*multiple units - route to addressing*
-*CoB water - water meter being handled on SIMP* 
-
-****SPECIAL INSPECTION****
-PRNC202604662 for accessory structure previously started
-PRNC202503293 - Unit 1 
-PRNC202505561 - Unit 2
-PRNC202505563 - Unit 3 
-PRNC202505567 - Unit 4</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202505561
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:307, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294223.45
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202503293</guid>
-      <title>[Bend] Unit 1. SFD Refer to open PRSIMP202502353. 
-
-*no conditions/see comments*
-*grading checked--route to engineering* 
-*multiple units - route to addressing*
-*CoB water - water meter being handled on SIMP* 
-
-****SPECIAL INSPECTION*****
-
-PRNC202604662 for accessory structure previously started reviewed on own chw
-PRNC202503293 - Unit 1
-PRNC202505561 - Unit 2 
-PRNC202505563 - Unit 3 
-PRNC202505567 - Unit 4</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202503293
-Issued: 2026-09-17
-Address: 19717 MT BACHELOR DR, UNIT:308, BEND, OR 97702
-Contractor: Hallie Development Comopany
-Valuation: 294223.45
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000819-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=7</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-000819-DWL
-Issued: 2026-09-17
-Address: 1096 SE ALEXANDER CT, HERMISTON, OR 97838
-Contractor: 
-Valuation: 305823.57
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000747-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=6</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-000747-DWL
-Issued: 2026-09-17
-Address: 1137 SE 10TH ST, HERMISTON, OR 97838
-Contractor: 
-Valuation: 353070.6
-Units: 1</description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603398</guid>
-      <title>[Bend] New SFR 2568 sqft
-*Lot 58, FILL LOT*SF
-*No active SIMP*SF
-*No conditions*SF
-*CoB water*SF
-*Route to Engineering, project proposes drywell/UIC *SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202603398
-Issued: 2026-09-16
-Address: 61230 SW GROTTO PL, BEND, OR 97702
-Contractor: Heritage Homes of Molalla
-Valuation: 561718.24
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4879-01</guid>
-      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4879-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-4879-01
-Issued: 2026-09-16
-Address: 5775 DURST ST, Eugene, OR
-Contractor: LENNAR NORTHWEST LLC
-Valuation: 384366.0
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604622</guid>
-      <title>[Bend] Brooksmill HS 15_CALLOWAY_ GL_ Combo Building Permit 
-***COB Water*** SN
-***No Conditions*** SN
-***No Active SIMPs*** SN
-COB 3/4"</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202604622
-Issued: 2026-09-16
-Address: 1291 SW SILVER LAKE BLVD, BEND, OR 97702
-Contractor: Lennar Northwest LLC
-Valuation: 357493.96
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -61,6 +61,20 @@ Units: 1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03143</guid>
+      <title>[Medford] 2 STY : 3/2 AND 1/1 - BLDG 2 of 2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03143%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-03143
+Issued: 2026-12-07
+Address: 1639 MEADOWS LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 2</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
@@ -176,6 +190,48 @@ Units: 2</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-01934</guid>
+      <title>[Medford] 2 STY : 3/2.5 - ATTACHED SFR</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01934%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-01934
+Issued: 2026-12-04
+Address: 3634 LUCHU ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-01936</guid>
+      <title>[Medford] 2 STY : 3/1.5 ATTACHED SFR</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01936%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-01936
+Issued: 2026-12-04
+Address: 3628 LUCHU ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-01937</guid>
+      <title>[Medford] 2 STY : 3/2.5 - ATTACHED SFR</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01937%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-01937
+Issued: 2026-12-04
+Address: 3622 LUCHU ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-003861-000-00-rs</guid>
       <title>[Portland] FULL PDOX MHLD BATCH NEW 4 UNIT TOWNHOUSES UNIT 4 OF 4 ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARAGE FLAT LOT/ COMPLEX/ *ET PT MT SEPARATE*
 *SEE 25-030723-RS DEMO**W/ 26-003852/53/56/61-RS W/ 26-003865-SD</title>
@@ -234,6 +290,20 @@ Contractor:
 Valuation: 151404.0
 Units: 1</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02956</guid>
+      <title>[Medford] 2 STY : 3/2 AND 1/1 - BLDG 1 of 2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02956%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-02956
+Issued: 2026-12-02
+Address: 1637 MEADOWS LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 2</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202607235</guid>
@@ -464,6 +534,20 @@ Issued: 2026-11-24
 Address: 5711 SE 136TH AVE, PORTLAND, OR
 Contractor: 
 Valuation: 8000.0
+Units: </description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|malheur county|541-26-001215-str</guid>
+      <title>[Malheur County] Engineered Unheated Vehicle Storage Building 3,459 sq ft</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=6</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 541-26-001215-STR
+Issued: 2026-11-24
+Address: 229 THUNDEREGG BLVD, NYSSA, OR 97913
+Contractor: 
+Valuation: 320339.84
 Units: </description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -721,6 +805,20 @@ Issued: 2026-11-18
 Address: 467 SW SHEVLIN HIXON DR, BEND, OR 97702
 Contractor: CHRISTIANSEN'S CONTRACTING
 Valuation: 434581.41
+Units: </description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000304-str</guid>
+      <title>[Hermiston] 3-STORY APARTMENT COMPLEX BUILDING</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=2</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 407-26-000304-STR
+Issued: 2026-11-18
+Address: 949 E DIAGONAL BLVD, HERMISTON, OR 97838
+Contractor: 
+Valuation: 993355.44
 Units: </description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1289,6 +1387,48 @@ Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000295-str</guid>
+      <title>[Hermiston] 12 UNIT 3-STORY MULTI FAMILY COMPLEX</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
+      <description>Category: MULTIFAMILY
+Score: 55
+Permit: 407-26-000295-STR
+Issued: 2026-11-04
+Address: 945 E DIAGONAL BLVD, HERMISTON, OR 97838
+Contractor: 
+Valuation: 1011785.04
+Units: 12</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000289-str</guid>
+      <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 407-26-000289-STR
+Issued: 2026-11-04
+Address: 957 E DIAGONAL BLVD, HERMISTON, OR 97838
+Contractor: 
+Valuation: 1903777.68
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000294-str</guid>
+      <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 407-26-000294-STR
+Issued: 2026-11-04
+Address: 941 E DIAGONAL BLVD, HERMISTON, OR 97838
+Contractor: 
+Valuation: 1903777.68
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606184</guid>
       <title>[Bend] PT409 - 3875 Eagle Rd - PRNC202606119-reviews happening under this one 
 *PT408 - 3877 Eagle Rd - PRNC202606184
@@ -1560,6 +1700,34 @@ Units: 143</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03421</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03421%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-03421
+Issued: 2026-11-03
+Address: 724 BUTTERS LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03422</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03422%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-03422
+Issued: 2026-11-03
+Address: 732 BUTTERS LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-038334-000-00-rs</guid>
       <title>[Portland] FULL PDOX MHLD NEW  4 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
 W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL ELECTRICAL AND PLUMBING*</title>
@@ -1721,6 +1889,48 @@ Issued: 2026-11-02
 Address: 6541 N DENVER AVE, PORTLAND, OR
 Contractor: 
 Valuation: 167401.0
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02912</guid>
+      <title>[Medford] 2 STY : 2/1.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02912%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-02912
+Issued: 2026-11-02
+Address: 1814 DRAGON TAIL PL, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02913</guid>
+      <title>[Medford] 2 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02913%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-02913
+Issued: 2026-11-02
+Address: 1810 DRAGON TAIL PL, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02914</guid>
+      <title>[Medford] 2 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02914%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-02914
+Issued: 2026-11-02
+Address: 1818 DRAGON TAIL PL, Medford, OR
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3619,260 +3829,6 @@ Contractor:
 Valuation: 179576.0
 Units: 1</description>
       <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2024-054612-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF- NEW 4 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5057114_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2024-054612-000-00-RS
-Issued: 2026-09-22
-Address: 2705 SE 67TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 135349.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2024-054607-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF- NEW 3 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5057109_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2024-054607-000-00-RS
-Issued: 2026-09-22
-Address: 2705 SE 67TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 135349.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2024-054600-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF- NEW 2 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5057102_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2024-054600-000-00-RS
-Issued: 2026-09-22
-Address: 2705 SE 67TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 135349.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2024-054589-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF- NEW 1 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/COMPLEX *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5057091_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2024-054589-000-00-RS
-Issued: 2026-09-22
-Address: 2705 SE 67TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 135349.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2022-135932-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF: NEW 4 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/  SLOPED LOT/ COMPLEX 
-***TRADE PERMITS ET, PT AND MT SEPARATE***
-W/22-135419-RS/ 22-135451-RS/ 22-135889-RS &amp; 22-135946-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/4797833_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2022-135932-000-00-RS
-Issued: 2026-09-22
-Address: 8807 SW CAPITOL HWY, PORTLAND, OR
-Contractor: 
-Valuation: 141370.0
-Units: 4</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2022-135889-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF: NEW 3 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/ SLOPED LOT/ COMPLEX ***TRADE PERMITS ET, PT AND MT SEPARATE***
-W22-135419-RS/ 22-135451-RS/ 22-135932-RS &amp; 22-135946-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/4797787_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2022-135889-000-00-RS
-Issued: 2026-09-22
-Address: 8807 SW CAPITOL HWY, PORTLAND, OR
-Contractor: 
-Valuation: 169903.0
-Units: 4</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2022-135451-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF: NEW 2 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/  SLOPED LOT/ COMPLEX ***TRADE PERMITS ET, PT AND MT SEPARATE***
-W/22-135419-RS/22-135889-RS/ 22-135932-RS &amp; 22-135946-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/4797323_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2022-135451-000-00-RS
-Issued: 2026-09-22
-Address: 8807 SW CAPITOL HWY, PORTLAND, OR
-Contractor: 
-Valuation: 165220.0
-Units: 4</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2022-135419-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF: NEW 1 OF  4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/ 1-GARAGE/  SLOPED LOT/ COMPLEX ***TRADE PERMITS ET, PT AND MT SEPARATE***
-W/22-135451-RS/ 22-135889-RS/ 22-135932-RS &amp; 22-135946-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/4797286_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2022-135419-000-00-RS
-Issued: 2026-09-22
-Address: 8807 SW CAPITOL HWY, PORTLAND, OR
-Contractor: 
-Valuation: 160833.0
-Units: 4</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202601723</guid>
-      <title>[Bend] Construction of a new single-family residence with attached garage and accessory dwelling unit (ADU) at 61520 Tanya Drive. Existing structure to be demolished under separate permit PRDE202502720.
-
-The proposed residence includes multiple levels. Work includes excavation and foundation construction, wood-framed structural systems, building envelope, roofing, windows and doors, interior construction, and installation of mechanical, electrical, and plumbing systems. Exterior work includes covered entry, patio, and associated site improvements.
-condition added chw</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 58
-Permit: PRNC202601723
-Issued: 2026-09-21
-Address: 61520 TANYA DR, BEND, OR 97702
-Contractor: Best Builds LLC
-Valuation: 1033516.0
-Units: </description>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604427</guid>
-      <title>[Bend] Application for new 4 bedroom, 2.5 bath duplex with previously approved master building and site plan applications.  
-Master Plan permit approval -  PROT202600866, Master Site plan permit approval - PROT202600865
-
-*COB Water (on PRSIMP202600179)*
-*Conditions (also see comments)*
-**Active SIMP - PRSIMP202600179**
-**4+ resi units on site, needs Planning/Engineering reviews**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 53
-Permit: PRNC202604427
-Issued: 2026-09-17
-Address: 61554 SE STONE CREEK LN, BEND, OR 97702
-Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
-Valuation: 507414.18
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604426</guid>
-      <title>[Bend] Application for new 4 bedroom, 2.5 bath duplex with previously approved master building and site plan applications.  
-Master Plan permit approval -  PROT202600866, Master Site plan permit approval - PROT202600865
-*COB Water (on PRSIMP202600179)*
-*Conditions (also see comments)*
-**Active SIMP - PRSIMP202600179**
-**4+ resi units on site, needs Planning/Engineering reviews**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 53
-Permit: PRNC202604426
-Issued: 2026-09-17
-Address: 61552 SE STONE CREEK LN, BEND, OR 97702
-Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
-Valuation: 507414.18
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604548</guid>
-      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967.
-
-*HB2306 - Path 1* 
-*CoB water - meter needed* 
-
-PRNC202604106 lot 9 - reviews happening under this application 
-PRNC202604547 - lot 10 
-PRNC202604548 - lot 11</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202604548
-Issued: 2026-09-17
-Address: 674 SW COLUMBIA ST, BEND, OR 97702
-Contractor: Christiansen's Contracting Company (QC)
-Valuation: 434581.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604547</guid>
-      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967.
-
-*HB2306 - Path 1* 
-*CoB water - meter needed* 
-
-PRNC202604106 lot 9 - reviews happening under this application 
-PRNC202604547 - lot 10 
-PRNC202604548 - lot 11</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202604547
-Issued: 2026-09-17
-Address: 672 SW COLUMBIA ST, BEND, OR 97702
-Contractor: Christiansen's Contracting Company (QC)
-Valuation: 434581.0
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604435</guid>
-      <title>[Bend] Reissue: Application for new 2 bedroom, 1 bath duplex with previously approved master building and site plan applications.  
-Master Plan permit approval - PROT202600867, Master Site plan permit approval - PROT202600865
-***COB Water (on PRSIMP202600179)*** SN
-***Conditions (also see comments)*** SN
-***Active SIMP - PRSIMP202600179*** SN
-***4+ resi units on site, needs Planning/Engineering reviews*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202604435
-Issued: 2026-09-17
-Address: 61548 SE STONE CREEK LN, BEND, OR 97702
-Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
-Valuation: 332516.1
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604432</guid>
-      <title>[Bend] **Reissue: Application for new 2 bedroom, 1 bath duplex with previously approved master building and site plan applications.  
-Master Plan permit approval - PROT202600867, Master Site plan permit approval - PROT202600865
-
-*Condition, see comments**
-*Active PRSIMP202600179*SF
-*CoB water, meter on PRSIMP202600179*SF
-**4+ resi units on site, needs Planning/Engineering review**SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202604432
-Issued: 2026-09-17
-Address: 61544 SE STONE CREEK LN, BEND, OR 97702
-Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
-Valuation: 332516.1
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
