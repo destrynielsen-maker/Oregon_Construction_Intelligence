@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:35:09+00:00",
+  "generated_at": "2026-12-08T18:31:51+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -842,6 +842,18 @@
         "Deschutes County"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "ZARZYCKI CONSTRUCTION",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 536151.0,
+      "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 53
     },
     {
       "contractor": "A & E PLUMBING LLC",

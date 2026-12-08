@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-4344-01</guid>
+      <title>[Eugene] Two-Family Dwelling</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4344-01&amp;pdf=False</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: 26-4344-01
+Issued: 2026-12-08
+Address: 2277 E IRWIN WAY UNIT A, Eugene, OR
+Contractor: ZARZYCKI CONSTRUCTION
+Valuation: 536151.0
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-3588-01</guid>
       <title>[Eugene] New EWEB pump station.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3588-01&amp;pdf=False</link>
@@ -3857,27 +3871,6 @@ Issued: 2026-09-17
 Address: 61544 SE STONE CREEK LN, BEND, OR 97702
 Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
 Valuation: 332516.1
-Units: </description>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604106</guid>
-      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967. 
-
-*HB2306 - Path 1* 
-*CoB water - meter needed* 
-
-PRNC202604106 - lot 9 - reviews happening under this application 
-PRNC202604547 - lot 10 
-PRNC202604548 - lot 11</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202604106
-Issued: 2026-09-17
-Address: 670 SW COLUMBIA ST, BEND, OR 97702
-Contractor: Christiansen's Contracting Company (QC)
-Valuation: 434581.0
 Units: </description>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
     </item>
