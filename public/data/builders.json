@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:33:10+00:00",
+  "generated_at": "2026-12-08T00:44:08+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -146,18 +146,6 @@
       "top_score": 48
     },
     {
-      "contractor": "Spring River Builders, LLC",
-      "permits_90d": 4,
-      "single_family": 0,
-      "multifamily": 4,
-      "commercial": 0,
-      "combined_valuation": 1441454.72,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
-    },
-    {
       "contractor": "DR Horton, Inc",
       "permits_90d": 4,
       "single_family": 3,
@@ -251,6 +239,18 @@
       "combined_valuation": 268239.0,
       "jurisdictions": [
         "Bend"
+      ],
+      "top_score": 48
+    },
+    {
+      "contractor": "WILDISH BUILDING CO",
+      "permits_90d": 2,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 2,
+      "combined_valuation": 2240000.0,
+      "jurisdictions": [
+        "Eugene"
       ],
       "top_score": 48
     },
@@ -350,6 +350,18 @@
         "Eugene"
       ],
       "top_score": 23
+    },
+    {
+      "contractor": "Spring River Builders, LLC",
+      "permits_90d": 2,
+      "single_family": 0,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 720727.36,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "SPRING RIVER BUILDERS LLC",
@@ -566,18 +578,6 @@
         "Deschutes County"
       ],
       "top_score": 25
-    },
-    {
-      "contractor": "WILDISH BUILDING CO",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 840000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 43
     },
     {
       "contractor": "HAPPEN BUILT LLC",
@@ -890,18 +890,6 @@
         "Redmond"
       ],
       "top_score": 20
-    },
-    {
-      "contractor": "H & B Developers",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 1,
-      "commercial": 0,
-      "combined_valuation": 455793.2,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
     },
     {
       "contractor": "PARKER NORTHWEST BUILDERS INC",
