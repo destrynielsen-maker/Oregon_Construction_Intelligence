@@ -107,7 +107,8 @@ def verify_publication(collector, accepted):
             assert success["qualifying_records"] == second["qualifying_records"] == len(accepted_keys)
             assert success["newest_permit_date"] == "2026-12-07"
 
-            exported = export_dates(json.loads((public / "permits.json").read_text())["permits"])
+            rows = json.loads((public / "permits.json").read_text())["permits"]
+            exported = export_dates(rows)
             with (public / "permits.csv").open(newline="", encoding="utf-8") as stream:
                 assert exported == export_dates(csv.DictReader(stream))
             expected = {(source, p.permit_number): p.issued_date for p in accepted.permits}
@@ -121,7 +122,12 @@ def verify_publication(collector, accepted):
                 assert additions <= accepted_keys
                 assert len(original.keys() - updated.keys()) <= len(additions)
                 assert all(original[guid] == updated[guid] for guid in original.keys() & updated.keys())
-            assert accepted_keys <= current_feeds["new-construction.xml"].keys()
+            ranked = sorted(rows, key=lambda row: (row["issued_date"], row["score"]), reverse=True)
+            expected_feed = [
+                f'{row["state"]}|{row["jurisdiction"].strip().lower()}|{row["permit_number"].strip().lower()}'
+                for row in ranked[:250]
+            ]
+            assert list(current_feeds["new-construction.xml"]) == expected_feed
             assert current_feeds["commercial.xml"] == previous_feeds["commercial.xml"]
 
             response = requests.Response()

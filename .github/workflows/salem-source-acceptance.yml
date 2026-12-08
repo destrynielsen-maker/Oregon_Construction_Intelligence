@@ -98,7 +98,8 @@ jobs:
               assert before.keys() <= after.keys()
               assert all(after[key].issued_date == permit.issued_date for key, permit in before.items())
               data = root / "public/data"
-              published = export_map(json.loads((data / "permits.json").read_text())["permits"])
+              published_rows = json.loads((data / "permits.json").read_text())["permits"]
+              published = export_map(published_rows)
               with (data / "permits.csv").open(newline="", encoding="utf-8") as stream:
                   assert published == export_map(csv.DictReader(stream))
               assert old_use.items() <= published.items()
@@ -111,7 +112,12 @@ jobs:
                   assert all(guid.startswith("OR|salem|") for guid in additions)
                   assert len(original.keys() - updated.keys()) <= len(additions)
                   assert all(original[guid] == updated[guid] for guid in original.keys() & updated.keys())
-              assert all(f"OR|salem|{number.lower()}" in new_feeds["new-construction.xml"] for number in by_id)
+              ranked = sorted(published_rows, key=lambda row: (row["issued_date"], row["score"]), reverse=True)
+              expected_feed = [
+                  f'{row["state"]}|{row["jurisdiction"].strip().lower()}|{row["permit_number"].strip().lower()}'
+                  for row in ranked[:250]
+              ]
+              assert list(new_feeds["new-construction.xml"]) == expected_feed
               print(result.note)
               print("Salem permits:", len(by_id), "Newest:", max(permit.issued_date for permit in by_id.values()))
               print("Controls:", [(number, by_id[number].issued_date) for number in expected])
