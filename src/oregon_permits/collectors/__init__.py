@@ -7,6 +7,7 @@ from .hillsboro import HillsboroCollector
 from .portland import PortlandCollector
 from .hermiston import HermistonCollector
 from .malheur import MalheurCollector
+from .medford import MedfordCollector
 from .ontario import BakerCityCollector, LaGrandeCollector, OntarioCollector
 from .pendleton import PendletonCollector
 from .redmond import RedmondCollector
@@ -16,5 +17,5 @@ COLLECTORS = [
     PortlandCollector(), EugeneCollector(), BendCollector(), HillsboroCollector(),
     GreshamCollector(), BeavertonCollector(), HermistonCollector(), MalheurCollector(), OntarioCollector(),
     LaGrandeCollector(), BakerCityCollector(), PendletonCollector(), RedmondCollector(), DeschutesCountyCollector(),
-    SalemCollector(),
+    SalemCollector(), MedfordCollector(),
 ]
