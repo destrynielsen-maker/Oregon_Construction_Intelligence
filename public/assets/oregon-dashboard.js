@@ -57,6 +57,9 @@
         searchParams.has('log')) ||
       (['aca-oregon.accela.com', 'aca-prod.accela.com'].includes(hostname) &&
         pathname.toLowerCase().endsWith('/capdetail.aspx') && searchParams.has('capID1')) ||
+      (hostname === 'services.arcgis.com' &&
+        pathname === '/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query' &&
+        /^FOLDERRSN = [1-9]\d*$/.test(searchParams.get('where') || '')) ||
       (hostname === 'greshamor-energovweb.tylerhost.net' && hash.startsWith('#/permit/'));
     const specificPage =
       (hostname === 'webapps.deschutes.org' && pathname === '/CDDPermits/' && searchParams.has('page')) ||
