@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:38:27+00:00",
+  "generated_at": "2026-12-08T12:35:09+00:00",
   "issuer": "Deschutes County",
   "permits": [
     {
@@ -18,13 +18,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&EndDate=2026-12-08&sort=permitID&sortdir=ASC&page=1",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&EndDate=2026-12-08&sort=permitID&sortdir=ASC&page=2",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004552-dwl",
@@ -48,7 +48,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-005305-dwl",
@@ -72,7 +72,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003881-dwl",
@@ -96,7 +96,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-002297-dwl",
@@ -120,7 +120,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004338-dwl",
@@ -144,7 +144,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004802-dwl",
@@ -168,7 +168,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003885-dwl",
@@ -192,7 +192,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-006078-dwl",
@@ -216,7 +216,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003596-dwl",
@@ -240,7 +240,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004696-dwl",
@@ -264,7 +264,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004426-dwl",
@@ -288,7 +288,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004529-dwl",
@@ -312,7 +312,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004741-dwl",
@@ -336,7 +336,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004153-dwl",
@@ -360,7 +360,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-001733-dwl",
@@ -384,7 +384,55 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-08T06:38:27+00:00"
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
+    },
+    {
+      "key": "OR|deschutes county|247-26-005801-dwl",
+      "state": "OR",
+      "jurisdiction": "Deschutes County",
+      "permit_number": "247-26-005801-DWL",
+      "issued_date": "2026-12-07",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD W/ ATTACHED GARAGE",
+      "address": "823 HIGHLAND VIEW LOOP REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 497081.9,
+      "contractor": "A & E PLUMBING LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&EndDate=2026-12-08&sort=permitID&sortdir=ASC&page=3",
+      "classification": "SINGLE_FAMILY",
+      "qualifies": true,
+      "score": 20,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-08T12:35:09+00:00",
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
+    },
+    {
+      "key": "OR|deschutes county|247-26-004885-dwl",
+      "state": "OR",
+      "jurisdiction": "Deschutes County",
+      "permit_number": "247-26-004885-DWL",
+      "issued_date": "2026-12-07",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD",
+      "address": "53172 ANDREWS RD LA PINE, OR 97739",
+      "units": 1,
+      "valuation": 254238.4,
+      "contractor": null,
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&EndDate=2026-12-08&sort=permitID&sortdir=ASC&page=2",
+      "classification": "SINGLE_FAMILY",
+      "qualifies": true,
+      "score": 15,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-08T12:35:09+00:00",
+      "last_seen_at": "2026-12-08T12:35:09+00:00"
     }
   ]
 }

@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-005801-dwl</guid>
+      <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 247-26-005801-DWL
+Issued: 2026-12-07
+Address: 823 HIGHLAND VIEW LOOP REDMOND, OR 97756
+Contractor: A &amp; E PLUMBING LLC
+Valuation: 497081.9
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
+      <title>[Deschutes County] NEW SFD</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 247-26-004885-DWL
+Issued: 2026-12-07
+Address: 53172 ANDREWS RD LA PINE, OR 97739
+Contractor: 
+Valuation: 254238.4
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202605931</guid>
       <title>[Bend] NEW CONSTRUCTION SINGLE-FAMILY RESIDENCE WITH ATTACHED GARAGE
 rte to engineering for wood village
@@ -228,7 +256,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004638-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004638-DWL
@@ -3892,40 +3920,6 @@ Issued: 2026-09-16
 Address: 1291 SW SILVER LAKE BLVD, BEND, OR 97702
 Contractor: Lennar Northwest LLC
 Valuation: 357493.96
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604543</guid>
-      <title>[Bend] OLD FARM HS 8_ BURTON_ FEL_ Combo Building Permit 
-***Roats Water (voided water meter permit)*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202604543
-Issued: 2026-09-16
-Address: 61530 PARRELL RD, BEND, OR 97702
-Contractor: Lennar Northwest LLC
-Valuation: 292416.28
-Units: </description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202508214</guid>
-      <title>[Bend] NEW SINGLE FAMILY HOME SKY VISTA LOT 47
-***COB Water*** SN
-***No Conditions*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202508214
-Issued: 2026-09-16
-Address: 21270 BEALL DR, BEND, OR 97701
-Contractor: STONE BRIDGE HOMES NW LLC
-Valuation: 448824.1
 Units: </description>
       <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:38:27+00:00",
+  "generated_at": "2026-12-08T12:35:09+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -362,6 +362,18 @@
         "Bend"
       ],
       "top_score": 48
+    },
+    {
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "permits_90d": 2,
+      "single_family": 0,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 611549.5700000001,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "SPRING RIVER BUILDERS LLC",
@@ -830,6 +842,18 @@
         "Deschutes County"
       ],
       "top_score": 25
+    },
+    {
+      "contractor": "A & E PLUMBING LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 497081.9,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 20
     },
     {
       "contractor": "BINEHAM CONSTRUCTION",

@@ -5,9 +5,37 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000649-DWL
+Issued: 2026-12-07
+Address: 580 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 303848.99
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000648-DWL
+Issued: 2026-12-07
+Address: 588 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 307700.58
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -3961,52 +3989,6 @@ Issued: 2026-09-03
 Address: 1232 NE BEAR CREEK RD, BEND, OR 97701
 Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
 Valuation: 457738.56
-Units: </description>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505658</guid>
-      <title>[Bend] Parrell RD Lots 17-23
-PRNC202505590 - Plans reviewed under this permit
-PRNC202505653 - lot 18
-PRNC202505654 - lot 19
-PRNC202505655 - lot 20
-PRNC202505656 - lot 21
-PRNC202505657 - lot 22
-PRNC202505658 - lot 23
-*conditions and comments added*
-**Roats water**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202505658
-Issued: 2026-09-03
-Address: 61033 SE BUXTON LOOP, BEND, OR 97702
-Contractor: D.R. HORTON
-Valuation: 275024.35
-Units: </description>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202505657</guid>
-      <title>[Bend] Parrell RD Lots 17-23
-PRNC202505590 - Plans reviewed under this permit
-PRNC202505653 - lot 18
-PRNC202505654 - lot 19
-PRNC202505655 - lot 20
-PRNC202505656 - lot 21
-PRNC202505657 - lot 22
-PRNC202505658 - lot 23
-*conditions and comments added*
-**Roats water**</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202505657
-Issued: 2026-09-03
-Address: 61031 SE BUXTON LOOP, BEND, OR 97702
-Contractor: D.R. HORTON
-Valuation: 267105.84
 Units: </description>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
     </item>
