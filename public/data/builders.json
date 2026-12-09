@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:39:50+00:00",
+  "generated_at": "2026-12-09T18:33:18+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -50,6 +50,18 @@
       "top_score": 53
     },
     {
+      "contractor": "STONE BRIDGE HOMES NW LLC",
+      "permits_90d": 7,
+      "single_family": 7,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 3591364.65,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 28
+    },
+    {
       "contractor": "Hallie Development Comopany",
       "permits_90d": 7,
       "single_family": 7,
@@ -60,18 +72,6 @@
         "Bend"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "STONE BRIDGE HOMES NW LLC",
-      "permits_90d": 6,
-      "single_family": 6,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 3046860.12,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
     },
     {
       "contractor": "CHRISTIANSEN'S CONTRACTING",
@@ -96,6 +96,18 @@
         "Beaverton"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "DR Horton, Inc",
+      "permits_90d": 6,
+      "single_family": 5,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 2170730.83,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "HIVE DEVELOPMENT LLC",
@@ -128,18 +140,6 @@
       "multifamily": 5,
       "commercial": 0,
       "combined_valuation": 2160819.8,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
-    },
-    {
-      "contractor": "DR Horton, Inc",
-      "permits_90d": 4,
-      "single_family": 3,
-      "multifamily": 1,
-      "commercial": 0,
-      "combined_valuation": 1401795.95,
       "jurisdictions": [
         "Bend"
       ],

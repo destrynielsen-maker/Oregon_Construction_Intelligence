@@ -5,6 +5,55 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202602957</guid>
+      <title>[Bend] NEW SINGLE FAMILY HOME, COUNTRYSIDE LOT 149
+*COB Water 3/4"*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 28
+Permit: PRNC202602957
+Issued: 2026-12-08
+Address: 61209 SE WAGYU DR, BEND, OR 97702
+Contractor: STONE BRIDGE HOMES NW LLC
+Valuation: 544504.53
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601973</guid>
+      <title>[Bend] SR Lot 166
+
+*no conditions/no active SIMPs* 
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202601973
+Issued: 2026-12-08
+Address: 21345 SE KILIMANJARO LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 426292.48
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601965</guid>
+      <title>[Bend] SR Lot 167
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No relevant SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202601965
+Issued: 2026-12-08
+Address: 21341 SE KILIMANJARO LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 342642.4
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005801-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
@@ -3764,51 +3813,6 @@ Contractor: TAYLOR MORRISON
 Valuation: 399074.94
 Units: </description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|beaverton|r2026-02124</guid>
-      <title>[Beaverton] SCHOLLS HEIGHTS LOT 43</title>
-      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: R2026-02124
-Issued: 2026-09-23
-Address: 18680 SW SUGARLOAF LN BEAVERTON OR 97007
-Contractor: TAYLOR MORRISON
-Valuation: 399074.94
-Units: </description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000672-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=4</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-000672-DWL
-Issued: 2026-09-23
-Address: 936 E MAPLE BROOK AVE, HERMISTON, OR 97838
-Contractor: 
-Valuation: 303408.51
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202603988</guid>
-      <title>[Bend] New Construction-SFD-RE53
-***Avion Water*** SN
-***HB2306 - Rosengarth Estates Phase 4 - Pre plat review path 2*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202603988
-Issued: 2026-09-22
-Address: 61809 SE CAMELLIA ST, BEND, OR 97702
-Contractor: CLOUDCREST HOMES LLC
-Valuation: 566708.7
-Units: </description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

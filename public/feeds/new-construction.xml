@@ -19,6 +19,55 @@ Units: </description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202602957</guid>
+      <title>[Bend] NEW SINGLE FAMILY HOME, COUNTRYSIDE LOT 149
+*COB Water 3/4"*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 28
+Permit: PRNC202602957
+Issued: 2026-12-08
+Address: 61209 SE WAGYU DR, BEND, OR 97702
+Contractor: STONE BRIDGE HOMES NW LLC
+Valuation: 544504.53
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601973</guid>
+      <title>[Bend] SR Lot 166
+
+*no conditions/no active SIMPs* 
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202601973
+Issued: 2026-12-08
+Address: 21345 SE KILIMANJARO LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 426292.48
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601965</guid>
+      <title>[Bend] SR Lot 167
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No relevant SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202601965
+Issued: 2026-12-08
+Address: 21341 SE KILIMANJARO LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 342642.4
+Units: </description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-3588-01</guid>
       <title>[Eugene] New EWEB pump station.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3588-01&amp;pdf=False</link>
@@ -3755,51 +3804,6 @@ Issued: 2026-11-02
 Address: 6635 SE FLAVEL ST, PORTLAND, OR
 Contractor: 
 Valuation: 268101.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008810-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 8 OF 8 UNIT H COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230125_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008810-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008809-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 7 OF 8 UNIT G COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230124_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008809-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008806-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 6 OF 8 UNIT F COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230121_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008806-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>

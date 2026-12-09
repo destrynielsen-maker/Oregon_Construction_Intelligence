@@ -368,6 +368,22 @@ Units: </description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202608075</guid>
+      <title>[Bend] THE PROJECT CONSISTS OF THE REPLACEMENT OF THE PREVIOUS BEND SENIOR HIGH SCHOOL THEATER BUILDING FOR THE BEND LA PINE SCHOOL DISTRICT **Theater** [joconnor @ 12/01/2026 1:08 PM]
+
+*****THis is a cloned permit for the purposes of inspections only. Original permit PRNC202600489 is for reviews and documents. [joconnor @ 12/08/2026 2:16 PM]*****</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 58
+Permit: PRNC202608075
+Issued: 2026-10-21
+Address: 245 NE 9TH ST, BEND, OR 97701
+Contractor: 
+Valuation: 29000000.0
+Units: </description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-060934-000-00-co</guid>
       <title>[Portland] PDOX PS - NEW CHEMICAL CONTAINMENT CANOPY AND ASSOCIATED EQUIPMENT w/25 083715-REV-01-CO</title>
       <link>https://www.portlandmaps.com/detail/permit/5284335_did/</link>
@@ -951,6 +967,23 @@ TECH: MARGARET</title>
       <description>Category: COMMERCIAL
 Score: 63
 Permit: PRNC202408363
+Issued: 2026-07-24
+Address: 7 NW BOND ST, BEND, OR 97703
+Contractor: Lease Crutcher Lewis, LLC
+Valuation: 23851467.0
+Units: </description>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202608074</guid>
+      <title>[Bend] 5 stories total of hotel, restaurant, spa and parking garage. 2 stories of Type VB wood construction over 3 stories Type IA podium consisting of PT concrete slabs and columns. Indoor pools and spa are located on Levels 2 and 3, and outdoor pools and spa located on Level 3 roof. A restaurant with a commercial kitchen is located on Level 1, and a small cafe is located on Level 3.
+****THIS IS A CLONED PERMIT - USE THIS ONE FOR SCHEDULING INSPECTIONS AND COMPLETING INSPECTIONS****** Please refer to the permit PRNC202408363 for plans and documents********
+***SIMP PRSIMP202408370***
+TECH: MARGARET</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 63
+Permit: PRNC202608074
 Issued: 2026-07-24
 Address: 7 NW BOND ST, BEND, OR 97703
 Contractor: Lease Crutcher Lewis, LLC
@@ -3725,34 +3758,6 @@ Contractor: Hardway Fab Co LLC
 Valuation: 30000.0
 Units: </description>
       <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-035773-000-00-co</guid>
-      <title>[Portland] GARDEN BROS CIRCUS - temporary circus tents, big top tent 157'x235', entrance tent 40'x40', assembled seating.  NO ANIMALS Event 5/29/25 - 6/1/25 ***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5150317_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-035773-000-00-CO
-Issued: 2025-05-29
-Address: 1940 N VICTORY BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 103928.0
-Units: </description>
-      <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-012351-000-00-co</guid>
-      <title>[Portland] PDOX PS - DEVELOP PUBLIC PLAZA TO INCLUDE OVERHEAD FABRIC CANOPY, PLANTERS, TREES, DOG RUN, AND STORAGE CONTAINER. NEW PERIMETER FENCING WITH GATES TO BE REMAIN OPEN DURING PARK HOURS.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5125942_did/</link>
-      <description>Category: COMMERCIAL
-Score: 40
-Permit: 2025-012351-000-00-CO
-Issued: 2025-05-28
-Address: 800 SW HARVEY MILK ST, PORTLAND, OR
-Contractor: 
-Valuation: 4000000.0
-Units: </description>
-      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
