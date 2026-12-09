@@ -21,7 +21,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -35,7 +35,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -63,7 +63,7 @@ Units: 2</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -176,14 +176,14 @@ Units: 2</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-01934</guid>
+      <guid isPermaLink="false">OR|medford|brnw26-01937</guid>
       <title>[Medford] 2 STY : 3/2.5 - ATTACHED SFR</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01934%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01937%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: BRNW26-01934
+Permit: BRNW26-01937
 Issued: 2026-12-04
-Address: 3634 LUCHU ST, Medford, OR
+Address: 3622 LUCHU ST, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -204,14 +204,14 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-01937</guid>
+      <guid isPermaLink="false">OR|medford|brnw26-01934</guid>
       <title>[Medford] 2 STY : 3/2.5 - ATTACHED SFR</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01937%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-01934%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: BRNW26-01937
+Permit: BRNW26-01934
 Issued: 2026-12-04
-Address: 3622 LUCHU ST, Medford, OR
+Address: 3634 LUCHU ST, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -926,7 +926,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001296-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) TOWNHOME 1058 SQ FT DWL W/461 SQFT GARAGE 32 SQFT PORCH/DECK (3 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-001296-DWL
@@ -940,7 +940,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001250-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) TOWNHOME 800 SQ FT DWL W/461 SQFT GARAGE 40 SQFT PORCH/DECK (2 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-001250-DWL
@@ -1142,20 +1142,6 @@ Units: 12</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000289-str</guid>
-      <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
-      <description>Category: MULTIFAMILY
-Score: 50
-Permit: 407-26-000289-STR
-Issued: 2026-11-04
-Address: 957 E DIAGONAL BLVD, HERMISTON, OR 97838
-Contractor: 
-Valuation: 1903777.68
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|hermiston|407-26-000294-str</guid>
       <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
       <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
@@ -1164,6 +1150,20 @@ Score: 50
 Permit: 407-26-000294-STR
 Issued: 2026-11-04
 Address: 941 E DIAGONAL BLVD, HERMISTON, OR 97838
+Contractor: 
+Valuation: 1903777.68
+Units: </description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000289-str</guid>
+      <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
+      <description>Category: MULTIFAMILY
+Score: 50
+Permit: 407-26-000289-STR
+Issued: 2026-11-04
+Address: 957 E DIAGONAL BLVD, HERMISTON, OR 97838
 Contractor: 
 Valuation: 1903777.68
 Units: </description>
@@ -1427,20 +1427,6 @@ Units: 143</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03421</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03421%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: BRNW26-03421
-Issued: 2026-11-03
-Address: 724 BUTTERS LN, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|medford|brnw26-03422</guid>
       <title>[Medford] 1 STY : 3/2</title>
       <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03422%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
@@ -1449,6 +1435,20 @@ Score: 40
 Permit: BRNW26-03422
 Issued: 2026-11-03
 Address: 732 BUTTERS LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03421</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03421%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: BRNW26-03421
+Issued: 2026-11-03
+Address: 724 BUTTERS LN, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1620,14 +1620,14 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02912</guid>
-      <title>[Medford] 2 STY : 2/1.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02912%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|medford|brnw26-02914</guid>
+      <title>[Medford] 2 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02914%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: BRNW26-02912
+Permit: BRNW26-02914
 Issued: 2026-11-02
-Address: 1814 DRAGON TAIL PL, Medford, OR
+Address: 1818 DRAGON TAIL PL, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1648,14 +1648,14 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02914</guid>
-      <title>[Medford] 2 STY : 3/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02914%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|medford|brnw26-02912</guid>
+      <title>[Medford] 2 STY : 2/1.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02912%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: MULTIFAMILY
 Score: 40
-Permit: BRNW26-02914
+Permit: BRNW26-02912
 Issued: 2026-11-02
-Address: 1818 DRAGON TAIL PL, Medford, OR
+Address: 1814 DRAGON TAIL PL, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>

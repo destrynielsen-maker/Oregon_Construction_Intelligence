@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:30:24+00:00",
+  "generated_at": "2026-12-09T00:45:46+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -96,18 +96,6 @@
         "Beaverton"
       ],
       "top_score": 20
-    },
-    {
-      "contractor": "Spring River Builders LLC",
-      "permits_90d": 6,
-      "single_family": 0,
-      "multifamily": 6,
-      "commercial": 0,
-      "combined_valuation": 1751961.12,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 53
     },
     {
       "contractor": "HIVE DEVELOPMENT LLC",
@@ -352,18 +340,6 @@
       "top_score": 23
     },
     {
-      "contractor": "Spring River Builders, LLC",
-      "permits_90d": 2,
-      "single_family": 0,
-      "multifamily": 2,
-      "commercial": 0,
-      "combined_valuation": 720727.36,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
-    },
-    {
       "contractor": "BLUE COLLAR INVESTMENTS LLC",
       "permits_90d": 2,
       "single_family": 0,
@@ -374,18 +350,6 @@
         "Redmond"
       ],
       "top_score": 45
-    },
-    {
-      "contractor": "SPRING RIVER BUILDERS LLC",
-      "permits_90d": 2,
-      "single_family": 0,
-      "multifamily": 2,
-      "commercial": 0,
-      "combined_valuation": 583987.04,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 53
     },
     {
       "contractor": "AKAMAI BUILDERS LLC",
@@ -784,18 +748,6 @@
       "top_score": 53
     },
     {
-      "contractor": "Evolve Building & Development",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 579298.48,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
-    },
-    {
       "contractor": "Stone Bridge Homes NW, LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -996,6 +948,18 @@
       "combined_valuation": 368677.02,
       "jurisdictions": [
         "Eugene"
+      ],
+      "top_score": 48
+    },
+    {
+      "contractor": "Spring River Builders, LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 360363.68,
+      "jurisdictions": [
+        "Bend"
       ],
       "top_score": 48
     },

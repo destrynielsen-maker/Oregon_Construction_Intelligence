@@ -7,7 +7,7 @@
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005801-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-005801-DWL
@@ -15,20 +15,6 @@ Issued: 2026-12-07
 Address: 823 HIGHLAND VIEW LOOP REDMOND, OR 97756
 Contractor: A &amp; E PLUMBING LLC
 Valuation: 497081.9
-Units: 1</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
-      <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 247-26-004885-DWL
-Issued: 2026-12-07
-Address: 53172 ANDREWS RD LA PINE, OR 97739
-Contractor: 
-Valuation: 254238.4
 Units: 1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -43,6 +29,20 @@ Issued: 2026-12-07
 Address: 1639 IZZY HILL RD, Medford, OR
 Contractor: 
 Valuation: 
+Units: 1</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
+      <title>[Deschutes County] NEW SFD</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 247-26-004885-DWL
+Issued: 2026-12-07
+Address: 53172 ANDREWS RD LA PINE, OR 97739
+Contractor: 
+Valuation: 254238.4
 Units: 1</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -268,20 +268,6 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03246</guid>
-      <title>[Medford] 1 STY : 3/2 **DEF**</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03246%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-03246
-Issued: 2026-12-04
-Address: 188 MELLECKER WAY, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|medford|brnw26-03247</guid>
       <title>[Medford] 1 STY : 3/2 - **DEF**</title>
       <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03247%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
@@ -296,9 +282,23 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03246</guid>
+      <title>[Medford] 1 STY : 3/2 **DEF**</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03246%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03246
+Issued: 2026-12-04
+Address: 188 MELLECKER WAY, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004638-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004638-DWL
@@ -312,7 +312,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004552-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004552-DWL
@@ -452,20 +452,6 @@ Units: </description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02602</guid>
-      <title>[Medford] 2 STY : 4/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02602%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-02602
-Issued: 2026-12-01
-Address: 1632 IZZY HILL RD, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|medford|brnw26-03352</guid>
       <title>[Medford] 2 STY : 4/2.5</title>
       <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03352%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
@@ -480,9 +466,23 @@ Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02602</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02602%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02602
+Issued: 2026-12-01
+Address: 1632 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005305-dwl</guid>
       <title>[Deschutes County] NEW SFD WITH GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-005305-DWL
@@ -516,7 +516,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003881-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-003881-DWL
@@ -530,7 +530,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-002297-dwl</guid>
       <title>[Deschutes County] new SfD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-25&amp;EndDate=2026-12-09&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-002297-DWL
@@ -586,7 +586,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004338-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-24&amp;EndDate=2026-12-08&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-004338-DWL
@@ -675,7 +675,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003885-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ATTACHED SHOP</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-003885-DWL
@@ -689,7 +689,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004802-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004802-DWL
@@ -814,20 +814,6 @@ Units: </description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-001159-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-001159-DWL
-Issued: 2026-11-23
-Address: 1046 SE COLUMBIA DR, HERMISTON, OR 97838
-Contractor: 
-Valuation: 246186.69
-Units: 1</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|hermiston|407-26-001160-dwl</guid>
       <title>[Hermiston] 4 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
       <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=7</link>
@@ -838,6 +824,20 @@ Issued: 2026-11-23
 Address: 1095 SE COLUMBIA DR, HERMISTON, OR 97838
 Contractor: 
 Valuation: 353070.6
+Units: 1</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001159-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001159-DWL
+Issued: 2026-11-23
+Address: 1046 SE COLUMBIA DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 246186.69
 Units: 1</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -861,7 +861,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003596-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-003596-DWL
@@ -890,7 +890,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-006078-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE W/ LA</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-006078-DWL
@@ -898,34 +898,6 @@ Issued: 2026-11-20
 Address: 15804 SUNRISE BLVD LA PINE, OR 97739
 Contractor: DESCHUTES VACUUM &amp; SHEET METAL INC
 Valuation: 353983.54
-Units: 1</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|beaverton|r2026-03980</guid>
-      <title>[Beaverton] LOLICH FARMS SCHOLLS HEIGHTS LOT 129</title>
-      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: R2026-03980
-Issued: 2026-11-20
-Address: 18630 SW BUCKHORN DR BEAVERTON OR 97007
-Contractor: 
-Valuation: 479048.37
-Units: </description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02592</guid>
-      <title>[Medford] 2 STY : 4/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02592%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-02592
-Issued: 2026-11-20
-Address: 1607 RESA LN, Medford, OR
-Contractor: 
-Valuation: 
 Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -944,9 +916,37 @@ Units: 1</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02592</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02592%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02592
+Issued: 2026-11-20
+Address: 1607 RESA LN, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|beaverton|r2026-03980</guid>
+      <title>[Beaverton] LOLICH FARMS SCHOLLS HEIGHTS LOT 129</title>
+      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: R2026-03980
+Issued: 2026-11-20
+Address: 18630 SW BUCKHORN DR BEAVERTON OR 97007
+Contractor: 
+Valuation: 479048.37
+Units: </description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004426-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004426-DWL
@@ -972,20 +972,6 @@ Units: </description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-004696-dwl</guid>
-      <title>[Deschutes County] REPLACEMENT -New single family 1 Bed, 1 Bath, 504 sqft dwelling.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 247-26-004696-DWL
-Issued: 2026-11-19
-Address: 64855 MCGRATH RD BEND, OR 97701
-Contractor: 
-Valuation: 90774.72
-Units: 1</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|medford|brnw26-03765</guid>
       <title>[Medford] 1 STY : 4/3</title>
       <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03765%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
@@ -996,6 +982,20 @@ Issued: 2026-11-19
 Address: 3075 UMPQUA DR, Medford, OR
 Contractor: 
 Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-004696-dwl</guid>
+      <title>[Deschutes County] REPLACEMENT -New single family 1 Bed, 1 Bath, 504 sqft dwelling.</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 247-26-004696-DWL
+Issued: 2026-11-19
+Address: 64855 MCGRATH RD BEND, OR 97701
+Contractor: 
+Valuation: 90774.72
 Units: 1</description>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1084,20 +1084,6 @@ Units: </description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-004529-dwl</guid>
-      <title>[Deschutes County] NEW SFD WITH ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 247-26-004529-DWL
-Issued: 2026-11-17
-Address: 66444 REBECCA LN BEND, OR 97701
-Contractor: 
-Valuation: 488617.67
-Units: 1</description>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|medford|brnw26-03623</guid>
       <title>[Medford] 1 STY : 4/2</title>
       <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03623%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
@@ -1112,9 +1098,23 @@ Units: 1</description>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-004529-dwl</guid>
+      <title>[Deschutes County] NEW SFD WITH ATTACHED GARAGE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 247-26-004529-DWL
+Issued: 2026-11-17
+Address: 66444 REBECCA LN BEND, OR 97701
+Contractor: 
+Valuation: 488617.67
+Units: 1</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004741-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-004741-DWL
@@ -1202,16 +1202,16 @@ Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-001155-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
+      <guid isPermaLink="false">OR|malheur county|541-26-000974-str</guid>
+      <title>[Malheur County] New SFD- 4 Bedroom, 2 - full baths 1- 1/2 bath 1,637 sq ft dwelling, 550 sq ft garage,  120 sq ft covered patio</title>
+      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 407-26-001155-DWL
+Permit: 541-26-000974-STR
 Issued: 2026-11-13
-Address: 1230 NE EMERALD DR, HERMISTON, OR 97838
+Address: 823 N 4TH ST, NYSSA, OR 97913
 Contractor: 
-Valuation: 241940.04
+Valuation: 331334.34
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1230,16 +1230,16 @@ Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|malheur county|541-26-000974-str</guid>
-      <title>[Malheur County] New SFD- 4 Bedroom, 2 - full baths 1- 1/2 bath 1,637 sq ft dwelling, 550 sq ft garage,  120 sq ft covered patio</title>
-      <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
+      <guid isPermaLink="false">OR|hermiston|407-26-001155-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=6</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 541-26-000974-STR
+Permit: 407-26-001155-DWL
 Issued: 2026-11-13
-Address: 823 N 4TH ST, NYSSA, OR 97913
+Address: 1230 NE EMERALD DR, HERMISTON, OR 97838
 Contractor: 
-Valuation: 331334.34
+Valuation: 241940.04
 Units: 1</description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1263,7 +1263,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004153-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004153-DWL
@@ -1277,7 +1277,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001877-dwl</guid>
       <title>[Redmond] NEW SFD 2088 SQ FT DWL W/990 SQFT GARAGE 864 SQFT PORCH/DECK (3 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-001877-DWL
@@ -1345,14 +1345,28 @@ Units: </description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|la grande|489-26-001058-str</guid>
-      <title>[La Grande] New SFD - 3 bedroom, 2 bathrooms under master plan review</title>
-      <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=000XG&amp;agencyCode=LAGRANDE&amp;IsToShowInspection=</link>
+      <guid isPermaLink="false">OR|medford|brnw26-02623</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02623%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 489-26-001058-STR
+Permit: BRNW26-02623
 Issued: 2026-11-12
-Address: 1106 Y AVE, La Grande OR 97850
+Address: 4231 BELLA ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02595</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02595%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02595
+Issued: 2026-11-12
+Address: 4223 BELLA ST, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1387,28 +1401,14 @@ Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02595</guid>
-      <title>[Medford] 2 STY : 4/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02595%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|la grande|489-26-001058-str</guid>
+      <title>[La Grande] New SFD - 3 bedroom, 2 bathrooms under master plan review</title>
+      <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=000XG&amp;agencyCode=LAGRANDE&amp;IsToShowInspection=</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BRNW26-02595
+Permit: 489-26-001058-STR
 Issued: 2026-11-12
-Address: 4223 BELLA ST, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02623</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02623%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-02623
-Issued: 2026-11-12
-Address: 4231 BELLA ST, Medford, OR
+Address: 1106 Y AVE, La Grande OR 97850
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -1417,7 +1417,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001661-dwl</guid>
       <title>[Redmond] NEW SFD 2285 SQ FT DWL W/ 627 SQ FT GARAGE AND 365 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH) - MODEL HOME/SALES OFFICE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-001661-DWL
@@ -1541,16 +1541,16 @@ Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-001733-dwl</guid>
-      <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-09&amp;EndDate=2026-11-23&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <guid isPermaLink="false">OR|medford|brnw25-02980</guid>
+      <title>[Medford] 2 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW25-02980%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 247-26-001733-DWL
+Permit: BRNW25-02980
 Issued: 2026-11-10
-Address: 18876 CHOCTAW RD BEND, OR 97702
+Address: 4096 FIELDBROOK AVE, Medford, OR
 Contractor: 
-Valuation: 375416.37
+Valuation: 
 Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1569,16 +1569,16 @@ Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw25-02980</guid>
-      <title>[Medford] 2 STY : 3/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW25-02980%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|deschutes county|247-26-001733-dwl</guid>
+      <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BRNW25-02980
+Permit: 247-26-001733-DWL
 Issued: 2026-11-10
-Address: 4096 FIELDBROOK AVE, Medford, OR
+Address: 18876 CHOCTAW RD BEND, OR 97702
 Contractor: 
-Valuation: 
+Valuation: 375416.37
 Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1656,16 +1656,16 @@ Units: 1</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-001072-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
+      <guid isPermaLink="false">OR|medford|brnw26-03555</guid>
+      <title>[Medford] 1 STY : 3/2.5 ATTACHED 3 CAR GARAGE</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03555%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 407-26-001072-DWL
+Permit: BRNW26-03555
 Issued: 2026-11-09
-Address: 1099 SE ALEXANDER CT, HERMISTON, OR 97838
+Address: 212 RESERVE CIR, Medford, OR
 Contractor: 
-Valuation: 236354.04
+Valuation: 
 Units: 1</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1684,16 +1684,16 @@ Units: 1</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03555</guid>
-      <title>[Medford] 1 STY : 3/2.5 ATTACHED 3 CAR GARAGE</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03555%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|hermiston|407-26-001072-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BRNW26-03555
+Permit: 407-26-001072-DWL
 Issued: 2026-11-09
-Address: 212 RESERVE CIR, Medford, OR
+Address: 1099 SE ALEXANDER CT, HERMISTON, OR 97838
 Contractor: 
-Valuation: 
+Valuation: 236354.04
 Units: 1</description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2092,20 +2092,6 @@ Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-001071-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BEDROOM SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-001071-DWL
-Issued: 2026-11-02
-Address: 1123 SE COLUMBIA DR, HERMISTON, OR 97838
-Contractor: 
-Valuation: 353070.6
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|malheur county|541-26-001119-str</guid>
       <title>[Malheur County] New SFD-2 bedroom 2 full bathroom 1,740 sq ft dwelling, 759 sq ft garage, 576 sq ft covered patio</title>
       <link>https://bldgmalheurco.org/wp-content/uploads/2026/12/Permits-Issued-Detail-Summary-Nov-2026.pdf#page=19</link>
@@ -2116,6 +2102,20 @@ Issued: 2026-11-02
 Address: 963 SOUTH ST, VALE, OR 97918
 Contractor: 
 Valuation: 380513.97
+Units: 1</description>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-001071-dwl</guid>
+      <title>[Hermiston] 3 BEDROOM, 2 BEDROOM SFD W/ ATTACHED 2 CAR GARAGE</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=4</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 407-26-001071-DWL
+Issued: 2026-11-02
+Address: 1123 SE COLUMBIA DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 353070.6
 Units: 1</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
