@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:46:00+00:00",
+  "generated_at": "2026-12-10T12:41:09+00:00",
   "issuer": "Redmond",
   "permits": [
     {
@@ -18,13 +18,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-26&EndDate=2026-12-10&sort=permitID&sortdir=ASC&page=4",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-26&EndDate=2026-12-10&sort=permitID&sortdir=ASC&page=5",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-000648-dwl",
@@ -48,7 +48,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-001988-dwl",
@@ -66,13 +66,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-26&EndDate=2026-12-10&sort=permitID&sortdir=ASC&page=4",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-26&EndDate=2026-12-10&sort=permitID&sortdir=ASC&page=5",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -96,7 +96,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-001250-dwl",
@@ -120,7 +120,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-001877-dwl",
@@ -144,7 +144,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-10T06:46:00+00:00"
+      "last_seen_at": "2026-12-10T12:41:09+00:00"
     },
     {
       "key": "OR|redmond|711-26-001661-dwl",
