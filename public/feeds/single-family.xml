@@ -5,6 +5,58 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606534</guid>
+      <title>[Bend] Acadia Pointe HS 112_ Avery Modern_ GL_ Combo Building Permit 
+**Lot 112**
+**No conditions**SF
+**CoB water**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606534
+Issued: 2026-12-09
+Address: 63147 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 294591.65
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606412</guid>
+      <title>[Bend] Acadia Pointe HS 141_ Hickory American_ GR_ Combo Building Permit 
+***COB Water*** SN
+***No Conditions/No Expired*** SN
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606412
+Issued: 2026-12-09
+Address: 63146 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 442387.11
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606348</guid>
+      <title>[Bend] Old Farm HS 23_ Astoria Farmhouse _ GR_ Combo Building Permit 
+
+*routs water* 
+*no active SIMPS*
+*no conditions/comments*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606348
+Issued: 2026-12-09
+Address: 20415 SE BACKCOUNTRY CT, BEND, OR 97702
+Contractor: Lennar Northwest LLC
+Valuation: 277486.08
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202602957</guid>
       <title>[Bend] NEW SINGLE FAMILY HOME, COUNTRYSIDE LOT 149
 *COB Water 3/4"*</title>
@@ -3771,48 +3823,6 @@ Contractor:
 Valuation: 109215.0
 Units: 1</description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3225-01</guid>
-      <title>[Eugene] New single family dwelling with attached garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3225-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: 26-3225-01
-Issued: 2026-09-23
-Address: 3199 SUMMIT SKY BLVD, Eugene, OR
-Contractor: WEST COAST HOME SOLUTIONS LLC
-Valuation: 575052.92
-Units: </description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|beaverton|r2026-02126</guid>
-      <title>[Beaverton] SCHOLLS HEIGHTS LOT 127</title>
-      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: R2026-02126
-Issued: 2026-09-23
-Address: 18600 SW BUCKHORN DR BEAVERTON OR 97007
-Contractor: TAYLOR MORRISON
-Valuation: 399074.94
-Units: </description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|beaverton|r2026-02125</guid>
-      <title>[Beaverton] SCHOLLS HEIGHTS LOT 126</title>
-      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
-      <description>Category: SINGLE_FAMILY
-Score: 20
-Permit: R2026-02125
-Issued: 2026-09-23
-Address: 18590 SW BUCKHORN DR BEAVERTON OR 97007
-Contractor: TAYLOR MORRISON
-Valuation: 399074.94
-Units: </description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

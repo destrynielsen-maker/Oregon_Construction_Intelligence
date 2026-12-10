@@ -19,6 +19,21 @@ Units: </description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202508748</guid>
+      <title>[Bend] North Empire Self Storage - Phase 1 Building
+Tech: Margaret</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202508748
+Issued: 2026-12-09
+Address: 20705 HIGH DESERT LN, BEND, OR 97701
+Contractor: EMPIRE CONSTRUCTION &amp; DEV
+Valuation: 204000.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-3588-01</guid>
       <title>[Eugene] New EWEB pump station.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3588-01&amp;pdf=False</link>
@@ -3741,20 +3756,6 @@ Contractor: Kirby Nagelhout Construction
 Valuation: 
 Units: </description>
       <pubDate>Tue, 03 Jun 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2020-122417-000-00-co</guid>
-      <title>[Portland] CONSTRUCT NEW TRASH ENCLOSURE.</title>
-      <link>https://www.portlandmaps.com/detail/permit/4526785_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2020-122417-000-00-CO
-Issued: 2025-05-30
-Address: 1405 N LOMBARD ST, PORTLAND, OR
-Contractor: 
-Valuation: 29975.0
-Units: </description>
-      <pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

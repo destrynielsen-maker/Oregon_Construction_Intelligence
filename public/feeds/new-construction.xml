@@ -33,6 +33,73 @@ Units: </description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202508748</guid>
+      <title>[Bend] North Empire Self Storage - Phase 1 Building
+Tech: Margaret</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202508748
+Issued: 2026-12-09
+Address: 20705 HIGH DESERT LN, BEND, OR 97701
+Contractor: EMPIRE CONSTRUCTION &amp; DEV
+Valuation: 204000.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606534</guid>
+      <title>[Bend] Acadia Pointe HS 112_ Avery Modern_ GL_ Combo Building Permit 
+**Lot 112**
+**No conditions**SF
+**CoB water**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606534
+Issued: 2026-12-09
+Address: 63147 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 294591.65
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606412</guid>
+      <title>[Bend] Acadia Pointe HS 141_ Hickory American_ GR_ Combo Building Permit 
+***COB Water*** SN
+***No Conditions/No Expired*** SN
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606412
+Issued: 2026-12-09
+Address: 63146 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 442387.11
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606348</guid>
+      <title>[Bend] Old Farm HS 23_ Astoria Farmhouse _ GR_ Combo Building Permit 
+
+*routs water* 
+*no active SIMPS*
+*no conditions/comments*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606348
+Issued: 2026-12-09
+Address: 20415 SE BACKCOUNTRY CT, BEND, OR 97702
+Contractor: Lennar Northwest LLC
+Valuation: 277486.08
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-4344-01</guid>
       <title>[Eugene] Two-Family Dwelling; 2277 E Irwin Way Unit A (west unit) and Unit B (east unit)</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4344-01&amp;pdf=False</link>
@@ -3747,63 +3814,6 @@ Contractor: Lennar Northwest, LLC
 Valuation: 292416.28
 Units: </description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-071241-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW 16' x 22' TUFF SHED ANCHORED TO CONCRETE PIERS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5295051_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-071241-000-00-RS
-Issued: 2026-11-03
-Address: 2802 N TERRY ST, PORTLAND, OR
-Contractor: 
-Valuation: 25017.0
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|ontario|653-26-000270-str</guid>
-      <title>[Ontario] 1701 - TKO HOMES NEW SF HOME WITH ATTACHED GARAGE, COVERED PATIO HOUSING INCENTIVE: 71-2026</title>
-      <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=0008A&amp;agencyCode=ONTARIO&amp;IsToShowInspection=</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 653-26-000270-STR
-Issued: 2026-11-03
-Address: 1701 SKOOKUM DR, ONTARIO OR 97914
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-001081-dwl</guid>
-      <title>[Hermiston] 3 BEDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=5</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-001081-DWL
-Issued: 2026-11-03
-Address: 1217 SE KIMBER DR, HERMISTON, OR 97838
-Contractor: 
-Valuation: 349299.96
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038334-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  4 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL ELECTRICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260905_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038334-000-00-RS
-Issued: 2026-11-02
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

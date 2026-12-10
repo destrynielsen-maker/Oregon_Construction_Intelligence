@@ -33,6 +33,21 @@ Units: </description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202508748</guid>
+      <title>[Bend] North Empire Self Storage - Phase 1 Building
+Tech: Margaret</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202508748
+Issued: 2026-12-09
+Address: 20705 HIGH DESERT LN, BEND, OR 97701
+Contractor: EMPIRE CONSTRUCTION &amp; DEV
+Valuation: 204000.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-4344-01</guid>
       <title>[Eugene] Two-Family Dwelling; 2277 E Irwin Way Unit A (west unit) and Unit B (east unit)</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4344-01&amp;pdf=False</link>
@@ -3811,20 +3826,6 @@ Units: 1</description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2025-043503-000-00-RS
-Issued: 2026-09-22
-Address: 12430 SE HOLGATE BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 179576.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-043502-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  NEW MHLD 4 OF 10 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE</title>
-      <link>https://www.portlandmaps.com/detail/permit/5158387_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-043502-000-00-RS
 Issued: 2026-09-22
 Address: 12430 SE HOLGATE BLVD, PORTLAND, OR
 Contractor: 
