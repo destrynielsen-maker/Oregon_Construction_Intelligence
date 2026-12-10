@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-3705-01</guid>
+      <title>[Eugene] Installation of 2 new gas unit heaters and gas line.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3705-01&amp;pdf=False</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: 26-3705-01
+Issued: 2026-12-09
+Address: 2797 ROOSEVELT BLVD, Eugene, OR
+Contractor: TEMP RITE MECHANICAL
+Valuation: 500.0
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-3588-01</guid>
       <title>[Eugene] New EWEB pump station.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3588-01&amp;pdf=False</link>
@@ -354,20 +368,6 @@ Units: </description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202600489</guid>
-      <title>[Bend] THE PROJECT CONSISTS OF THE REPLACEMENT OF THE PREVIOUS BEND SENIOR HIGH SCHOOL THEATER BUILDING FOR THE BEND LA PINE SCHOOL DISTRICT</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 58
-Permit: PRNC202600489
-Issued: 2026-10-21
-Address: 245 NE 9TH ST, BEND, OR 97701
-Contractor: 
-Valuation: 29000000.0
-Units: </description>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202608075</guid>
       <title>[Bend] THE PROJECT CONSISTS OF THE REPLACEMENT OF THE PREVIOUS BEND SENIOR HIGH SCHOOL THEATER BUILDING FOR THE BEND LA PINE SCHOOL DISTRICT **Theater** [joconnor @ 12/01/2026 1:08 PM]
 
@@ -376,6 +376,20 @@ Units: </description>
       <description>Category: COMMERCIAL
 Score: 58
 Permit: PRNC202608075
+Issued: 2026-10-21
+Address: 245 NE 9TH ST, BEND, OR 97701
+Contractor: 
+Valuation: 29000000.0
+Units: </description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202600489</guid>
+      <title>[Bend] THE PROJECT CONSISTS OF THE REPLACEMENT OF THE PREVIOUS BEND SENIOR HIGH SCHOOL THEATER BUILDING FOR THE BEND LA PINE SCHOOL DISTRICT</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 58
+Permit: PRNC202600489
 Issued: 2026-10-21
 Address: 245 NE 9TH ST, BEND, OR 97701
 Contractor: 
@@ -959,22 +973,6 @@ Units: </description>
       <pubDate>Mon, 27 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202408363</guid>
-      <title>[Bend] 5 stories total of hotel, restaurant, spa and parking garage. 2 stories of Type VB wood construction over 3 stories Type IA podium consisting of PT concrete slabs and columns. Indoor pools and spa are located on Levels 2 and 3, and outdoor pools and spa located on Level 3 roof. A restaurant with a commercial kitchen is located on Level 1, and a small cafe is located on Level 3.
-***SIMP PRSIMP202408370***
-TECH: MARGARET</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 63
-Permit: PRNC202408363
-Issued: 2026-07-24
-Address: 7 NW BOND ST, BEND, OR 97703
-Contractor: Lease Crutcher Lewis, LLC
-Valuation: 23851467.0
-Units: </description>
-      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202608074</guid>
       <title>[Bend] 5 stories total of hotel, restaurant, spa and parking garage. 2 stories of Type VB wood construction over 3 stories Type IA podium consisting of PT concrete slabs and columns. Indoor pools and spa are located on Levels 2 and 3, and outdoor pools and spa located on Level 3 roof. A restaurant with a commercial kitchen is located on Level 1, and a small cafe is located on Level 3.
 ****THIS IS A CLONED PERMIT - USE THIS ONE FOR SCHEDULING INSPECTIONS AND COMPLETING INSPECTIONS****** Please refer to the permit PRNC202408363 for plans and documents********
@@ -984,6 +982,22 @@ TECH: MARGARET</title>
       <description>Category: COMMERCIAL
 Score: 63
 Permit: PRNC202608074
+Issued: 2026-07-24
+Address: 7 NW BOND ST, BEND, OR 97703
+Contractor: Lease Crutcher Lewis, LLC
+Valuation: 23851467.0
+Units: </description>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202408363</guid>
+      <title>[Bend] 5 stories total of hotel, restaurant, spa and parking garage. 2 stories of Type VB wood construction over 3 stories Type IA podium consisting of PT concrete slabs and columns. Indoor pools and spa are located on Levels 2 and 3, and outdoor pools and spa located on Level 3 roof. A restaurant with a commercial kitchen is located on Level 1, and a small cafe is located on Level 3.
+***SIMP PRSIMP202408370***
+TECH: MARGARET</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 63
+Permit: PRNC202408363
 Issued: 2026-07-24
 Address: 7 NW BOND ST, BEND, OR 97703
 Contractor: Lease Crutcher Lewis, LLC
@@ -3741,23 +3755,6 @@ Contractor:
 Valuation: 29975.0
 Units: </description>
       <pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202501518</guid>
-      <title>[Bend] Installation of two art sculpture pieces in Discovery west park. One is a steel tree aprox 18' high &amp; weighing 450 lbs, the other is a 5-1/2' tall coyote on a basalt block, both to be anchored to small concrete footing.
-
-No lighting will be installed with the pieces.
-*no conditions/nothing expired*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202501518
-Issued: 2025-05-29
-Address: 1315 NW DISCOVERY PARK DR, BEND, OR 97703
-Contractor: Hardway Fab Co LLC
-Valuation: 30000.0
-Units: </description>
-      <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

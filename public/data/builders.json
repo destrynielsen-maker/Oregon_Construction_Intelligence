@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:33:18+00:00",
+  "generated_at": "2026-12-10T00:53:50+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -988,18 +988,6 @@
       "top_score": 23
     },
     {
-      "contractor": "CASCADE CIVIL CORP",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 240000.0,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 38
-    },
-    {
       "contractor": "EMERALD EXCAVATING",
       "permits_90d": 1,
       "single_family": 0,
@@ -1010,6 +998,18 @@
         "Eugene"
       ],
       "top_score": 38
+    },
+    {
+      "contractor": "A PLY CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 153334.6,
+      "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "Mike Barrett",
@@ -1181,6 +1181,18 @@
     },
     {
       "contractor": "RIVERBEND CONSTRUCTION INC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 0,
+      "commercial": 1,
+      "combined_valuation": 500.0,
+      "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 38
+    },
+    {
+      "contractor": "TEMP RITE MECHANICAL",
       "permits_90d": 1,
       "single_family": 0,
       "multifamily": 0,
