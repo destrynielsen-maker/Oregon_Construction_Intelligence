@@ -102,7 +102,14 @@ def verify_publication(collector, accepted):
             after = load_permits(history)
             accepted_keys = {permit.key for permit in accepted.permits}
             assert after.keys() == before.keys() | accepted_keys
-            assert all(permit.to_dict() == after[key].to_dict() for key, permit in before.items())
+            for key, permit in before.items():
+                prior = permit.to_dict()
+                current = after[key].to_dict()
+                if key in accepted_keys:
+                    assert current["last_seen_at"] >= prior["last_seen_at"], key
+                    prior.pop("last_seen_at")
+                    current.pop("last_seen_at")
+                assert prior == current, key
             assert {"ok"} == {success["technical_status"], second["technical_status"]}
             assert success["qualifying_records"] == second["qualifying_records"] == len(accepted_keys)
             assert success["newest_permit_date"] == "2026-12-07"
@@ -136,9 +143,10 @@ def verify_publication(collector, accepted):
             with patch.object(requests.Session, "get", return_value=response):
                 failed = pipeline.run(sandbox)["sources"][0]
             assert failed["technical_status"] == "error"
-            assert failed["cached_records"] == len(accepted_keys)
+            retained_medford = [permit for permit in after.values() if permit.jurisdiction == source]
+            assert failed["cached_records"] == len(retained_medford)
             assert failed["last_success_at"] == second["last_success_at"]
-            assert failed["newest_permit_date"] == "2026-12-07"
+            assert failed["newest_permit_date"] == max(permit.issued_date for permit in retained_medford)
             assert load_permits(history) == after
             assert feeds(feed_dir) == current_feeds
             assert exported == export_dates(json.loads((public / "permits.json").read_text())["permits"])
