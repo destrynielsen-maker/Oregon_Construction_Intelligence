@@ -1,0 +1,32 @@
+name: Oregon source access hold review
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/collectors/**'
+      - 'src/oregon_permits/pipeline.py'
+      - 'tests/verify_source_access_holds.py'
+      - '.github/workflows/source-access-hold-review.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  retention:
+    if: github.head_ref == 'fix/oregon-source-access-holds' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Run repository tests and replay the retained release
+        run: |
+          python -m unittest discover -s tests -v
+          python tests/verify_source_access_holds.py

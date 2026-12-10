@@ -18,6 +18,22 @@ class Collector(Protocol):
     freshness_days: int
     def collect(self, session: requests.Session | None = None) -> CollectionResult: ...
 
+
+class SourceAccessHold(RuntimeError):
+    """An agency route is paused before any network request."""
+
+
+@dataclass(frozen=True)
+class CollectionHold:
+    name: str
+    source_url: str
+    freshness_days: int
+    reason: str
+
+    def collect(self, session: requests.Session | None = None) -> CollectionResult:
+        raise SourceAccessHold(self.reason)
+
+
 def new_session() -> requests.Session:
     session = requests.Session()
     session.headers.update({"User-Agent": "OregonConstructionIntelligence/0.1 (+public-permit-research; respectful polling)"})
