@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:45:17+00:00",
+  "generated_at": "2026-12-11T08:50:16+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -146,6 +146,19 @@
       "top_score": 48
     },
     {
+      "contractor": "LENNAR NORTHWEST LLC",
+      "permits_90d": 4,
+      "single_family": 3,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 1422743.73,
+      "jurisdictions": [
+        "Eugene",
+        "Redmond"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "Heritage Homes of Molalla",
       "permits_90d": 3,
       "single_family": 3,
@@ -192,6 +205,18 @@
         "Bend"
       ],
       "top_score": 23
+    },
+    {
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "permits_90d": 3,
+      "single_family": 0,
+      "multifamily": 3,
+      "commercial": 0,
+      "combined_valuation": 915398.56,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 45
     },
     {
       "contractor": "D.R. HORTON",
@@ -326,30 +351,6 @@
         "Bend"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "LENNAR NORTHWEST LLC",
-      "permits_90d": 2,
-      "single_family": 2,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 768732.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "permits_90d": 2,
-      "single_family": 0,
-      "multifamily": 2,
-      "commercial": 0,
-      "combined_valuation": 611549.5700000001,
-      "jurisdictions": [
-        "Redmond"
-      ],
-      "top_score": 45
     },
     {
       "contractor": "AKAMAI BUILDERS LLC",

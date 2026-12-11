@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-001943-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1482 SQ FT DWL W/ 224 SQFT GARAGE AND 24 SQFT PORCH/DECK (3 BED/3 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-001943-DWL
+Issued: 2026-12-10
+Address: 720 NW WALNUT AVE REDMOND, OR 97756
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 277486.08
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000651-DWL
+Issued: 2026-12-10
+Address: 564 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 303848.99
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
+      <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: SINGLE_FAMILY
+Score: 20
+Permit: 711-26-002161-DWL
+Issued: 2026-12-10
+Address: 2457 NW 23RD LP REDMOND, OR 97756
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 376525.65
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-6235-01</guid>
       <title>[Eugene] New single family dwelling, creating a detached duplex on lot for Middle Housing.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6235-01&amp;pdf=False</link>
@@ -193,7 +235,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -263,7 +305,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -729,7 +771,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004638-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004638-DWL
@@ -3761,57 +3803,6 @@ Issued: 2026-11-03
 Address: 1283 SW SILVER LAKE BLVD, BEND, OR 97702
 Contractor: Lennar Northwest, LLC
 Valuation: 373170.08
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605983</guid>
-      <title>[Bend] Brooksmill HS 24_ Aubrey Farmhouse GR_ Combo Building Permit 
-***COB Water*** SN
-***No Conditions*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605983
-Issued: 2026-11-03
-Address: 1238 SW BRYANWOOD PL, BEND, OR 97702
-Contractor: Lennar Northwest, LLC
-Valuation: 380845.5
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605905</guid>
-      <title>[Bend] Brooksmill HS 22_ Clark Farmhouse _ FEL_ Combo Building Permit 
-***COB Water*** SN
-***No Conditions*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605905
-Issued: 2026-11-03
-Address: 1246 SW BRYANWOOD PL, BEND, OR 97702
-Contractor: Lennar Northwest LLC
-Valuation: 347011.96
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605695</guid>
-      <title>[Bend] Old Farm HS 6_ Burton Farmhouse_ Garage FEL_ Combo Building Permit 
-***Roats Water*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605695
-Issued: 2026-11-03
-Address: 61526 PARRELL RD, BEND, OR 97702
-Contractor: Lennar Northwest, LLC
-Valuation: 292416.28
 Units: </description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>

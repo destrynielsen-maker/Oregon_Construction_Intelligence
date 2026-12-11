@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-001943-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1482 SQ FT DWL W/ 224 SQFT GARAGE AND 24 SQFT PORCH/DECK (3 BED/3 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-001943-DWL
+Issued: 2026-12-10
+Address: 720 NW WALNUT AVE REDMOND, OR 97756
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 277486.08
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000651-DWL
+Issued: 2026-12-10
+Address: 564 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 303848.99
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-6235-01</guid>
       <title>[Eugene] New single family dwelling, creating a detached duplex on lot for Middle Housing.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6235-01&amp;pdf=False</link>
@@ -49,7 +77,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -77,7 +105,7 @@ Units: 2</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -3919,51 +3947,6 @@ Issued: 2026-09-08
 Address: 63277 NW SKI LN, BEND, OR 97703
 Contractor: H &amp; B Developers
 Valuation: 455793.2
-Units: </description>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202508466</guid>
-      <title>[Bend] Two sets of duplexes will be built on this lot that will then be divided into 4 separate townhomes/lots. - ** Middle Housing Land Division (PLLD20250332).
-Other duplex permit: PRNC202506727
-
-***PRNC202506726 - Lot 2, Plans reviewed under this permit***
-***PRNC202508466 - Lot 1
-
-***COB Water (meter added)** SF
-***No Conditions***
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202508466
-Issued: 2026-09-08
-Address: 1143 NE 5TH ST, BEND, OR 97701
-Contractor: Spring River Builders, LLC
-Valuation: 360363.68
-Units: </description>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202506726</guid>
-      <title>[Bend] Two sets of townhomes will be built on this lot that will then be divided into 4 separate townhomes/lots. - ** Middle Housing Land Division (PLLD20250332).
-Other duplex/townhome permit: PRNC202506727
-
-***PRNC202506726 - Lot 2, Plans reviewed under this permit***
-***PRNC202508466 - Lot 1 (clone)
-
-***COB Water (meter added)*** SF
-***Demo permit condition added***
-***No Active SIMPs*** SN
-**Needs addressing**SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202506726
-Issued: 2026-09-08
-Address: 1133 NE 5TH ST, BEND, OR 97701
-Contractor: Spring River Builders, LLC
-Valuation: 360363.68
 Units: </description>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
