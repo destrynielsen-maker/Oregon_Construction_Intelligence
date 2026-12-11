@@ -1,0 +1,127 @@
+from datetime import date
+from io import BytesIO
+import hashlib
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+from zipfile import ZipFile
+
+from oregon_permits.authorized_import import _archive, preview
+from oregon_permits.models import Permit
+
+
+HEADER = b"Issuing authority,Permit ID,Issue Date,Open Date,Work type,Use,Site,Scope,Status,Applicant Email\n"
+ROW = b"Baker City,124-26-000942-STR,2026-11-18,2026-10-08,New commercial building,Commercial,123 Sample St,New commercial shell,Issued,synthetic@example.invalid\n"
+TODAY = date(2026, 12, 11)
+
+
+def manifest(data, **options):
+    result = {
+        "agency": "Synthetic fixture for City of Baker City issued structural report",
+        "geographic_scope": "City of Baker City only", "period_start": "2026-11-01", "period_end": "2026-11-30",
+        "delivered_at": "2026-12-11T08:00:00-07:00", "delivery_reference": "synthetic fixture",
+        "access_conditions": "test only", "evidence_url": "https://www.bakercity.com/",
+        "date_basis": "original_official_issue", "layout": "csv", "sha256": hashlib.sha256(data).hexdigest(),
+        "expected_rows": 1, "issuers": {"Baker City": "Baker City"}, "issued_statuses": ["Issued"],
+        "columns": {"issuer": "Issuing authority", "permit_number": "Permit ID", "issued_date": "Issue Date",
+                    "opened_date": "Open Date", "permit_type": "Work type",
+                    "building_use": "Use", "address": "Site", "description": "Scope", "status": "Status"},
+    }
+    result.update(options)
+    return result
+
+
+def xlsx():
+    sheet_ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    rel_ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    values = ["Permit ID", "Issue Date", "Type", "Site", "Description"]
+    header = "".join(f'<c r="{col}1" t="inlineStr"><is><t>{value}</t></is></c>' for col, value in zip("ABCDE", values))
+    serial = (date(2026, 11, 18) - date(1904, 1, 1)).days
+    sheet = f"""<worksheet xmlns="{sheet_ns}"><sheetData>
+        <row r="1">{header}</row><row r="2">
+        <c r="A2" t="s"><v>0</v></c><c r="B2"><v>{serial}</v></c>
+        <c r="C2" t="inlineStr"><is><t>Structural</t></is></c>
+        <c r="D2" t="inlineStr"><is><t>123 Sample St</t></is></c>
+        <c r="E2" t="inlineStr"><is><t>New detached dwelling</t></is></c></row></sheetData></worksheet>"""
+    buffer = BytesIO()
+    with ZipFile(buffer, "w") as workbook:
+        workbook.writestr("xl/workbook.xml", f'<workbook xmlns="{sheet_ns}" xmlns:r="{rel_ns}"><workbookPr date1904="1"/>'
+                          '<sheets><sheet name="Issued" sheetId="1" r:id="rId7"/></sheets></workbook>')
+        workbook.writestr("xl/_rels/workbook.xml.rels", '<Relationships><Relationship Id="rId7" '
+                          'Target="/xl/worksheets/report.xml"/></Relationships>')
+        workbook.writestr("xl/worksheets/report.xml", sheet)
+        workbook.writestr("xl/sharedStrings.xml", f'<sst xmlns="{sheet_ns}"><si><t>00012</t></si></sst>')
+    return buffer.getvalue()
+
+
+class AuthorizedImportTest(unittest.TestCase):
+    def test_issuance_window_replay_and_roles(self):
+        data = HEADER + ROW + ROW
+        profile = manifest(data, expected_rows=2)
+        out = preview(data, profile, {}, TODAY)
+        self.assertEqual((out["duplicate_rows"], out["inspected"]), (1, 2))
+        permit = Permit.from_dict(out["additions"][0])
+        self.assertEqual((permit.issued_date, permit.raw["application_open_date"]), ("2026-11-18", "2026-10-08"))
+        self.assertEqual(permit.classification, "COMMERCIAL")
+        self.assertIsNone(permit.contractor)
+        self.assertNotIn("example.invalid", str(out))
+        replay = preview(data, profile, {permit.key: permit}, TODAY)
+        self.assertEqual(replay["additions"], [])
+        self.assertEqual(replay["unchanged_ids"], [permit.key])
+        self.assertEqual(replay["corrections"], [])
+
+    def test_proposed_correction_and_rejected_rows_preserve_existing(self):
+        data = HEADER + ROW
+        permit = Permit.from_dict(preview(data, manifest(data), {}, TODAY)["additions"][0])
+        permit.issued_date = "2026-11-17"
+        wrong_issuer = ROW.replace(b"Baker City,", b"Baker County,")
+        wrong_date = ROW.replace(b"2026-11-18", b"bad-private-value")
+        invalid_status = ROW.replace(b",Issued,", b",In Review,")
+        data += wrong_issuer + wrong_date + invalid_status
+        out = preview(data, manifest(data, expected_rows=4), {permit.key: permit}, TODAY)
+        self.assertEqual(permit.issued_date, "2026-11-17")
+        self.assertEqual(out["corrections"][0]["changes"]["issued_date"],
+                         {"previous": "2026-11-17", "proposed": "2026-11-18"})
+        self.assertEqual(len(out["rejected"]), 3)
+        self.assertNotIn("bad-private-value", str(out))
+
+    def test_count_hash_and_conflicting_duplicate(self):
+        data = HEADER + ROW + ROW.replace(b"Sample St", b"Other St")
+        out = preview(data, manifest(data, expected_rows=2), {}, TODAY)
+        self.assertEqual((len(out["additions"]), len(out["rejected"])), (0, 1))
+        with self.assertRaisesRegex(ValueError, "should have 1"):
+            preview(data, manifest(data), {}, TODAY)
+        with self.assertRaisesRegex(ValueError, "SHA-256"):
+            preview(data, manifest(HEADER + ROW), {}, TODAY)
+
+    def test_xlsx_sheet_date_epoch_and_leading_zero_id(self):
+        data = xlsx()
+        out = preview(data, manifest(data, layout="xlsx", sheet="Issued", issuers=None,
+                                     fixed_issuer="Baker City", issued_only=True,
+                                     columns={"permit_number": "Permit ID", "issued_date": "Issue Date", "permit_type": "Type",
+                                              "address": "Site", "description": "Description"}), {}, TODAY)
+        permit = out["additions"][0]
+        self.assertEqual((permit["permit_number"], permit["issued_date"]), ("00012", "2026-11-18"))
+
+    def test_pdf_dispatch_preserves_month_and_page(self):
+        data = b"%PDF-test-bytes"
+        profile = manifest(data, layout="malheur-monthly-pdf", fixed_issuer="Malheur County", issuers=None, columns=None)
+        permit = Permit("OR", "Malheur County", "541-26-000001-STR", "2026-11-01",
+                        source_url=profile["evidence_url"] + "#page=2", raw={"source_page": 2})
+        with patch("oregon_permits.collectors.malheur.MalheurCollector._parse", return_value=([permit], 1, TODAY)) as parse:
+            out = preview(data, profile, {}, TODAY)
+        parse.assert_called_once_with(data, profile["evidence_url"], date(2026, 11, 1))
+        self.assertTrue(out["additions"][0]["source_url"].endswith("#page=2"))
+        with self.assertRaisesRegex(ValueError, "specific to Malheur"):
+            preview(data, {**profile, "fixed_issuer": "Ontario"}, {}, TODAY)
+
+    def test_private_evidence_archive_is_replay_safe(self):
+        data = HEADER + ROW
+        with TemporaryDirectory() as temp:
+            folder = Path(temp)
+            profile = manifest(data)
+            _archive(folder, profile, data)
+            _archive(folder, profile, data)
+            self.assertEqual(len(list(folder.iterdir())), 2)
+            self.assertEqual(next(folder.glob("*.csv")).read_bytes(), data)
