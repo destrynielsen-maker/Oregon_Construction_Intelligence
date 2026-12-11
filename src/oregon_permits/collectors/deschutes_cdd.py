@@ -28,6 +28,7 @@ _ISSUED = {"Permit Issued", "Permit Issued/Under Insp", "Finaled"}
 _NEW_DWELLING = re.compile(
     r"\b(?:new\s+(?:(?:attached|detached)\s+)?(?:sfd|single[- ]family|two[- ]family|"
     r"dwelling|house|home|duplex|townhome|townhouse)|nsfd)\b", re.I)
+_TOWNHOUSE = re.compile(r"\b(?:townhouse|townhome)\b", re.I)
 _NON_PRIMARY = re.compile(
     r"\b(?:adu|accessory dwelling|manufactured home|mobile home|temporary structure|"
     r"(?:garage|shop|shed|foundation) only|tenant improvement|interior remodel)\b", re.I)
@@ -54,6 +55,7 @@ class DeschutesCddBuildingCollector:
     exclusions: str
     source_url = f"https://{_HOST}{_PATH}"
     include_commercial = False
+    include_townhouses = False
     freshness_days = 14
     lookback_days = 30
     search_window_days = 15
@@ -165,8 +167,12 @@ class DeschutesCddBuildingCollector:
                 continue
             if number.endswith("-DWL"):
                 scope = _HOMES.get(row["workClass"])
+                description_type = _NEW_DWELLING
+                if self.include_townhouses and row["workClass"] == "New - Townhouse":
+                    scope = ("Townhouse", None)
+                    description_type = _TOWNHOUSE
                 if (kind != "1 & 2 Fam Dwelling (New Only)" or row["buildingClass"] != "Residential"
-                        or not scope or not _NEW_DWELLING.search(description)):
+                        or not scope or not description_type.search(description)):
                     continue
                 building_use, units = scope
                 family = "residential"
@@ -212,6 +218,8 @@ class DeschutesCddBuildingCollector:
                 permits[permit.key] = permit
             cursor = stop + timedelta(days=1)
         scope = "new one- and two-family dwellings"
+        if self.include_townhouses:
+            scope += " and explicitly described new townhouses"
         if self.include_commercial:
             scope += " and explicitly described primary commercial buildings"
         return CollectionResult(

@@ -1,4 +1,4 @@
-"""Deschutes County new dwellings issued under agency 247."""
+"""Deschutes County new dwellings and townhouses issued under agency 247."""
 
 from .deschutes_cdd import DeschutesCddBuildingCollector
 
@@ -6,6 +6,7 @@ from .deschutes_cdd import DeschutesCddBuildingCollector
 class DeschutesCountyCollector(DeschutesCddBuildingCollector):
     name = "Deschutes County"
     issuing_agency_code = "247"
+    include_townhouses = True
     source_name = "Deschutes County Building Permits"
     issuer_scope = (
         "Deschutes County issuer 247 only, including unincorporated areas and County-issued building permits "

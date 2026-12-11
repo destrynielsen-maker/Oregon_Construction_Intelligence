@@ -12,6 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 from xml.etree import ElementTree as ET
 
 from oregon_permits import pipeline
+from oregon_permits.classify import classify_permit
 from oregon_permits.collectors.base import CollectionResult
 from oregon_permits.collectors.deschutes_county import DeschutesCountyCollector
 from oregon_permits.models import Permit
@@ -38,8 +39,8 @@ HEADERS = ("Issue Date", "Jurisdiction", "Permit ID", "Permit Type", "Name",
 
 
 def record(permit, *, issuer=COUNTY, issued=EARLY_DATE, site=EARLY_ADDRESS,
-           description="NSFD W/ ATTACHED GARAGE"):
-    return (issuer, permit, site, "New - Single Family Dwelling", "Residential",
+           description="NSFD W/ ATTACHED GARAGE", work_class="New - Single Family Dwelling"):
+    return (issuer, permit, site, work_class, "Residential",
             description, "Official reported contractor", "Permit Issued", "100000.00", issued)
 
 
@@ -116,6 +117,20 @@ class DeschutesCountyTests(unittest.TestCase):
             ):
                 with self.assertRaisesRegex(RuntimeError, message):
                     collector._evidence(object(), START, MID)
+
+    def test_townhouse_class_keeps_two_sisters_jobs_under_county_issuer(self):
+        townhouses = [record(EARLY, site="11 SAMPLE STREET SISTERS, OR 97759",
+                             work_class="New - Townhouse", description="LOT 1 - ZERO LOT LINE DWL/TOWNHOUSE"),
+                     record(RECENT, site="12 SAMPLE STREET SISTERS, OR 97759",
+                             work_class="New - Townhouse", description="LOT 2 - ZERO LOT LINE DWL/TOWNHOUSE")]
+        excluded = record(ADU, work_class="New - Townhouse", description="GARAGE ONLY FOR EXISTING TOWNHOUSE")
+        inputs = townhouses + [excluded]
+        collector = DeschutesCountyCollector()
+        with patch.object(collector, "_get", side_effect=[response(inputs, START, MID), native_csv(*inputs)]):
+            rows, _ = collector._evidence(object(), START, MID)
+        self.assertEqual({row.permit_number for row in rows}, {EARLY, RECENT})
+        self.assertTrue(all(row.jurisdiction == COUNTY and row.units is None and
+                            classify_permit(row).classification == "MULTIFAMILY" for row in rows))
 
     def test_failed_refresh_preserves_county_records_and_distinct_city_ids(self):
         collector = DeschutesCountyCollector()
