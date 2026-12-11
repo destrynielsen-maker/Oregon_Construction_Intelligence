@@ -35,6 +35,8 @@ def _iso_day(value):
 
 
 def _check_manifest(manifest, data, today):
+    if not isinstance(manifest, dict):
+        raise ValueError("manifest must be a JSON object")
     for field in ("agency", "geographic_scope", "delivered_at", "delivery_reference", "access_conditions", "evidence_url"):
         if not isinstance(manifest.get(field), str) or not manifest[field].strip():
             raise ValueError(f"manifest requires {field}")
@@ -42,8 +44,8 @@ def _check_manifest(manifest, data, today):
     if delivered.utcoffset() is None:
         raise ValueError("delivery timestamp requires a timezone")
     url = urlsplit(manifest["evidence_url"])
-    if url.scheme != "https" or not url.hostname or url.username or url.password or url.fragment:
-        raise ValueError("evidence URL must be an approved public HTTPS link without credentials or a fragment")
+    if url.scheme != "https" or not url.hostname or url.username is not None or url.password is not None or url.query or url.fragment:
+        raise ValueError("evidence URL must be an approved public HTTPS link without credentials, a query or a fragment")
     digest = hashlib.sha256(data).hexdigest()
     if manifest.get("sha256") != digest:
         raise ValueError("file bytes do not match the manifest SHA-256")
@@ -91,7 +93,7 @@ def _permit(cells, manifest, start, end, epoch_1904):
     issued = _day(cells["issued_date"], day_format, epoch_1904)
     if not start <= issued <= end:
         raise ValueError("original issue date falls outside the declared report period")
-    status = _text(cells.get("status", "Issued"), "status")
+    status = _text(cells["status"], "status") if "status" in cells else None
     if "status" in cells and status not in manifest["issued_statuses"]:
         raise ValueError("status is outside the approved issued values")
     opened = cells.get("opened_date", "")
@@ -181,6 +183,9 @@ def _malheur_pdf(content, manifest, start, end):
     if start.day != 1 or end != date(start.year, start.month, monthrange(start.year, start.month)[1]):
         raise ValueError("Malheur PDF must cover exactly one calendar month")
     permits, inspected, _ = MalheurCollector()._parse(content, manifest["evidence_url"], start)
+    for permit in permits:
+        # The monthly register verifies the issue event. It has no current status column.
+        permit.status = None
     return [(permit.raw["source_page"], classify_permit(permit)) for permit in permits], [], inspected
 
 
@@ -198,17 +203,26 @@ def preview(content, manifest, existing, today=None):
     accepted, duplicates, conflicts = {}, 0, set()
     for position, permit in rows:
         prior = accepted.get(permit.key)
-        if prior and prior.to_dict() != permit.to_dict():
+        if prior and prior[1].to_dict() != permit.to_dict():
             conflicts.add(permit.key)
             rejected.append({"row": position, "reason": "conflicting duplicate permit identity"})
         elif prior:
             duplicates += 1
         else:
-            accepted[permit.key] = permit
+            accepted[permit.key] = position, permit
     additions, corrections, unchanged = [], [], []
-    for key, permit in sorted(accepted.items()):
+    record_evidence = {}
+    for key, (position, permit) in sorted(accepted.items()):
         if key in conflicts:
             continue
+        evidence = {"file_sha256": manifest["sha256"]}
+        if manifest["layout"] == "malheur-monthly-pdf":
+            evidence["page"] = position
+        else:
+            evidence["row"] = position
+            if manifest["layout"] == "xlsx":
+                evidence["sheet"] = manifest["sheet"]
+        record_evidence[key] = evidence
         prior = existing.get(key)
         candidate = permit.to_dict()
         if prior is None:
@@ -227,7 +241,8 @@ def preview(content, manifest, existing, today=None):
         "method": "manual file delivery", "inspected": inspected, "duplicate_rows": duplicates,
         "count_basis": "verified report total" if expected is not None or manifest["layout"].endswith("-pdf")
                        else "observed file rows only",
-        "additions": additions, "corrections": corrections, "unchanged_ids": unchanged, "rejected": rejected,
+        "additions": additions, "corrections": corrections, "unchanged_ids": unchanged,
+        "record_evidence": record_evidence, "rejected": rejected,
     }
 
 
@@ -275,6 +290,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         manifest = json.loads(args.manifest.read_text(encoding="utf-8-sig"))
+        if not isinstance(manifest, dict):
+            raise ValueError("manifest must be a JSON object")
         if args.file.suffix.lower() != LAYOUTS.get(manifest.get("layout")):
             raise ValueError("file suffix does not match the reviewed layout")
         with args.file.open("rb") as source:
