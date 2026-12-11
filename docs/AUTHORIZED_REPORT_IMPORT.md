@@ -7,7 +7,7 @@ $env:PYTHONPATH = "src"
 python -m oregon_permits.authorized_import "C:\private\issued.xlsx" "C:\private\manifest.json" --ledger "data/permits.json" --evidence-dir "C:\private\permit-evidence"
 ```
 
-The optional evidence directory receives a content-addressed copy of the original file and a separate manifest receipt. Store both there under the agency's access conditions. Keep agency correspondence and any confidential report or receipt outside the repository. A department landing page may serve as attribution when no public copy of the delivered file exists. The manifest's authorization conditions remain in the private receipt.
+The optional evidence directory receives a content-addressed copy of the original file and a separate manifest receipt. Store both there under the agency's access conditions. Keep agency correspondence and any confidential report or receipt outside the repository. Use a public report or department landing URL without credentials, query strings or fragments for the batch evidence link. Keep restricted links and the manifest's authorization conditions in the private receipt. The preview identifies each matched candidate by file hash and report page, worksheet row or CSV ending line.
 
 ## Manifest
 
@@ -17,7 +17,7 @@ For CSV and XLSX, `columns` maps `permit_number`, `issued_date`, `permit_type`, 
 
 For more than one issuing authority, map a row-level `issuer` column and supply `issuers` as an exact mapping to canonical state-feed issuer labels. A file confirmed to belong to one issuing authority may specify `fixed_issuer` without an issuer column. Shared portal codes, mailing cities, and jobsite addresses provide context for review. Issuer assignment comes from the agency evidence.
 
-For a report without a status column, set `issued_only` after validating its official scope. For mixed reports, map `status` and list the exact `issued_statuses`. An application date remains separately identifiable. The November Baker City acceptance control is `124-26-000942-STR`, opened October 8 and issued November 18, 2026. Run that control on an actual authorized BCD report when delivered. [BCD report definitions](https://www.oregon.gov/bcd/epermitting/help/records/pages/psu-survey-reports.aspx)
+For a report without a status column, set `issued_only` after validating its official scope. Its official issue date remains available and its current status stays unknown. For mixed reports, map `status` and list the exact `issued_statuses`. An application date remains separately identifiable. The November Baker City acceptance control is `124-26-000942-STR`, opened October 8 and issued November 18, 2026. Run that control on an actual authorized BCD report when delivered. [BCD report definitions](https://www.oregon.gov/bcd/epermitting/help/records/pages/psu-survey-reports.aspx)
 
 For a text-backed Malheur County monthly PDF, set `fixed_issuer` to `Malheur County`. Use the exact full report month and leave column mappings unset. The existing issuer 541 parser reconciles its printed totals, report period, structural classification and page evidence. Each other PDF layout requires a validated source adapter, including exact issue-date semantics and missing-page checks.
 

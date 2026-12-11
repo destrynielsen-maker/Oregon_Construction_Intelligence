@@ -65,6 +65,7 @@ class AuthorizedImportTest(unittest.TestCase):
         self.assertEqual((permit.issued_date, permit.raw["application_open_date"]), ("2026-11-18", "2026-10-08"))
         self.assertEqual(permit.classification, "COMMERCIAL")
         self.assertIsNone(permit.contractor)
+        self.assertEqual(out["record_evidence"][permit.key], {"file_sha256": profile["sha256"], "row": 2})
         self.assertNotIn("example.invalid", str(out))
         replay = preview(data, profile, {permit.key: permit}, TODAY)
         self.assertEqual(replay["additions"], [])
@@ -86,6 +87,22 @@ class AuthorizedImportTest(unittest.TestCase):
         self.assertEqual(len(out["rejected"]), 3)
         self.assertNotIn("bad-private-value", str(out))
 
+    def test_public_evidence_and_unknown_status(self):
+        data = HEADER + ROW
+        profile = manifest(data)
+        permit = Permit.from_dict(preview(data, profile, {}, TODAY)["additions"][0])
+        permit.status = "Closed"
+        profile["columns"].pop("status")
+        profile["issued_only"] = True
+        result = preview(data, profile, {permit.key: permit}, TODAY)
+        self.assertEqual(result["unchanged_ids"], [permit.key])
+        self.assertEqual(result["corrections"], [])
+        self.assertIsNone(preview(data, profile, {}, TODAY)["additions"][0]["status"])
+        with self.assertRaisesRegex(ValueError, "without credentials, a query or a fragment"):
+            preview(data, {**profile, "evidence_url": "https://www.bakercity.com/?access_token=fixture"}, {}, TODAY)
+        with self.assertRaisesRegex(ValueError, "JSON object"):
+            preview(data, [], {}, TODAY)
+
     def test_count_hash_and_conflicting_duplicate(self):
         data = HEADER + ROW + ROW.replace(b"Sample St", b"Other St")
         out = preview(data, manifest(data, expected_rows=2), {}, TODAY)
@@ -103,16 +120,20 @@ class AuthorizedImportTest(unittest.TestCase):
                                               "address": "Site", "description": "Description"}), {}, TODAY)
         permit = out["additions"][0]
         self.assertEqual((permit["permit_number"], permit["issued_date"]), ("00012", "2026-11-18"))
+        self.assertEqual(out["record_evidence"][Permit.from_dict(permit).key],
+                         {"file_sha256": hashlib.sha256(data).hexdigest(), "row": 2, "sheet": "Issued"})
 
     def test_pdf_dispatch_preserves_month_and_page(self):
         data = b"%PDF-test-bytes"
         profile = manifest(data, layout="malheur-monthly-pdf", fixed_issuer="Malheur County", issuers=None, columns=None)
         permit = Permit("OR", "Malheur County", "541-26-000001-STR", "2026-11-01",
-                        source_url=profile["evidence_url"] + "#page=2", raw={"source_page": 2})
+                        source_url=profile["evidence_url"] + "#page=2", raw={"source_page": 2}, status="Issued")
         with patch("oregon_permits.collectors.malheur.MalheurCollector._parse", return_value=([permit], 1, TODAY)) as parse:
             out = preview(data, profile, {}, TODAY)
         parse.assert_called_once_with(data, profile["evidence_url"], date(2026, 11, 1))
         self.assertTrue(out["additions"][0]["source_url"].endswith("#page=2"))
+        self.assertIsNone(out["additions"][0]["status"])
+        self.assertEqual(out["record_evidence"][permit.key], {"file_sha256": profile["sha256"], "page": 2})
         with self.assertRaisesRegex(ValueError, "specific to Malheur"):
             preview(data, {**profile, "fixed_issuer": "Ontario"}, {}, TODAY)
 
