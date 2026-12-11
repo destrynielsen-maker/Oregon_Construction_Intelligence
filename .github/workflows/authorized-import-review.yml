@@ -1,0 +1,41 @@
+name: Authorized report intake acceptance
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/oregon_permits/authorized_import.py'
+      - 'src/oregon_permits/report_spreadsheet.py'
+      - 'tests/test_authorized_import.py'
+      - '.github/workflows/authorized-import-review.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Verify intake and existing Oregon behavior without network access
+        run: |
+          python - <<'PY'
+          import socket
+          import unittest
+          from unittest.mock import patch
+
+          def denied(*args, **kwargs):
+              raise AssertionError("the offline acceptance attempted a network connection")
+
+          with patch.object(socket.socket, "connect", denied), patch.object(socket.socket, "connect_ex", denied):
+              result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover("tests"))
+          raise SystemExit(not result.wasSuccessful())
+          PY
