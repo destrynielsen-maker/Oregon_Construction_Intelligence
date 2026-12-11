@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:00:42+00:00",
+  "generated_at": "2026-12-11T00:52:37+00:00",
   "issuer": "Malheur County",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000974-str",
@@ -48,7 +48,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001187-str",
@@ -72,7 +72,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001166-str",
@@ -96,7 +96,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001176-str",
@@ -120,7 +120,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001119-str",
@@ -144,7 +144,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001057-str",
@@ -168,7 +168,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-001033-str",
@@ -192,7 +192,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-25-001299-str",
@@ -216,7 +216,7 @@
       "score": 35,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-11-28T06:19:19+00:00",
-      "last_seen_at": "2026-12-10T23:00:42+00:00"
+      "last_seen_at": "2026-12-11T00:52:37+00:00"
     },
     {
       "key": "OR|malheur county|541-26-000975-str",

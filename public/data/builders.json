@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:00:42+00:00",
+  "generated_at": "2026-12-11T00:52:37+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -50,18 +50,6 @@
       "top_score": 53
     },
     {
-      "contractor": "STONE BRIDGE HOMES NW LLC",
-      "permits_90d": 7,
-      "single_family": 7,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 3591364.65,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
-    },
-    {
       "contractor": "Hallie Development Comopany",
       "permits_90d": 7,
       "single_family": 7,
@@ -72,6 +60,18 @@
         "Bend"
       ],
       "top_score": 23
+    },
+    {
+      "contractor": "STONE BRIDGE HOMES NW LLC",
+      "permits_90d": 6,
+      "single_family": 6,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 3081800.19,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 28
     },
     {
       "contractor": "CHRISTIANSEN'S CONTRACTING",
