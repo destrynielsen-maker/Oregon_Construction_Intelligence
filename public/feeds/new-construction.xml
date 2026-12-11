@@ -102,14 +102,14 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03356</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03356%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|medford|brnw26-03849</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03849%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BRNW26-03356
+Permit: BRNW26-03849
 Issued: 2026-12-10
-Address: 1645 IZZY HILL RD, Medford, OR
+Address: 1656 IZZY HILL RD, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -130,14 +130,14 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03849</guid>
-      <title>[Medford] 2 STY : 4/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03849%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|medford|brnw26-03356</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03356%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: BRNW26-03849
+Permit: BRNW26-03356
 Issued: 2026-12-10
-Address: 1656 IZZY HILL RD, Medford, OR
+Address: 1645 IZZY HILL RD, Medford, OR
 Contractor: 
 Valuation: 
 Units: 1</description>
@@ -154,6 +154,34 @@ Issued: 2026-12-09
 Address: 744 E 27TH AVE, Eugene, OR
 Contractor: A PLY CONSTRUCTION LLC
 Valuation: 153334.6
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-005473-dwl</guid>
+      <title>[Deschutes County] LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 247-26-005473-DWL
+Issued: 2026-12-09
+Address: 411 N PINE ST SISTERS, OR 97759
+Contractor: COHEN SKOVBORG LLC
+Valuation: 364402.49
+Units: </description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-005472-dwl</guid>
+      <title>[Deschutes County] LOT 164 - ZERO LOT LINE DWL/TOWNHOUSE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 247-26-005472-DWL
+Issued: 2026-12-09
+Address: 415 N PINE ST SISTERS, OR 97759
+Contractor: COHEN SKOVBORG LLC
+Valuation: 360884.09
 Units: </description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3779,37 +3807,6 @@ Address: SE CLAYBOURNE ST, PORTLAND, OR
 Contractor: 
 Valuation: 190872.0
 Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-5449-01</guid>
-      <title>[Eugene] New vestibule built under existing roof. Theater 2</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5449-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-5449-01
-Issued: 2026-11-04
-Address: 492 E 13TH AVE UNIT 100, Eugene, OR
-Contractor: MCCLAIN CONSTRUCTION LLC
-Valuation: 8000.0
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202606053</guid>
-      <title>[Bend] Building New Detached unit_Murphy Crossing Lot 5, unit 9
-no master plan chw
-Roats water
-*route to addressing*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202606053
-Issued: 2026-11-04
-Address: 61076 SW THISTLE LN, BEND, OR 97702
-Contractor: HIVE DEVELOPMENT LLC
-Valuation: 101641.4
-Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
