@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-11T18:14:57+00:00",
+  "generated_at": "2026-12-11T18:35:59+00:00",
   "issuer": "Deschutes County",
   "permits": [
+    {
+      "key": "OR|deschutes county|247-26-005473-dwl",
+      "state": "OR",
+      "jurisdiction": "Deschutes County",
+      "permit_number": "247-26-005473-DWL",
+      "issued_date": "2026-12-09",
+      "permit_type": "New - Townhouse",
+      "building_use": "Townhouse",
+      "project_name": "LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE",
+      "address": "411 N PINE ST SISTERS, OR 97759",
+      "units": null,
+      "valuation": 364402.49,
+      "contractor": "COHEN SKOVBORG LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=3",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-11T18:14:57+00:00",
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
+    },
+    {
+      "key": "OR|deschutes county|247-26-005472-dwl",
+      "state": "OR",
+      "jurisdiction": "Deschutes County",
+      "permit_number": "247-26-005472-DWL",
+      "issued_date": "2026-12-09",
+      "permit_type": "New - Townhouse",
+      "building_use": "Townhouse",
+      "project_name": "LOT 164 - ZERO LOT LINE DWL/TOWNHOUSE",
+      "address": "415 N PINE ST SISTERS, OR 97759",
+      "units": null,
+      "valuation": 360884.09,
+      "contractor": "COHEN SKOVBORG LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=3",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-11T18:14:57+00:00",
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
+    },
     {
       "key": "OR|deschutes county|247-26-005801-dwl",
       "state": "OR",
@@ -24,7 +72,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004885-dwl",
@@ -48,7 +96,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004638-dwl",
@@ -72,7 +120,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004552-dwl",
@@ -96,7 +144,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-005305-dwl",
@@ -120,7 +168,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003881-dwl",
@@ -144,7 +192,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-002297-dwl",
@@ -168,7 +216,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004338-dwl",
@@ -192,7 +240,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004802-dwl",
@@ -216,7 +264,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003885-dwl",
@@ -240,7 +288,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-006078-dwl",
@@ -264,7 +312,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-003596-dwl",
@@ -288,7 +336,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004696-dwl",
@@ -312,7 +360,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004426-dwl",
@@ -336,7 +384,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004529-dwl",
@@ -360,7 +408,7 @@
       "score": 15,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004741-dwl",
@@ -384,7 +432,7 @@
       "score": 30,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-004153-dwl",
@@ -408,7 +456,7 @@
       "score": 25,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
+      "last_seen_at": "2026-12-11T18:35:59+00:00"
     },
     {
       "key": "OR|deschutes county|247-26-001733-dwl",
@@ -433,54 +481,6 @@
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:26:01+00:00",
       "last_seen_at": "2026-12-09T18:33:18+00:00"
-    },
-    {
-      "key": "OR|deschutes county|247-26-005473-dwl",
-      "state": "OR",
-      "jurisdiction": "Deschutes County",
-      "permit_number": "247-26-005473-DWL",
-      "issued_date": "2026-12-09",
-      "permit_type": "New - Townhouse",
-      "building_use": "Townhouse",
-      "project_name": "LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE",
-      "address": "411 N PINE ST SISTERS, OR 97759",
-      "units": null,
-      "valuation": 364402.49,
-      "contractor": "COHEN SKOVBORG LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=3",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-11T18:14:57+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
-    },
-    {
-      "key": "OR|deschutes county|247-26-005472-dwl",
-      "state": "OR",
-      "jurisdiction": "Deschutes County",
-      "permit_number": "247-26-005472-DWL",
-      "issued_date": "2026-12-09",
-      "permit_type": "New - Townhouse",
-      "building_use": "Townhouse",
-      "project_name": "LOT 164 - ZERO LOT LINE DWL/TOWNHOUSE",
-      "address": "415 N PINE ST SISTERS, OR 97759",
-      "units": null,
-      "valuation": 360884.09,
-      "contractor": "COHEN SKOVBORG LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=3",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-11T18:14:57+00:00",
-      "last_seen_at": "2026-12-11T18:14:57+00:00"
     }
   ]
 }
