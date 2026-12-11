@@ -20,8 +20,8 @@ FIELDS = ("jurisdiction", "permitID", "situs", "workClass", "buildingClass", "bu
 
 
 def record(number, *, jurisdiction="Redmond", description="NEW SFD W/ ATTACHED GARAGE",
-           work_class="New - Single Family Dwelling", issued="11/9/2026"):
-    return (jurisdiction, number, ADDRESS, work_class, "Residential", description, "",
+           work_class="New - Single Family Dwelling", building_class="Residential", issued="11/9/2026"):
+    return (jurisdiction, number, ADDRESS, work_class, building_class, description, "",
             "Permit Issued", "100000.00", issued)
 
 
@@ -36,9 +36,9 @@ def table(rows, paging=""):
     )
 
 
-def row(number, jurisdiction="Redmond"):
+def row(number, jurisdiction="Redmond", kind="1 &amp; 2 Fam Dwelling (New Only)"):
     return (f"<tr><td>11-09-2026</td><td>{jurisdiction}</td><td>{number}</td>"
-            f"<td>1 &amp; 2 Fam Dwelling (New Only)</td><td></td><td></td>"
+            f"<td>{kind}</td><td></td><td></td>"
             f"<td>{ADDRESS}</td><td>Permit Issued</td></tr>")
 
 
@@ -69,6 +69,29 @@ class RedmondTests(unittest.TestCase):
         self.assertEqual((result[HOME].classification, result[HOME].units), ("SINGLE_FAMILY", 1))
         self.assertEqual((result[DUPLEX].classification, result[DUPLEX].units), ("MULTIFAMILY", 2))
         self.assertEqual(result[DUPLEX].issued_date, "2026-11-09")
+
+    def test_only_primary_city_commercial_structures_qualify(self):
+        warehouse = "711-26-001001-STR"
+        patio = "711-26-001002-STR"
+        tenant_work = "711-26-001003-STR"
+        sprinkler = "711-26-001001-FIRE"
+        county = "247-26-001001-STR"
+        inputs = [(warehouse, "Redmond", "22,000 SF warehouse and office building", "New - Commercial"),
+                  (patio, "Redmond", "Freestanding patio cover for hotel dining", "New - Commercial"),
+                  (tenant_work, "Redmond", "Existing hotel guest rooms", "Tenant Improvement - Commercial"),
+                  (sprinkler, "Redmond", "Fire sprinklers for new warehouse", "New - Commercial"),
+                  (county, "Deschutes County", "New office building", "New - Commercial")]
+        body = table("".join(row(number, owner, "Structural") for number, owner, _, _ in inputs))
+        details = export(*(record(number, jurisdiction=owner, description=description,
+                                  work_class=work, building_class="Commercial")
+                           for number, owner, description, work in inputs))
+        collector = RedmondCollector()
+        with patch.object(collector, "_get", side_effect=[body, details]):
+            permits, inspected = collector._evidence(object(), date(2026, 11, 6), date(2026, 11, 20))
+        self.assertEqual(inspected, len(inputs))
+        permit, = permits
+        self.assertEqual((permit.permit_number, classify_permit(permit).classification, permit.units),
+                         (warehouse, "COMMERCIAL", None))
 
     def test_rejects_missing_malformed_or_disagreeing_in_scope_export(self):
         collector = RedmondCollector()
