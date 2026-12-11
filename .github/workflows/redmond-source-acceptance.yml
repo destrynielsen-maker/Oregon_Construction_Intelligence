@@ -1,4 +1,4 @@
-name: Redmond source acceptance (read only)
+name: Deschutes County report acceptance (read only)
 
 on:
   pull_request:
@@ -8,6 +8,7 @@ on:
       - 'src/oregon_permits/collectors/redmond.py'
       - 'src/oregon_permits/collectors/deschutes_county.py'
       - 'tests/test_redmond.py'
+      - 'tests/test_deschutes_county.py'
       - '.github/workflows/redmond-source-acceptance.yml'
 
 permissions:
@@ -92,3 +93,29 @@ jobs:
               assert controls.keys() <= {row['permit_number'] for row in rows}
           print(first.note)
           print('Matched City commercial IDs and original issue dates:', controls)
+      - name: Reconcile Deschutes County townhouse issue dates and retention
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/deschutes-townhouse-issues'
+        shell: python
+        run: |
+          from datetime import date
+
+          from oregon_permits.classify import classify_permit
+          from oregon_permits.collectors.deschutes_county import DeschutesCountyCollector
+
+          collector = DeschutesCountyCollector()
+          first = collector.collect(today=date(2026, 12, 11))
+          second = collector.collect(today=date(2026, 12, 11))
+          assert first == second
+          controls = {'247-26-005472-DWL': '415 N PINE ST', '247-26-005473-DWL': '411 N PINE ST'}
+          permits = {permit.permit_number: permit for permit in first.permits}
+          assert len(permits) == len(first.permits)
+          assert all(permit.jurisdiction == collector.name for permit in first.permits)
+          for number, site in controls.items():
+              permit = classify_permit(permits[number])
+              assert (permit.issued_date, permit.classification, permit.units) == ('2026-12-09', 'MULTIFAMILY', None)
+              assert permit.address.startswith(site) and 'SISTERS, OR' in permit.address
+              assert permit.source_url.endswith('page=3') and permit.raw['issuing_agency_code'] == '247'
+          print(first.note)
+          print('Matched County townhouse IDs and original issue dates:', sorted(controls))
