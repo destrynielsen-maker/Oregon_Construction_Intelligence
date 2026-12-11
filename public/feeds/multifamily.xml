@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-120410-dw</guid>
+      <title>[Salem] NDUP 6BED/6BATH NEW DUPLEX, LOT 27 4877 &amp; 4879</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1226719&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120410-DW
+Issued: 2026-12-10
+Address: 4877 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-6235-01</guid>
       <title>[Eugene] New single family dwelling, creating a detached duplex on lot for Middle Housing.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6235-01&amp;pdf=False</link>
@@ -3931,24 +3945,6 @@ Contractor: Spring River Builders, LLC
 Valuation: 360363.68
 Units: </description>
       <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202602719</guid>
-      <title>[Bend] DUPLEX WITH ATTACHED GARAGES
-MASTER RE-ISSUE PROT202501303
-***COB Water*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202602719
-Issued: 2026-09-08
-Address: 63277 NW SKI LN, BEND, OR 97703
-Contractor: H &amp; B Developers
-Valuation: 455793.2
-Units: </description>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

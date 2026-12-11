@@ -33,6 +33,20 @@ Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-120410-dw</guid>
+      <title>[Salem] NDUP 6BED/6BATH NEW DUPLEX, LOT 27 4877 &amp; 4879</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1226719&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120410-DW
+Issued: 2026-12-10
+Address: 4877 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-6235-01</guid>
       <title>[Eugene] New single family dwelling, creating a detached duplex on lot for Middle Housing.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6235-01&amp;pdf=False</link>
@@ -3812,20 +3826,6 @@ Units: 1</description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2025-043507-000-00-RS
-Issued: 2026-09-22
-Address: 12430 SE HOLGATE BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 179576.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-043506-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  NEW MHLD 7 OF 10 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE</title>
-      <link>https://www.portlandmaps.com/detail/permit/5158391_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-043506-000-00-RS
 Issued: 2026-09-22
 Address: 12430 SE HOLGATE BLVD, PORTLAND, OR
 Contractor: 
