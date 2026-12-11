@@ -1,4 +1,4 @@
-"""Primary new dwellings from the Deschutes County public issue-date reports."""
+"""Primary new buildings from the Deschutes County public issue-date reports."""
 import csv
 from datetime import date, datetime, timedelta
 from io import StringIO
@@ -31,6 +31,11 @@ _NEW_DWELLING = re.compile(
 _NON_PRIMARY = re.compile(
     r"\b(?:adu|accessory dwelling|manufactured home|mobile home|temporary structure|"
     r"(?:garage|shop|shed|foundation) only|tenant improvement|interior remodel)\b", re.I)
+_NEW_COMMERCIAL = re.compile(
+    r"\b(?:warehouse|office building|hotel|motel|new\s+(?:commercial|retail|industrial)\s+building)\b", re.I)
+_COMMERCIAL_COMPONENT = re.compile(
+    r"\b(?:patio cover|canopy|accessory structure|standalone sign|fire alarm|fire sprinkler|"
+    r"addition|alteration|remodel|replacement|(?:foundation|footings?)\s+only)\b", re.I)
 
 
 def _clean(value):
@@ -41,13 +46,14 @@ def _text(element):
     return _clean(element.get_text(" ", strip=True))
 
 
-class DeschutesCddDwellingCollector:
+class DeschutesCddBuildingCollector:
     name: str
     issuing_agency_code: str
     source_name: str
     issuer_scope: str
     exclusions: str
     source_url = f"https://{_HOST}{_PATH}"
+    include_commercial = False
     freshness_days = 14
     lookback_days = 30
     search_window_days = 15
@@ -87,7 +93,8 @@ class DeschutesCddDwellingCollector:
     def _evidence(self, session, start, end):
         params = {"StartDate": start.isoformat(), "EndDate": end.isoformat(),
                   "sort": "permitID", "sortdir": "ASC"}
-        permit_number = re.compile(rf"{self.issuing_agency_code}-\d{{2}}-\d{{6}}-DWL")
+        record_types = r"(?:DWL|STR)" if self.include_commercial else "DWL"
+        permit_number = re.compile(rf"{self.issuing_agency_code}-\d{{2}}-\d{{6}}-{record_types}")
         first = self._get(session, f"{self.source_url}?{urlencode(params)}", _PATH)
         document = BeautifulSoup(first.content, "html.parser")
         anchors = document.find_all("a", href=True)
@@ -143,23 +150,33 @@ class DeschutesCddDwellingCollector:
             if row["jurisdiction"] != self.name or not permit_number.fullmatch(number):
                 continue
             if None in row or any(value is None for value in row.values()) or number in details:
-                raise RuntimeError("Deschutes CDD new-dwelling CSV row is malformed or repeated")
+                raise RuntimeError("Deschutes CDD selected building CSV row is malformed or repeated")
             details[number] = row
         if details.keys() != selected.keys():
-            raise RuntimeError("Deschutes CDD county table and CSV dwelling identities disagree")
+            raise RuntimeError("Deschutes CDD county table and CSV building identities disagree")
         permits = []
         for number, (issued, kind, status, address, page_url) in selected.items():
             row = details[number]
             if (datetime.strptime(row["issueDate"], "%m/%d/%Y").date() != issued
                     or _clean(row["status"]) != status or _clean(row["situs"]) != address):
                 raise RuntimeError("Deschutes CDD county table and CSV permit facts disagree")
-            scope = _HOMES.get(row["workClass"])
             description = _clean(row["buildingUse"])
-            if (kind != "1 & 2 Fam Dwelling (New Only)" or row["buildingClass"] != "Residential"
-                    or not scope or status not in _ISSUED or not address
-                    or not _NEW_DWELLING.search(description) or _NON_PRIMARY.search(description)):
+            if status not in _ISSUED or not address or _NON_PRIMARY.search(description):
                 continue
-            building_use, units = scope
+            if number.endswith("-DWL"):
+                scope = _HOMES.get(row["workClass"])
+                if (kind != "1 & 2 Fam Dwelling (New Only)" or row["buildingClass"] != "Residential"
+                        or not scope or not _NEW_DWELLING.search(description)):
+                    continue
+                building_use, units = scope
+                family = "residential"
+            else:
+                if (kind != "Structural" or row["buildingClass"] != "Commercial"
+                        or row["workClass"] != "New - Commercial" or not _NEW_COMMERCIAL.search(description)
+                        or _COMMERCIAL_COMPONENT.search(description)):
+                    continue
+                building_use, units = "Commercial", None
+                family = "commercial"
             valuation = _clean(row["valuation"]).replace(",", "").removeprefix("$")
             permits.append(Permit(
                 state="OR", jurisdiction=self.name, permit_number=number, issued_date=issued.isoformat(),
@@ -169,7 +186,7 @@ class DeschutesCddDwellingCollector:
                 contractor=_clean(row["contractorName"]) or None,
                 source_name=self.source_name,
                 source_url=page_url,
-                raw={"work_proposed": "New", "type_of_use": building_use, "report_kind": "residential",
+                raw={"work_proposed": "New", "type_of_use": building_use, "report_kind": family,
                      "source_building_family_authoritative": True, "source_new_construction_subtype": True,
                      "source_issued_validated": True, "issuing_agency_code": self.issuing_agency_code,
                      "county_export_url": export_url},
@@ -194,11 +211,14 @@ class DeschutesCddDwellingCollector:
                     raise RuntimeError("Deschutes CDD permit identity repeated across date windows")
                 permits[permit.key] = permit
             cursor = stop + timedelta(days=1)
+        scope = "new one- and two-family dwellings"
+        if self.include_commercial:
+            scope += " and explicitly described primary commercial buildings"
         return CollectionResult(
             self.name,
             sorted(permits.values(), key=lambda p: (p.issued_date, p.permit_number), reverse=True),
             self.source_url,
             f"{self.issuer_scope} {inspected} county table rows inspected from {start} through {today}. "
-            "Issued and finaled new one- and two-family dwelling permits only, with identity, issue date, "
-            f"status and site matched between the county table and export. {self.exclusions}",
+            f"Issued and finaled {scope}, with identity, issue date, status and site matched between the "
+            f"county table and export. {self.exclusions}",
         )
