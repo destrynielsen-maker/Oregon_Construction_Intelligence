@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-11T08:50:16+00:00",
+  "generated_at": "2026-12-11T09:11:01+00:00",
   "issuer": "Redmond",
   "permits": [
+    {
+      "key": "OR|redmond|711-26-002161-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-002161-DWL",
+      "issued_date": "2026-12-10",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)",
+      "address": "2457 NW 23RD LP REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 376525.65,
+      "contractor": "LENNAR NORTHWEST LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=6",
+      "classification": "SINGLE_FAMILY",
+      "qualifies": true,
+      "score": 20,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-11T08:50:16+00:00",
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
+    },
+    {
+      "key": "OR|redmond|711-26-001943-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-001943-DWL",
+      "issued_date": "2026-12-10",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1482 SQ FT DWL W/ 224 SQFT GARAGE AND 24 SQFT PORCH/DECK (3 BED/3 BATH)",
+      "address": "720 NW WALNUT AVE REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 277486.08,
+      "contractor": "LENNAR NORTHWEST LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=5",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-11T08:50:16+00:00",
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
+    },
+    {
+      "key": "OR|redmond|711-26-000651-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-000651-DWL",
+      "issued_date": "2026-12-10",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE & 80 SQFT PORCH/DECK (3BED/3BATH)",
+      "address": "564 NW 29TH ST REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 303848.99,
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=5",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-11T08:50:16+00:00",
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
+    },
     {
       "key": "OR|redmond|711-26-000649-dwl",
       "state": "OR",
@@ -24,7 +96,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-000648-dwl",
@@ -48,7 +120,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-001988-dwl",
@@ -72,7 +144,7 @@
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -96,7 +168,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-001250-dwl",
@@ -120,7 +192,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-001877-dwl",
@@ -144,7 +216,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
+      "last_seen_at": "2026-12-11T09:11:01+00:00"
     },
     {
       "key": "OR|redmond|711-26-001661-dwl",
@@ -193,78 +265,6 @@
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
       "last_seen_at": "2026-12-08T19:30:24+00:00"
-    },
-    {
-      "key": "OR|redmond|711-26-002161-dwl",
-      "state": "OR",
-      "jurisdiction": "Redmond",
-      "permit_number": "711-26-002161-DWL",
-      "issued_date": "2026-12-10",
-      "permit_type": "New - Single Family Dwelling",
-      "building_use": "Single Family Dwelling",
-      "project_name": "NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)",
-      "address": "2457 NW 23RD LP REDMOND, OR 97756",
-      "units": 1,
-      "valuation": 376525.65,
-      "contractor": "LENNAR NORTHWEST LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=6",
-      "classification": "SINGLE_FAMILY",
-      "qualifies": true,
-      "score": 20,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
-    },
-    {
-      "key": "OR|redmond|711-26-001943-dwl",
-      "state": "OR",
-      "jurisdiction": "Redmond",
-      "permit_number": "711-26-001943-DWL",
-      "issued_date": "2026-12-10",
-      "permit_type": "New - Single Family Dwelling",
-      "building_use": "Single Family Dwelling",
-      "project_name": "NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1482 SQ FT DWL W/ 224 SQFT GARAGE AND 24 SQFT PORCH/DECK (3 BED/3 BATH)",
-      "address": "720 NW WALNUT AVE REDMOND, OR 97756",
-      "units": 1,
-      "valuation": 277486.08,
-      "contractor": "LENNAR NORTHWEST LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=5",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
-    },
-    {
-      "key": "OR|redmond|711-26-000651-dwl",
-      "state": "OR",
-      "jurisdiction": "Redmond",
-      "permit_number": "711-26-000651-DWL",
-      "issued_date": "2026-12-10",
-      "permit_type": "New - Single Family Dwelling",
-      "building_use": "Single Family Dwelling",
-      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE & 80 SQFT PORCH/DECK (3BED/3BATH)",
-      "address": "564 NW 29TH ST REDMOND, OR 97756",
-      "units": 1,
-      "valuation": 303848.99,
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&EndDate=2026-12-11&sort=permitID&sortdir=ASC&page=5",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-11T08:50:16+00:00"
     }
   ]
 }
