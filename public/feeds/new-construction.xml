@@ -47,6 +47,47 @@ Units: </description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606546</guid>
+      <title>[Bend] EST192 - 60819 SE Epic Pl - Single Family Dwelling
+
+*no conditions/no active SIMPs*
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606546
+Issued: 2026-12-10
+Address: 60819 SE EPIC PL, BEND, OR 97702
+Contractor: PAHLISCH HOMES
+Valuation: 380398.87
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605344</guid>
+      <title>[Bend] Lot 20 - Two detached SFDs on lot 20.
+
+***PRNC202605344 - North Unit - Plans reviewed under this permit***
+
+***PRNC202605431 - South Unit (Clone)
+
+***Changed address to 20403 SE Backcountry per Old Farm addressing plan (uploaded to docs)*** SN
+***Roats Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202605344
+Issued: 2026-12-10
+Address: 20403 SE BACKCOUNTRY CT, BEND, OR 97702
+Contractor: Chuck Foster Construction Inc
+Valuation: 169103.62
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
@@ -57,6 +98,48 @@ Issued: 2026-12-10
 Address: 2457 NW 23RD LP REDMOND, OR 97756
 Contractor: LENNAR NORTHWEST LLC
 Valuation: 376525.65
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03356</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03356%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03356
+Issued: 2026-12-10
+Address: 1645 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03514</guid>
+      <title>[Medford] 2 STY : 4/3</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03514%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03514
+Issued: 2026-12-10
+Address: 1644 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03849</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03849%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03849
+Issued: 2026-12-10
+Address: 1656 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -723,6 +806,20 @@ Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-002100-str</guid>
+      <title>[Redmond] CARUSO PRODUCE (EZ) - 22,032 S.F. building footprint warehouse and office building. Pre-engineered metal building. Two tenant spaces.</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: COMMERCIAL
+Score: 45
+Permit: 711-26-002100-STR
+Issued: 2026-12-03
+Address: 2145 SW DEERHOUND AVE REDMOND, OR 97756
+Contractor: CHRISTIANSENS CONTRACTING COMPANY LLC
+Valuation: 4000000.0
+Units: </description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-003861-000-00-rs</guid>
       <title>[Portland] FULL PDOX MHLD BATCH NEW 4 UNIT TOWNHOUSES UNIT 4 OF 4 ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARAGE FLAT LOT/ COMPLEX/ *ET PT MT SEPARATE*
 *SEE 25-030723-RS DEMO**W/ 26-003852/53/56/61-RS W/ 26-003865-SD</title>
@@ -1008,6 +1105,20 @@ Contractor:
 Valuation: 
 Units: 1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-25-002422-str</guid>
+      <title>[Redmond] HOLIDAY INN EXPRESS - 4 story, 57787 [/] 96-room hotel, new construction R1.</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <description>Category: COMMERCIAL
+Score: 55
+Permit: 711-25-002422-STR
+Issued: 2026-11-30
+Address: 4051 SW 21ST ST REDMOND, OR 97756
+Contractor: S &amp; R DEVELOPMENT INC A CORPORATION OF MISSISSIPPI
+Valuation: 12860000.0
+Units: </description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005305-dwl</guid>
@@ -3700,109 +3811,6 @@ Contractor: HIVE DEVELOPMENT LLC
 Valuation: 101641.4
 Units: </description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605689</guid>
-      <title>[Bend] New SFR 2336sqft
-**Fill lot**
-**No expired or conditions, see comments**
-**No active SIMP**SF
-**CoB water district**
-**Stormwater marked on checklist, route to engineering**SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: PRNC202605689
-Issued: 2026-11-04
-Address: 61223 SW GROTTO PL, BEND, OR 97702
-Contractor: 
-Valuation: 435177.64
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118554-dw</guid>
-      <title>[Salem] NSFD 3BED/3BATH HEADWATERS LOT 28</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224824&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118554-DW
-Issued: 2026-11-04
-Address: 5651 HEADWATERS ST SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03325</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03325%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-03325
-Issued: 2026-11-04
-Address: 3052 SKY LAKES DR, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-023078-000-00-co</guid>
-      <title>[Portland] FLATWORKS - New, 8-story, 143 unit affordable housing building with ground floor parking.  **w/ 26-023755-MT</title>
-      <link>https://www.portlandmaps.com/detail/permit/5245009_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 85
-Permit: 2026-023078-000-00-CO
-Issued: 2026-11-03
-Address: 240 SE GRAND AVE, PORTLAND, OR
-Contractor: 
-Valuation: 25000000.0
-Units: 143</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03422</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03422%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: BRNW26-03422
-Issued: 2026-11-03
-Address: 732 BUTTERS LN, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-03421</guid>
-      <title>[Medford] 1 STY : 3/2</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03421%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: BRNW26-03421
-Issued: 2026-11-03
-Address: 724 BUTTERS LN, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-5098-01</guid>
-      <title>[Eugene] New exterior accessory structure</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5098-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-5098-01
-Issued: 2026-11-03
-Address: 2897 TOMAHAWK LN, Eugene, OR
-Contractor: A &amp; J CONSTRUCTION
-Valuation: 41033.41
-Units: </description>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

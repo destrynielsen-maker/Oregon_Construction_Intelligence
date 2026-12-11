@@ -5,6 +5,47 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606546</guid>
+      <title>[Bend] EST192 - 60819 SE Epic Pl - Single Family Dwelling
+
+*no conditions/no active SIMPs*
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606546
+Issued: 2026-12-10
+Address: 60819 SE EPIC PL, BEND, OR 97702
+Contractor: PAHLISCH HOMES
+Valuation: 380398.87
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605344</guid>
+      <title>[Bend] Lot 20 - Two detached SFDs on lot 20.
+
+***PRNC202605344 - North Unit - Plans reviewed under this permit***
+
+***PRNC202605431 - South Unit (Clone)
+
+***Changed address to 20403 SE Backcountry per Old Farm addressing plan (uploaded to docs)*** SN
+***Roats Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202605344
+Issued: 2026-12-10
+Address: 20403 SE BACKCOUNTRY CT, BEND, OR 97702
+Contractor: Chuck Foster Construction Inc
+Valuation: 169103.62
+Units: </description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-27&amp;EndDate=2026-12-11&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
@@ -15,6 +56,48 @@ Issued: 2026-12-10
 Address: 2457 NW 23RD LP REDMOND, OR 97756
 Contractor: LENNAR NORTHWEST LLC
 Valuation: 376525.65
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03356</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03356%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03356
+Issued: 2026-12-10
+Address: 1645 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03514</guid>
+      <title>[Medford] 2 STY : 4/3</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03514%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03514
+Issued: 2026-12-10
+Address: 1644 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03849</guid>
+      <title>[Medford] 2 STY : 4/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03849%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03849
+Issued: 2026-12-10
+Address: 1656 IZZY HILL RD, Medford, OR
+Contractor: 
+Valuation: 
 Units: 1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3750,79 +3833,6 @@ Contractor:
 Valuation: 387841.0
 Units: </description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|25-5934-01</guid>
-      <title>[Eugene] Detached Single-Family Dwelling</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-5934-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 25-5934-01
-Issued: 2026-09-28
-Address: 823 HORN LN, Eugene, OR
-Contractor: 
-Valuation: 109215.0
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000820-dwl</guid>
-      <title>[Hermiston] 3 BEBDROOM, 2 BATH SFD W/ ATTACHED 2 CAR GARAGE</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=8</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 407-26-000820-DWL
-Issued: 2026-09-28
-Address: 1088 SE COLUMBIA DR, HERMISTON, OR 97838
-Contractor: 
-Valuation: 311509.17
-Units: 1</description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605140</guid>
-      <title>[Bend] PT417 - 3152 NE Terra Pl - Single Family Dwelling
-***Avion Water*** SN
-***No Conditions (see comments)*** SN
-***No Active SIMPs*** SN</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202605140
-Issued: 2026-09-24
-Address: 3152 NE TERRA PL, BEND, OR 97701
-Contractor: PAHLISCH HOMES
-Valuation: 557474.47
-Units: </description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4673-01</guid>
-      <title>[Eugene] New Gazebo/covered patio.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4673-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-4673-01
-Issued: 2026-09-24
-Address: 3865 MIRROR POND WAY, Eugene, OR
-Contractor: K W BUILDING &amp; DESIGN
-Valuation: 16491.0
-Units: </description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3862-01</guid>
-      <title>[Eugene] New single family dwelling with attached garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3862-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-3862-01
-Issued: 2026-09-24
-Address: 1229 STONE FOREST CT, Eugene, OR
-Contractor: 
-Valuation: 521119.6
-Units: </description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
