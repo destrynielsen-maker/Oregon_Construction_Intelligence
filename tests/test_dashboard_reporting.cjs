@@ -25,7 +25,7 @@ class Node {
   fire(type = 'change') { this.listeners.get(type)?.({target: this}); }
 }
 
-async function dashboard(permits) {
+async function dashboard(permits, {hash = ''} = {}) {
   const html = fs.readFileSync(path.join(publicDir, 'index.html'), 'utf8');
   const ids = new Map([...html.matchAll(/\bid="([^"]+)"/g)].map(match => [match[1], new Node()]));
   for (const match of html.matchAll(/<select\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)<\/select>/g)) {
@@ -49,6 +49,7 @@ async function dashboard(permits) {
   }
   const context = {
     URL, URLSearchParams, Intl, Map, Set, Date: FixedDate,
+    location: {hash},
     document: {
       getElementById(id) { assert.ok(ids.has(id), 'missing DOM control ' + id); return ids.get(id); },
       querySelectorAll() { return sortButtons; },
@@ -88,44 +89,50 @@ const many = () => [...Array.from({length: 121}, (_, i) => fixture('FIX-' + i)),
   fixture('FIX-OLD', {issued_date: '2026-10-01'}),
   fixture('FIX-LOW', {score: 5, classification: 'RESIDENTIAL'})];
 
-test('published, matching, visible rows and CSV reconcile across pagination and Show all', async () => {
+test('building permits open unfiltered and matching totals and CSV stay fixed across pages', async () => {
   const app = await dashboard(many());
+  assert.equal(app.get('dashboardView').value, 'building');
   assert.equal(app.get('total').textContent, '123');
-  assert.equal(app.get('count').textContent, '121 matching permits of 123 published');
-  assert.equal(rowCount(app), 50);
-  assert.match(app.get('shownStatus').textContent, /Showing 1–50 of 121/);
-  app.click('nextPage');
-  assert.equal(rowCount(app), 50);
-  assert.match(app.get('shownStatus').textContent, /Showing 51–100 of 121/);
-  app.click('nextPage');
-  assert.equal(rowCount(app), 21);
-  app.click('exportCsv');
-  assert.equal(app.csv().rows.length, 121);
-  const numberColumn = app.csv().headers.indexOf('permit_number');
-  assert.equal(new Set(app.csv().rows.map(row => row[numberColumn])).size, 121);
-  app.click('showAll');
+  assert.equal(app.get('matchingTotal').textContent, '123');
   assert.equal(app.get('count').textContent, '123 matching permits of 123 published');
-  assert.equal(app.get('days').value, '0');
-  assert.equal(app.get('minScore').value, '0');
   assert.equal(rowCount(app), 50);
+  assert.match(app.get('shownStatus').textContent, /Showing 1–50 of 123/);
+  assert.equal(app.get('valuationCoverage').textContent, 'Value reported for 0 of 123 records');
+  assert.equal(app.get('valuation').textContent, '—');
+  app.click('nextPage');
+  assert.equal(rowCount(app), 50);
+  assert.match(app.get('shownStatus').textContent, /Showing 51–100 of 123/);
+  assert.equal(app.get('matchingTotal').textContent, '123');
+  app.click('nextPage');
+  assert.equal(rowCount(app), 23);
   app.click('exportCsv');
   assert.equal(app.csv().rows.length, 123);
+  const numberColumn = app.csv().headers.indexOf('permit_number');
+  assert.equal(new Set(app.csv().rows.map(row => row[numberColumn])).size, 123);
+  assert.equal(app.get('days').value, '0');
+  assert.equal(app.get('minScore').value, '0');
+  assert.equal(app.get('score-min').hidden, true);
+  assert.ok(!app.get('rows').innerHTML.includes('data-label="Score"'));
   assert.equal(app.get('additionalTypesCard').hidden, false);
-  assert.match(app.get('additionalTypes').textContent, /Residential \(type unspecified\): 1/);
+  assert.equal(app.get('additionalTypes').textContent, '1');
+  assert.match(app.get('additionalTypesBreakdown').textContent, /Residential \(type unspecified\): 1/);
   assert.ok(app.get('classification').options.some(option => option.value === 'RESIDENTIAL'));
   app.change('classification', 'RESIDENTIAL');
   assert.equal(app.get('count').textContent, '1 matching permits of 123 published');
+  assert.equal(app.get('matchingTotal').textContent, '1');
+  assert.equal(app.get('single').textContent, '0');
   assert.match(app.get('rows').innerHTML, /FIX-LOW/);
 });
 
 test('custom From or Through dates replace the rolling preset and reset restores defaults', async () => {
   const app = await dashboard(many());
+  app.change('days', '30');
   app.change('issuedFrom', '2026-09-01');
   app.change('issuedTo', '2026-10-31');
   assert.equal(app.get('days').value, '30');
   assert.equal(app.get('count').textContent, '1 matching permits of 123 published');
   assert.match(app.get('rows').innerHTML, /FIX-OLD/);
-  assert.match(app.get('windowStatus').textContent, /^Custom dates:/);
+  assert.match(app.get('windowStatus').textContent, /^Custom dates ·/);
   app.change('issuedFrom', '');
   assert.equal(app.get('count').textContent, '1 matching permits of 123 published');
   app.change('issuedFrom', '2026-12-12');
@@ -134,8 +141,78 @@ test('custom From or Through dates replace the rolling preset and reset restores
   app.click('reset');
   assert.equal(app.get('issuedFrom').value, '');
   assert.equal(app.get('issuedTo').value, '');
-  assert.equal(app.get('minScore').value, '30');
-  assert.equal(app.get('count').textContent, '121 matching permits of 123 published');
+  assert.equal(app.get('minScore').value, '0');
+  assert.equal(app.get('days').value, '0');
+  assert.equal(app.get('count').textContent, '123 matching permits of 123 published');
+});
+
+test('sales view enters with neutral filters and shows active score constraints until reset', async () => {
+  const app = await dashboard(many());
+  app.change('minScore', '30');
+  assert.equal(app.get('matchingTotal').textContent, '123');
+  app.change('dashboardView', 'opportunities');
+  assert.equal(app.get('permits-heading').textContent, 'Sales opportunities');
+  assert.equal(app.get('minScore').value, '0');
+  assert.equal(app.get('days').value, '0');
+  assert.equal(app.get('matchingTotal').textContent, '123');
+  assert.equal(app.get('score-max').hidden, false);
+  assert.match(app.get('rows').innerHTML, /data-label="Score"/);
+  app.change('minScore', '30');
+  app.input('maxScore', '55');
+  app.change('days', '30');
+  assert.equal(app.get('matchingTotal').textContent, '121');
+  assert.match(app.get('windowStatus').textContent, /Minimum score 30\+.*Maximum score 55/);
+  app.click('reset');
+  assert.equal(app.get('dashboardView').value, 'building');
+  assert.equal(app.get('matchingTotal').textContent, '123');
+  assert.equal(app.get('minScore').value, '0');
+  assert.equal(app.get('maxScore').value, '');
+  assert.equal(app.get('windowStatus').textContent, '');
+  assert.equal(app.get('score-max').hidden, true);
+});
+
+test('matching valuation carries source precision and counts explicitly supplied amounts', async () => {
+  const app = await dashboard([
+    fixture('MATCH-A', {valuation: 100.0049, units: 2, status: 'Permit Issued'}),
+    fixture('MATCH-B', {valuation: 100.0049, units: 2, status: 'Permit Issued', classification: 'COMMERCIAL'}),
+    fixture('MATCH-ZERO', {valuation: 0, units: 1, status: 'Closed'}),
+    fixture('MATCH-UNKNOWN', {valuation: null, units: 3, status: 'Closed'}),
+  ]);
+  assert.equal(app.get('valuation').textContent, '$200.01');
+  assert.equal(app.get('valuationCoverage').textContent, 'Value reported for 3 of 4 records');
+  app.change('statusFilter', 'Permit Issued');
+  app.input('minUnits', '2');
+  app.input('minValuation', '100');
+  app.input('maxValuation', '101');
+  assert.equal(app.get('matchingTotal').textContent, '2');
+  assert.equal(app.get('single').textContent, '1');
+  assert.equal(app.get('commercial').textContent, '1');
+  assert.equal(app.get('valuation').textContent, '$200.01');
+  assert.equal(app.get('valuationCoverage').textContent, 'Value reported for 2 of 2 records');
+  app.click('exportCsv');
+  const value = app.csv().headers.indexOf('valuation');
+  assert.deepEqual(Array.from(app.csv().rows, row => row[value]), [100.0049, 100.0049]);
+  app.input('maxValuation', '100');
+  assert.equal(app.get('matchingTotal').textContent, '0');
+  assert.equal(app.get('valuation').textContent, '—');
+  assert.equal(app.get('exportCsv').disabled, true);
+  assert.equal(app.get('updated').datetime, '2026-12-12T12:00:00Z');
+  assert.match(app.get('updated').textContent, /Dec 12, 2026.*5:00 AM MST/);
+});
+
+test('reviewed planning links stay in the main controls and secondary panels begin closed', async () => {
+  const html = fs.readFileSync(path.join(publicDir, 'index.html'), 'utf8');
+  const resultsAt = html.indexOf('class="panel results-panel"');
+  for (const name of ['la-grande', 'hermiston', 'umatilla-city']) {
+    const linkAt = html.indexOf('href="data/' + name + '-planning.csv.html"');
+    assert.ok(linkAt > 0 && linkAt < resultsAt);
+  }
+  for (const id of ['coverage-panel', 'downloads', 'rss', 'source-sites']) {
+    const match = html.match(new RegExp('<details[^>]*id="' + id + '"[^>]*>'));
+    assert.ok(match && match.index > resultsAt && !/\bopen\b/.test(match[0]), id);
+  }
+  const app = await dashboard(many(), {hash: '#coverage-panel'});
+  assert.equal(app.get('coverage-panel').open, true);
 });
 
 test('local detail identity distinguishes issuers and includes exactly the complete published record', async () => {
@@ -200,7 +277,6 @@ test('known source layers open exact official record data for every retained sou
   const records = published.permits.filter(p => p.jurisdiction === issuer);
   assert.ok(records.length);
   const app = await dashboard(records);
-  app.click('showAll');
   assert.equal((app.get('rows').innerHTML.match(/data-action="official-record"/g) || []).length, Math.min(50, records.length));
   for (const record of records) {
     const detail = app.detail(key(record));
