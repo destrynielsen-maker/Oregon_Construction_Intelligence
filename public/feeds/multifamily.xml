@@ -5,9 +5,23 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000652-DWL
+Issued: 2026-12-11
+Address: 556 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 324272.19
+Units: 1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-001943-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1482 SQ FT DWL W/ 224 SQFT GARAGE AND 24 SQFT PORCH/DECK (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-001943-DWL
@@ -21,7 +35,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000651-DWL
@@ -105,7 +119,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -119,7 +133,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -3906,26 +3920,6 @@ Score: 48
 Permit: PRNC202508296
 Issued: 2026-09-09
 Address: 462 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
-Contractor: Spring River Builders LLC
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202508295</guid>
-      <title>[Bend] New duplex under middle income family housing.
-
-PRNC202406817 - Unit 1 - all plans reviewed under this permit
-PRNC202508295 - Unit 2
-
-no conditions/expirations chw
-addressing needed</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202508295
-Issued: 2026-09-09
-Address: 466 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
 Contractor: Spring River Builders LLC
 Valuation: 
 Units: </description>

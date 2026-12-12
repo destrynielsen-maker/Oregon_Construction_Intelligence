@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:11:19+00:00",
+  "generated_at": "2026-12-12T12:38:25+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -159,6 +159,18 @@
       "top_score": 45
     },
     {
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "permits_90d": 4,
+      "single_family": 0,
+      "multifamily": 4,
+      "commercial": 0,
+      "combined_valuation": 1239670.75,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "Heritage Homes of Molalla",
       "permits_90d": 3,
       "single_family": 3,
@@ -205,18 +217,6 @@
         "Bend"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "permits_90d": 3,
-      "single_family": 0,
-      "multifamily": 3,
-      "commercial": 0,
-      "combined_valuation": 915398.56,
-      "jurisdictions": [
-        "Redmond"
-      ],
-      "top_score": 45
     },
     {
       "contractor": "D.R. HORTON",
