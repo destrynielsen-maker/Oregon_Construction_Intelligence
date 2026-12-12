@@ -60,3 +60,15 @@ lots 40–46. The 28 dwellings and five storage buildings are proposed. The Coun
 has no confirmed action date. The official assessor map and seven tax lots identify the site.
 The reviewed intake includes the next Council edition and exact public packet evidence.
 Ordinary collection republishes these planning exports alongside the independent issued-permit exports.
+
+
+### City of Umatilla development planning
+
+The separate reviewed intake publishes the July 28 McNary multifamily conditional-use
+approval (CU-2-26) and the November 24 Cloud 45 RV park docket (CU-3-26). The records
+span selected City Planning Commission cases through November 24. Use the approval date
+from the July vote and its subsequent minutes confirmation. A later draft for an unrelated
+shop variance repeats the McNary case and has been excluded. Cloud 45 has no confirmed
+action date. Review the published November 24 minutes or the next Commission packet.
+The City's structural authority code 877 and Umatilla County follow their separate source paths.
+Regular builds republish this reviewed planning intake with its original review timestamp.

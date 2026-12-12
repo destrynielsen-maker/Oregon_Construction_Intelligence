@@ -1,0 +1,42 @@
+name: Umatilla planning evidence check
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - data/umatilla-city-planning-intake.json
+      - src/oregon_permits/umatilla_planning.py
+      - tests/test_umatilla_planning.py
+      - .github/workflows/umatilla-planning-acceptance.yml
+
+permissions:
+  contents: read
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify reviewed Umatilla planning cases and official document hashes
+        shell: bash
+        run: |
+          python -m unittest discover -s tests -p test_umatilla_planning.py -v
+          python - <<'PY'
+          import hashlib
+          from urllib.request import Request, urlopen
+          from oregon_permits.umatilla_planning import packet_hashes, reviewed_snapshot
+
+          for url, expected in packet_hashes(reviewed_snapshot()["observations"]).items():
+              request = Request(url, headers={"User-Agent": "Oregon permit intelligence public packet verification"})
+              with urlopen(request, timeout=30) as response:
+                  assert response.headers.get_content_type() == "application/pdf", f"Expected PDF at {url}"
+                  assert hashlib.file_digest(response, "sha256").hexdigest() == expected, f"Official packet changed at {url}"
+              print(f"Verified official packet {url}")
+          PY

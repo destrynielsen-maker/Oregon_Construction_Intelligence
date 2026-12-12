@@ -1,0 +1,40 @@
+{
+  "issuer": "City of Umatilla",
+  "reviewed_at": "2026-12-12T00:08:20-07:00",
+  "reviewed_period_start": "2026-07-28",
+  "reviewed_period_end": "2026-11-24",
+  "observations": [
+    {
+      "case_id": "CU-2-26",
+      "project_name": "McNary Multi-Family",
+      "project_type": "Multifamily housing",
+      "site": "North of Highway 730 and west of Willamette Street, with access from Columbia Street",
+      "parcel": "5N2815AA, tax lot 2202",
+      "stage": "conditional_use_approved",
+      "event_date": "2026-07-28",
+      "summary": "Planning Commission approved the conditional-use application 5–0. The official staff report identifies an undeveloped site proposed for multifamily housing. Unit count and building permit issuance are unverified.",
+      "official_evidence_url": "https://umatilla.civicweb.net/document/53689#page=4",
+      "official_document_sha256": "9c4d197d8316815f0f32c95c0a693a425685046120a33d8d03b170add7f9f75f",
+      "official_scope_url": "https://umatilla.civicweb.net/document/53393#page=10",
+      "official_scope_sha256": "57c526438feb25c8fc42ae764c14e90f490c0c728d4462df2b26433328e14508",
+      "official_confirmation_url": "https://umatilla.civicweb.net/document/54002#page=4",
+      "official_confirmation_sha256": "56949b8c3081948e469edd9badbe6d3c585c5f42758f353ae5e64f8d009215ee"
+    },
+    {
+      "case_id": "CU-3-26",
+      "project_name": "Cloud 45 RV park",
+      "project_type": "RV park and service facilities",
+      "site": "North of Highway 730, west of Devore Road, and southeast of Scaplehorn Road",
+      "parcel": "5N2816A, tax lot 900",
+      "stage": "conditional_use_docketed",
+      "event_date": "2026-11-24",
+      "summary": "The agenda lists conditional-use review. The staff packet describes an RV park with sanitary and laundry facilities. The Commission outcome remains unverified.",
+      "official_evidence_url": "https://umatilla.civicweb.net/document/54784#page=1",
+      "official_document_sha256": "4deeb392d6158dec6793d841dd9e324f6433c548db3e01333874dd71c207e59f",
+      "official_scope_url": "https://umatilla.civicweb.net/document/54784#page=9",
+      "official_scope_sha256": "4deeb392d6158dec6793d841dd9e324f6433c548db3e01333874dd71c207e59f",
+      "official_confirmation_url": "",
+      "official_confirmation_sha256": ""
+    }
+  ]
+}
