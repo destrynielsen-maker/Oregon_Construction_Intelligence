@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T12:38:25+00:00",
+  "generated_at": "2026-12-12T16:37:25+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 23,
-      "single_family": 17,
+      "permits_90d": 24,
+      "single_family": 18,
       "multifamily": 6,
       "commercial": 0,
-      "combined_valuation": 9346491.17,
+      "combined_valuation": 9697056.67,
       "jurisdictions": [
         "Bend"
       ],
@@ -855,6 +855,18 @@
         "Deschutes County"
       ],
       "top_score": 20
+    },
+    {
+      "contractor": "PETERSON HOME BUILDERS LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 493303.74,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "BINEHAM CONSTRUCTION",

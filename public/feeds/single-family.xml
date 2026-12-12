@@ -5,6 +5,40 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202607082</guid>
+      <title>[Bend] PT441 - TDB NE Terra Pl - Single Family Dwelling
+
+*no active SIMPs/no conditions*
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202607082
+Issued: 2026-12-11
+Address: 3133 NE TERRA PL, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 350565.5
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606792</guid>
+      <title>[Bend] New SFR 2927sqft 
+Lodges lot 53
+*Fill Lot*
+**COB Water 3/4"**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606792
+Issued: 2026-12-11
+Address: 61219 SW GROTTO PL, BEND, OR 97702
+Contractor: 
+Valuation: 552159.49
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606546</guid>
       <title>[Bend] EST192 - 60819 SE Epic Pl - Single Family Dwelling
 
@@ -3803,34 +3837,6 @@ Issued: 2026-09-28
 Address: 61433 SE DAYBREAK CT, BEND, OR 97702
 Contractor: STONE BRIDGE HOMES NW LLC
 Valuation: 556515.98
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-5622-01</guid>
-      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5622-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-5622-01
-Issued: 2026-09-28
-Address: 2674 CASCARA DR, Eugene, OR
-Contractor: SIMPLICITY HOMES LLC
-Valuation: 449946.01
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4239-01</guid>
-      <title>[Eugene] Single family dwelling with attached garage</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4239-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 26-4239-01
-Issued: 2026-09-28
-Address: 655 W 23RD AVE, Eugene, OR
-Contractor: 
-Valuation: 387841.0
 Units: </description>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>

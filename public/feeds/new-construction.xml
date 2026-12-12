@@ -5,6 +5,22 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606752</guid>
+      <title>[Bend] DUPLEX WITH ATTACHED GARAGES 
+**No conditions*SF
+**CoB water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202606752
+Issued: 2026-12-11
+Address: 620 NE PENN AVE, BEND, OR 97701
+Contractor: PETERSON HOME BUILDERS LLC
+Valuation: 493303.74
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
@@ -16,6 +32,40 @@ Address: 556 NW 29TH ST REDMOND, OR 97756
 Contractor: BLUE COLLAR INVESTMENTS LLC
 Valuation: 324272.19
 Units: 1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202607082</guid>
+      <title>[Bend] PT441 - TDB NE Terra Pl - Single Family Dwelling
+
+*no active SIMPs/no conditions*
+*avion water*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202607082
+Issued: 2026-12-11
+Address: 3133 NE TERRA PL, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 350565.5
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202606792</guid>
+      <title>[Bend] New SFR 2927sqft 
+Lodges lot 53
+*Fill Lot*
+**COB Water 3/4"**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606792
+Issued: 2026-12-11
+Address: 61219 SW GROTTO PL, BEND, OR 97702
+Contractor: 
+Valuation: 552159.49
+Units: </description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3760,51 +3810,6 @@ Issued: 2026-11-04
 Address: SE CLAYBOURNE ST, PORTLAND, OR
 Contractor: 
 Valuation: 198872.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068012-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING A UNIT 4.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183875_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068012-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068009-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS. BUILDING A UNIT 3.  SHARED LOT/ 2 STORY NO GARAGE/ FLAT LOT/ COMPLEX/  
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183872_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068009-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068005-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING A UNIT 2.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ **   
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183867_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068005-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>

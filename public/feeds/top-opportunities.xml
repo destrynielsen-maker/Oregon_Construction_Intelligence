@@ -5,6 +5,22 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606752</guid>
+      <title>[Bend] DUPLEX WITH ATTACHED GARAGES 
+**No conditions*SF
+**CoB water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202606752
+Issued: 2026-12-11
+Address: 620 NE PENN AVE, BEND, OR 97701
+Contractor: PETERSON HOME BUILDERS LLC
+Valuation: 493303.74
+Units: </description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-28&amp;EndDate=2026-12-12&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
@@ -3808,22 +3824,6 @@ FULL PDOX BATCH 3 OF 3 NEW SINGLE FAMILY DWELLINGS 3 UNIT C (EXISTNG HOUSE TO RE
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2026-021957-000-00-RS
-Issued: 2026-09-22
-Address: 4035 SE 79TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 263241.0
-Units: 1</description>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-021955-000-00-rs</guid>
-      <title>[Portland] ***DFS - 13D FIRE SPRINKLERS REQUIRED PER FIRE*** 
-FULL PDOX BATCH 2 OF 3 NEW SINGLE FAMILY DWELLINGS 2 UNIT B (EXISTNG HOUSE TO REMAIN). ON SHARED LOT/ 2 STORY/ FLAT LOT/ COMPLEX/  TRUSSES/
-*W/ 26-021948/55/57-RS W/ 26-021975-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5243846_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-021955-000-00-RS
 Issued: 2026-09-22
 Address: 4035 SE 79TH AVE, PORTLAND, OR
 Contractor: 
