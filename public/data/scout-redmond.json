@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:59:20+00:00",
+  "generated_at": "2026-12-12T06:41:48+00:00",
   "issuer": "Redmond",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-001943-dwl",
@@ -48,7 +48,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-000651-dwl",
@@ -72,7 +72,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-000649-dwl",
@@ -96,7 +96,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-000648-dwl",
@@ -120,7 +120,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-001988-dwl",
@@ -144,7 +144,7 @@
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-002100-str",
@@ -168,7 +168,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-25-002422-str",
@@ -192,7 +192,7 @@
       "score": 55,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -216,7 +216,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-001250-dwl",
@@ -240,7 +240,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-12T05:59:20+00:00"
+      "last_seen_at": "2026-12-12T06:41:48+00:00"
     },
     {
       "key": "OR|redmond|711-26-001877-dwl",
