@@ -1,0 +1,43 @@
+name: Hermiston planning evidence check
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - data/hermiston-planning-intake.json
+      - src/oregon_permits/hermiston_planning.py
+      - tests/test_hermiston_planning.py
+      - .github/workflows/hermiston-planning-acceptance.yml
+
+permissions:
+  contents: read
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify Hermiston planning evidence from official City packet links
+        shell: python
+        run: |
+          import hashlib
+          from urllib.request import Request, urlopen
+          from oregon_permits.hermiston_planning import reviewed_snapshot
+
+          snapshot = reviewed_snapshot()
+          documents = {row["official_evidence_url"].split("#", 1)[0]: row["official_document_sha256"]
+                       for row in snapshot["observations"]}
+          for url, expected in documents.items():
+              request = Request(url, headers={"User-Agent": "Oregon permit intelligence public packet verification"})
+              with urlopen(request, timeout=30) as response:
+                  assert response.headers.get_content_type() == "application/pdf"
+                  digest = hashlib.file_digest(response, "sha256").hexdigest()
+              assert digest == expected, f"Official packet changed at {url}"
+              print(f"Verified official packet {url}")

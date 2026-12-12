@@ -6,6 +6,8 @@ from .classify import classify_permit
 from .collectors import COLLECTORS
 from .collectors.base import SourceAccessHold
 from .dashboard import write_public_data
+from .hermiston_planning import reviewed_snapshot as hermiston_snapshot
+from .hermiston_planning import write_planning as write_hermiston_planning
 from .la_grande_planning import reviewed_snapshot, write_planning
 from .feeds import write_all_feeds
 from .models import Permit
@@ -146,6 +148,7 @@ def _fail(collector, exc: Exception, prev: dict | None, existing: dict[str,Permi
 
 def run(root: Path) -> dict:
     planning = reviewed_snapshot()
+    hermiston_planning = hermiston_snapshot()
     now=datetime.now(timezone.utc).replace(microsecond=0); generated=now.isoformat()
     store=root/"data"/"permits.json"; public=root/"public"
     loaded=load_permits(store)
@@ -176,5 +179,6 @@ def run(root: Path) -> dict:
     write_public_data(public,permits,statuses,generated)
     write_all_feeds(public/"feeds",permits,_site())
     write_planning(public/"data", planning)
+    write_hermiston_planning(public/"data", hermiston_planning)
     return {"generated_at":generated,"total_collected_this_run":total,"total_stored":len(permits),
             "qualifying_stored":sum(int(p.qualifies) for p in permits),"sources":statuses}

@@ -1,0 +1,77 @@
+{
+  "issuer": "Hermiston",
+  "reviewed_at": "2026-12-11T23:23:10-07:00",
+  "latest_reviewed_meeting_date": "2026-12-09",
+  "next_edition": {
+    "date": "2026-12-14",
+    "official_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-ba8d6fa85f8e451789d1cffdb7518ea0.pdf#page=1"
+  },
+  "observations": [
+    {
+      "assessor_map": "4N2812BB",
+      "tax_lots": [
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "project_name": "Diamond Run Phase 1, lots 40–46",
+      "site": "NE Emerald Drive and NE 11th Street",
+      "proposed_dwelling_units": 28,
+      "proposed_buildings": 7,
+      "proposed_storage_buildings": 5,
+      "stage": "conditional_use_approved",
+      "event_date": "2026-11-12",
+      "summary": "Planning Commission voted 5–0 to approve the conditional use under 11 conditions. Seven fourplexes and five accessory mini-storage buildings are proposed. Civil drawings and irrigation determination are required before a building permit can issue.",
+      "official_evidence_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-dbf10db4bdb24e3295c2fb2c9c1d0cec.pdf#page=14",
+      "official_document_sha256": "697a27cd89bb7836e92a37bd87dab53018ff7d7be9793438aaea0c2de5501f5f"
+    },
+    {
+      "assessor_map": "4N2812BB",
+      "tax_lots": [
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "project_name": "Diamond Run Phase 1, lots 40–46",
+      "site": "NE Emerald Drive and NE 11th Street",
+      "proposed_dwelling_units": 28,
+      "proposed_buildings": 7,
+      "proposed_storage_buildings": 5,
+      "stage": "preliminary_replat_approved",
+      "event_date": "2026-11-13",
+      "summary": "City staff approved the preliminary replat subject to six conditions. The same seven lots require an easement relocation. The Council staff report identifies 4N2812BB and all seven lots.",
+      "official_evidence_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-ba8d6fa85f8e451789d1cffdb7518ea0.pdf#page=5",
+      "official_document_sha256": "c272b7c0bc0b7503149b5782eeed06b0e1dfe9cec3aff5d171a17c71627fbd42"
+    },
+    {
+      "assessor_map": "4N2812BB",
+      "tax_lots": [
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423
+      ],
+      "project_name": "Diamond Run Phase 1, lots 40–46",
+      "site": "NE Emerald Drive and NE 11th Street",
+      "proposed_dwelling_units": 28,
+      "proposed_buildings": 7,
+      "proposed_storage_buildings": 5,
+      "stage": "final_replat_docketed",
+      "event_date": "2026-12-14",
+      "summary": "City Council consent agenda lists the final replat. Home Run Land LLC is named on the replat. Council action and recording are pending verification.",
+      "official_evidence_url": "https://mccmeetings.blob.core.usgovcloudapi.net/hrmstnor-pubu/MEET-Packet-ba8d6fa85f8e451789d1cffdb7518ea0.pdf#page=1",
+      "official_document_sha256": "c272b7c0bc0b7503149b5782eeed06b0e1dfe9cec3aff5d171a17c71627fbd42"
+    }
+  ]
+}
