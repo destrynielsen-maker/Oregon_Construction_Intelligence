@@ -44,3 +44,9 @@ PYTHONPATH=src python -m oregon_permits.main
 GitHub Actions runs every six hours and on changes merged to `main`, commits generated permit history/data, then deploys `public/` to GitHub Pages.
 
 See `docs/SOURCE_DIRECTORY.md` for rep-facing Oregon permit and development sources.
+
+## La Grande subdivision planning
+
+The La Grande planning reader publishes selected reviewed subdivision decisions and dockets from [City Council meeting packets](https://www.cityoflagrande.org/AgendaCenter/City-Council-5/). It records when the City approved a preliminary plat, accepted a final plat for signature and recording, or listed a final-plat request. Proposed lots describe the plat.
+
+A reviewer updates `data/la-grande-planning-intake.json` with the official case number, dated stage, exact evidence page and document SHA-256. The scheduled workflow republishes this intake until another review. The issued permit exports and Eastern Oregon source access holds follow their existing paths.

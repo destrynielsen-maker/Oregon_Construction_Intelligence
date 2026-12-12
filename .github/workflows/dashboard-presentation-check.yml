@@ -25,6 +25,7 @@ jobs:
         run: |
           for script in public/assets/*.js; do node --check "$script"; done
           python -m unittest discover -s tests -p test_scout_exports.py -v
+          python -m unittest discover -s tests -p test_la_grande_planning.py -v
           python -m unittest discover -s tests -p test_feeds.py -v
           python -m unittest discover -s tests -p test_classify.py -v
       - name: Verify snapshot IDs and public subscription links
