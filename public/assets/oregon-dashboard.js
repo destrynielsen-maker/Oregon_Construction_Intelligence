@@ -69,6 +69,25 @@
     if (!url || url.protocol !== 'https:' || url.username || url.password || url.port) return '';
     const {hostname, pathname, searchParams, hash} = url;
     const raw = permit.raw || {};
+    if (permit.state === 'OR' && permit.jurisdiction === 'Bend' &&
+        permit.source_name === 'City of Bend Open Data — Permits and Contractors' &&
+        hostname === 'services5.arcgis.com' &&
+        pathname === '/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0' &&
+        !url.search && !hash && /^[A-Za-z0-9-]{6,40}$/.test(permit.permit_number) &&
+        raw.permit_type_code === 'BLDG' && /^New Construction/.test(raw.work_proposed || '') &&
+        Number.isSafeInteger(raw.table_object_id) && raw.table_object_id > 0 &&
+        (raw.ApplicationNumber == null || String(raw.ApplicationNumber).trim() === permit.permit_number)) {
+      // The accepted collector copies ApplicationNumber into permit_number.
+      // OBJECTIDs can be reassigned during source refreshes, so never use them as a permit identity.
+      const record = new URL(url.href);
+      record.pathname += '/query';
+      record.search = new URLSearchParams({
+        where: "ApplicationNumber = '" + permit.permit_number + "'",
+        outFields: 'ApplicationNumber,StatusDesc,ApplicationType,BuildingUse,ApplicationDate,PermitTypeCode,PermitTypeDescription,PermitIssueDate,SQFT,ProjectValuation,ZoningDesc,Description,Address,Owner,TAXLOT,ContractorName,GeneralContractorName,OBJECTID',
+        returnGeometry: 'false', f: 'pjson'
+      }).toString();
+      return record.href;
+    }
     const agencies = {Hillsboro: 'HILLSBORO', Ontario: 'ONTARIO', 'Baker City': 'BAKER_CITY',
       'La Grande': 'LAGRANDE', Pendleton: 'PENDLETON'};
     const specificRecord =
@@ -123,7 +142,8 @@
     let sourceLabel = 'Open source information';
     let linkNote = '';
     if (evidence) {
-      if (/\.xlsx?$/i.test(evidence.pathname)) evidenceLabel = 'Open official workbook';
+      if (permit.jurisdiction === 'Bend' && /\/FeatureServer\/0\/query$/.test(evidence.pathname)) evidenceLabel = 'Open official record data';
+      else if (/\.xlsx?$/i.test(evidence.pathname)) evidenceLabel = 'Open official workbook';
       else if (/^#page=\d+$/.test(evidence.hash)) evidenceLabel = 'Open official report, page ' + evidence.hash.slice(6);
       else if (evidence.hostname === 'socobd.com') evidenceLabel = 'Open official daily report';
     } else if (permit.jurisdiction === 'Kennewick' && original?.hostname === 'www.go2kennewick.com' &&
