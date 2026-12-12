@@ -50,3 +50,13 @@ See `docs/SOURCE_DIRECTORY.md` for rep-facing Oregon permit and development sour
 The La Grande planning reader publishes selected reviewed subdivision decisions and dockets from [City Council meeting packets](https://www.cityoflagrande.org/AgendaCenter/City-Council-5/). It records when the City approved a preliminary plat, accepted a final plat for signature and recording, or listed a final-plat request. Proposed lots describe the plat.
 
 A reviewer updates `data/la-grande-planning-intake.json` with the official case number, dated stage, exact evidence page and document SHA-256. The scheduled workflow republishes this intake until another review. The issued permit exports and Eastern Oregon source access holds follow their existing paths.
+
+
+### Hermiston development planning
+
+The separate reviewed Hermiston reader publishes the November 12 conditional-use vote,
+November 13 preliminary replat and December 14 Council docket for Diamond Run Phase 1
+lots 40–46. The 28 dwellings and five storage buildings are proposed. The Council docket
+has no confirmed action date. The official assessor map and seven tax lots identify the site.
+The reviewed intake includes the next Council edition and exact public packet evidence.
+Ordinary collection republishes these planning exports alongside the independent issued-permit exports.
