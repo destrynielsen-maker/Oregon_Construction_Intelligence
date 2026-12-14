@@ -3,6 +3,7 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - 'data/la-grande-planning-intake.json'
       - 'src/oregon_permits/authorized_import.py'
       - 'src/oregon_permits/report_spreadsheet.py'
       - 'tests/test_authorized_import.py'
