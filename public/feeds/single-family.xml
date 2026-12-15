@@ -33,6 +33,34 @@ Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-117288-dw</guid>
+      <title>[Salem] NSFD 3BED/4.5BATH New single family home</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1223497&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-117288-DW
+Issued: 2026-12-14
+Address: 4140 ILLAHE HILL RD S, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-111631-dw</guid>
+      <title>[Salem] NSFD 4BED/3BATH To rebuild a two-story, single-family home over an existing basement foundation.</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1217687&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-111631-DW
+Issued: 2026-12-14
+Address: 565 MCNARY AV NW, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202607082</guid>
       <title>[Bend] PT441 - TDB NE Terra Pl - Single Family Dwelling
 
@@ -110,7 +138,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-002161-DWL
@@ -295,7 +323,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004885-DWL
@@ -3808,34 +3836,6 @@ Contractor: D.R. HORTON
 Valuation: 301931.2
 Units: </description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-5610-01</guid>
-      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5610-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 26-5610-01
-Issued: 2026-09-30
-Address: 34 CHURCHVIEW DR, Eugene, OR
-Contractor: 
-Valuation: 303634.6
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4762-01</guid>
-      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4762-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 18
-Permit: 26-4762-01
-Issued: 2026-09-29
-Address: 3574 COLONY OAKS DR, Eugene, OR
-Contractor: 
-Valuation: 448577.0
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

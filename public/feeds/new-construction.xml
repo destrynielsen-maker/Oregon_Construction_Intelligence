@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000654-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1660 SQFT DWL W/ 435 SQFT GARAGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000654-DWL
+Issued: 2026-12-14
+Address: 540 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 310744.2
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000653-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000653-DWL
+Issued: 2026-12-14
+Address: 548 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 303848.99
+Units: 1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-7296-01</guid>
       <title>[Eugene] Middle housing duplex on lot with Single Family dwelling.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7296-01&amp;pdf=False</link>
@@ -47,6 +75,34 @@ Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-117288-dw</guid>
+      <title>[Salem] NSFD 3BED/4.5BATH New single family home</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1223497&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-117288-DW
+Issued: 2026-12-14
+Address: 4140 ILLAHE HILL RD S, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-111631-dw</guid>
+      <title>[Salem] NSFD 4BED/3BATH To rebuild a two-story, single-family home over an existing basement foundation.</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1217687&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-111631-DW
+Issued: 2026-12-14
+Address: 565 MCNARY AV NW, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202606752</guid>
       <title>[Bend] DUPLEX WITH ATTACHED GARAGES 
 **No conditions*SF
@@ -65,7 +121,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000652-DWL
@@ -141,7 +197,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000651-DWL
@@ -210,7 +266,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-002161-DWL
@@ -280,7 +336,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005473-dwl</guid>
       <title>[Deschutes County] LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 247-26-005473-DWL
@@ -466,7 +522,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -480,7 +536,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -536,7 +592,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004885-DWL
@@ -550,7 +606,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -956,7 +1012,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002100-str</guid>
       <title>[Redmond] CARUSO PRODUCE (EZ) - 22,032 S.F. building footprint warehouse and office building. Pre-engineered metal building. Two tenant spaces.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: COMMERCIAL
 Score: 45
 Permit: 711-26-002100-STR
@@ -3749,65 +3805,6 @@ Issued: 2026-11-04
 Address: 6635 SE FLAVEL ST, PORTLAND, OR
 Contractor: 
 Valuation: 217467.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068042-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING C UNIT 12.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL, PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183907_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068042-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068035-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING C UNIT 11.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183899_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068035-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068033-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING C UNIT 10.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ / 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL, PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183897_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068033-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068027-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING C UNIT 9.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  
-W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183891_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068027-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 190872.0
 Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>

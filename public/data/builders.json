@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:46:03+00:00",
+  "generated_at": "2026-12-15T12:40:22+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -110,6 +110,18 @@
       "top_score": 48
     },
     {
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "permits_90d": 6,
+      "single_family": 0,
+      "multifamily": 6,
+      "commercial": 0,
+      "combined_valuation": 1854263.94,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "HIVE DEVELOPMENT LLC",
       "permits_90d": 6,
       "single_family": 5,
@@ -154,18 +166,6 @@
       "combined_valuation": 1809875.73,
       "jurisdictions": [
         "Eugene",
-        "Redmond"
-      ],
-      "top_score": 45
-    },
-    {
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "permits_90d": 4,
-      "single_family": 0,
-      "multifamily": 4,
-      "commercial": 0,
-      "combined_valuation": 1239670.75,
-      "jurisdictions": [
         "Redmond"
       ],
       "top_score": 45
