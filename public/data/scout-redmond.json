@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-15T12:40:22+00:00",
+  "generated_at": "2026-12-15T18:38:40+00:00",
   "issuer": "Redmond",
   "permits": [
+    {
+      "key": "OR|redmond|711-26-000654-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-000654-DWL",
+      "issued_date": "2026-12-14",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1660 SQFT DWL W/ 435 SQFT GARAGE & 38 SQFT PORCH/DECK (3BED/3BATH)",
+      "address": "540 NW 29TH ST REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 310744.2,
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&EndDate=2026-12-15&sort=permitID&sortdir=ASC&page=6",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-15T12:40:22+00:00",
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
+    },
+    {
+      "key": "OR|redmond|711-26-000653-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-000653-DWL",
+      "issued_date": "2026-12-14",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE & 80 SQFT PORCH/DECK (3BED/3BATH)",
+      "address": "548 NW 29TH ST REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 303848.99,
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&EndDate=2026-12-15&sort=permitID&sortdir=ASC&page=6",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-15T12:40:22+00:00",
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
+    },
     {
       "key": "OR|redmond|711-26-000652-dwl",
       "state": "OR",
@@ -24,7 +72,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-12T12:38:25+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-002161-dwl",
@@ -48,7 +96,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-001943-dwl",
@@ -72,7 +120,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-000651-dwl",
@@ -96,7 +144,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-000649-dwl",
@@ -120,7 +168,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-000648-dwl",
@@ -144,7 +192,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-001988-dwl",
@@ -168,7 +216,7 @@
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-002100-str",
@@ -192,7 +240,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-25-002422-str",
@@ -216,7 +264,7 @@
       "score": 55,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
+      "last_seen_at": "2026-12-15T18:38:40+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -337,54 +385,6 @@
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
       "last_seen_at": "2026-12-08T19:30:24+00:00"
-    },
-    {
-      "key": "OR|redmond|711-26-000654-dwl",
-      "state": "OR",
-      "jurisdiction": "Redmond",
-      "permit_number": "711-26-000654-DWL",
-      "issued_date": "2026-12-14",
-      "permit_type": "New - Single Family Dwelling",
-      "building_use": "Single Family Dwelling",
-      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1660 SQFT DWL W/ 435 SQFT GARAGE & 38 SQFT PORCH/DECK (3BED/3BATH)",
-      "address": "540 NW 29TH ST REDMOND, OR 97756",
-      "units": 1,
-      "valuation": 310744.2,
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&EndDate=2026-12-15&sort=permitID&sortdir=ASC&page=6",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-15T12:40:22+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
-    },
-    {
-      "key": "OR|redmond|711-26-000653-dwl",
-      "state": "OR",
-      "jurisdiction": "Redmond",
-      "permit_number": "711-26-000653-DWL",
-      "issued_date": "2026-12-14",
-      "permit_type": "New - Single Family Dwelling",
-      "building_use": "Single Family Dwelling",
-      "project_name": "NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE & 80 SQFT PORCH/DECK (3BED/3BATH)",
-      "address": "548 NW 29TH ST REDMOND, OR 97756",
-      "units": 1,
-      "valuation": 303848.99,
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "owner": null,
-      "status": "Permit Issued",
-      "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&EndDate=2026-12-15&sort=permitID&sortdir=ASC&page=6",
-      "classification": "MULTIFAMILY",
-      "qualifies": true,
-      "score": 45,
-      "new_construction_confidence": "HIGH",
-      "first_seen_at": "2026-12-15T12:40:22+00:00",
-      "last_seen_at": "2026-12-15T12:40:22+00:00"
     }
   ]
 }

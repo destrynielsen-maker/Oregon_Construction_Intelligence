@@ -75,6 +75,40 @@ Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606069</guid>
+      <title>[Bend] Acadia Pointe HS 140_ Cypress Farmhouse_ GL_ Combo Building Permit 
+
+*Is a Fill Lot* 
+*CoB water - meter needed*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606069
+Issued: 2026-12-14
+Address: 63142 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 401283.75
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604859</guid>
+      <title>[Bend] NEW CONSTRUCTION FOR MAGNOLIA MEADOWS LOT 14
+*Conditions Added*
+**Avion Water**
+*Grading marked on checklist*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 18
+Permit: PRNC202604859
+Issued: 2026-12-14
+Address: 21189 HEARTHSTONE LN, BEND, OR 97702
+Contractor: 
+Valuation: 234034.42
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|salem|26-117288-dw</guid>
       <title>[Salem] NSFD 3BED/4.5BATH New single family home</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1223497&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -3776,36 +3810,6 @@ Address: 3875 EAGLE RD, BEND, OR 97701
 Contractor: PAHLISCH HOMES
 Valuation: 284720.38
 Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038335-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  5 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-*W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL AND PLUMBING ELECTRICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260906_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038335-000-00-RS
-Issued: 2026-11-04
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038333-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  3 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/
- *W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED ELECTRICAL MECHANICAL and PLUMBING *</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260904_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038333-000-00-RS
-Issued: 2026-11-04
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

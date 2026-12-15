@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:40:22+00:00",
+  "generated_at": "2026-12-15T18:38:40+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -15,11 +15,11 @@
     },
     {
       "contractor": "Lennar Northwest LLC",
-      "permits_90d": 18,
-      "single_family": 17,
+      "permits_90d": 19,
+      "single_family": 18,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 6875916.93,
+      "combined_valuation": 7277200.68,
       "jurisdictions": [
         "Bend"
       ],

@@ -33,6 +33,40 @@ Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606069</guid>
+      <title>[Bend] Acadia Pointe HS 140_ Cypress Farmhouse_ GL_ Combo Building Permit 
+
+*Is a Fill Lot* 
+*CoB water - meter needed*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: PRNC202606069
+Issued: 2026-12-14
+Address: 63142 NE HENNINGSEN PL, BEND, OR 97701
+Contractor: Lennar Northwest LLC
+Valuation: 401283.75
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604859</guid>
+      <title>[Bend] NEW CONSTRUCTION FOR MAGNOLIA MEADOWS LOT 14
+*Conditions Added*
+**Avion Water**
+*Grading marked on checklist*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 18
+Permit: PRNC202604859
+Issued: 2026-12-14
+Address: 21189 HEARTHSTONE LN, BEND, OR 97702
+Contractor: 
+Valuation: 234034.42
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|salem|26-117288-dw</guid>
       <title>[Salem] NSFD 3BED/4.5BATH New single family home</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1223497&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -3800,40 +3834,6 @@ Issued: 2026-09-30
 Address: 61796 SE CAMELLIA ST, BEND, OR 97702
 Contractor: 44 North Homes
 Valuation: 426006.93
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605098</guid>
-      <title>[Bend] Acadia Pointe HS 139_ Carmichael American GR_ Combo Building Permit 
-
-*Is a Fill Lot* 
-*CoB water - meter needed*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605098
-Issued: 2026-09-30
-Address: 63138 NE HENNINGSEN PL, BEND, OR 97701
-Contractor: Lennar Northwest LLC
-Valuation: 351804.35
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202601979</guid>
-      <title>[Bend] SR Lot 192
-
-*no conditions/no active SIMPs* 
-*avion water*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202601979
-Issued: 2026-09-30
-Address: 21358 SE KILIMANJARO LOOP, BEND, OR 97702
-Contractor: D.R. HORTON
-Valuation: 301931.2
 Units: </description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
