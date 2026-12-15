@@ -19,20 +19,6 @@ Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-6695-01</guid>
-      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6695-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-6695-01
-Issued: 2026-12-14
-Address: 5797 BAINBRIDGE RD, Eugene, OR
-Contractor: LENNAR NORTHWEST LLC
-Valuation: 387132.0
-Units: </description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|eugene|26-7239-01</guid>
       <title>[Eugene] Building a new deck off the existing second story, replacing window with door access.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7239-01&amp;pdf=False</link>
@@ -43,6 +29,20 @@ Issued: 2026-12-14
 Address: 2853 TAITO ST, Eugene, OR
 Contractor: UNITY PACIFIC CONSTRUCTION COR
 Valuation: 6000.0
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|eugene|26-6695-01</guid>
+      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6695-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-6695-01
+Issued: 2026-12-14
+Address: 5797 BAINBRIDGE RD, Eugene, OR
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 387132.0
 Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
