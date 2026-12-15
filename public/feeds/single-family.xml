@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-6695-01</guid>
+      <title>[Eugene] New Single Family Dwelling with Attached Garage.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6695-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-6695-01
+Issued: 2026-12-14
+Address: 5797 BAINBRIDGE RD, Eugene, OR
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 387132.0
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|eugene|26-7239-01</guid>
+      <title>[Eugene] Building a new deck off the existing second story, replacing window with door access.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7239-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-7239-01
+Issued: 2026-12-14
+Address: 2853 TAITO ST, Eugene, OR
+Contractor: UNITY PACIFIC CONSTRUCTION COR
+Valuation: 6000.0
+Units: </description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|bend|prnc202607082</guid>
       <title>[Bend] PT441 - TDB NE Terra Pl - Single Family Dwelling
 
@@ -82,7 +110,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-002161-DWL
@@ -239,7 +267,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005801-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-005801-DWL
@@ -267,7 +295,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004885-DWL
@@ -530,7 +558,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004638-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004638-DWL
@@ -544,7 +572,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004552-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-01&amp;EndDate=2026-12-15&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004552-DWL
@@ -714,7 +742,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005305-dwl</guid>
       <title>[Deschutes County] NEW SFD WITH GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-005305-DWL
@@ -748,7 +776,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003881-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-003881-DWL
@@ -762,7 +790,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-002297-dwl</guid>
       <title>[Deschutes County] new SfD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-30&amp;EndDate=2026-12-14&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-002297-DWL
@@ -818,7 +846,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004338-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-004338-DWL
@@ -907,7 +935,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003885-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ATTACHED SHOP</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-003885-DWL
@@ -921,7 +949,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004802-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004802-DWL
@@ -1093,7 +1121,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003596-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-003596-DWL
@@ -1122,7 +1150,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-006078-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE W/ LA</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=4</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 247-26-006078-DWL
@@ -1178,7 +1206,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004426-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 25
 Permit: 247-26-004426-DWL
@@ -1220,7 +1248,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004696-dwl</guid>
       <title>[Deschutes County] REPLACEMENT -New single family 1 Bed, 1 Bath, 504 sqft dwelling.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004696-DWL
@@ -1332,7 +1360,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004529-dwl</guid>
       <title>[Deschutes County] NEW SFD WITH ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004529-DWL
@@ -1346,7 +1374,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004741-dwl</guid>
       <title>[Deschutes County] NEW SFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-15&amp;EndDate=2026-11-29&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-16&amp;EndDate=2026-11-30&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 30
 Permit: 247-26-004741-DWL
@@ -3808,37 +3836,6 @@ Contractor:
 Valuation: 448577.0
 Units: </description>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3520-01</guid>
-      <title>[Eugene] New single family dwelling with attached garage.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3520-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: 26-3520-01
-Issued: 2026-09-28
-Address: 2177 MAJESTIC PL, Eugene, OR
-Contractor: HEITMAN CUSTOM HOMES
-Valuation: 557723.0
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202602894</guid>
-      <title>[Bend] NEW SINGLE FAMILY HOME SUNSET GLEN LOT 8
-*no expired or conditions*SF 
-*No Active SIMP*SF 
-*CoB water*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 28
-Permit: PRNC202602894
-Issued: 2026-09-28
-Address: 61433 SE DAYBREAK CT, BEND, OR 97702
-Contractor: STONE BRIDGE HOMES NW LLC
-Valuation: 556515.98
-Units: </description>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

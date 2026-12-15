@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T18:36:55+00:00",
+  "generated_at": "2026-12-15T00:52:15+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 24,
+      "permits_90d": 22,
       "single_family": 18,
-      "multifamily": 6,
+      "multifamily": 4,
       "commercial": 0,
-      "combined_valuation": 9697056.67,
+      "combined_valuation": 9151484.870000001,
       "jurisdictions": [
         "Bend"
       ],
@@ -147,11 +147,11 @@
     },
     {
       "contractor": "LENNAR NORTHWEST LLC",
-      "permits_90d": 4,
-      "single_family": 3,
+      "permits_90d": 5,
+      "single_family": 4,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 1422743.73,
+      "combined_valuation": 1809875.73,
       "jurisdictions": [
         "Eugene",
         "Redmond"
@@ -1211,6 +1211,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 6640.81,
+      "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 23
+    },
+    {
+      "contractor": "UNITY PACIFIC CONSTRUCTION COR",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 6000.0,
       "jurisdictions": [
         "Eugene"
       ],
