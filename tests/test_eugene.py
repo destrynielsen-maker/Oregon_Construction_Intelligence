@@ -88,6 +88,35 @@ class Tests(unittest.TestCase):
         self.assertFalse(permit.qualifies)
         self.assertEqual(permit.classification, "OTHER")
 
+    def test_issued_decks_on_existing_buildings_stay_out_of_new_construction(self):
+        controls = (
+            ("26-7239-01", "12/14/2026", "Addition",
+             "Building a new deck off the existing second story, replacing window with door access."),
+            ("26-8193-01", "12/15/2026", "Alter Building", "New wood deck, stair and roof cover."),
+            ("26-4063-01", "7/21/2026", "Alter Building", "(2) new decks"),
+        )
+        for permit_number, issued_date, scope, description in controls:
+            with self.subTest(permit=permit_number):
+                permit = EugeneCollector._permit(row(**{
+                    "Log Number": permit_number, "Issued Date": issued_date,
+                    "Work Involved": scope, "Project": description,
+                }))
+                self.assertIsNotNone(permit)
+                identity = (permit.key, permit.issued_date, permit.status, permit.source_url)
+                classify_permit(permit)
+                self.assertFalse(permit.qualifies)
+                self.assertEqual(permit.classification, "OTHER")
+                self.assertEqual((permit.key, permit.issued_date, permit.status, permit.source_url), identity)
+                self.assertEqual(permit.raw["work_involved"], scope)
+
+    def test_new_primary_dwelling_with_deck_still_qualifies(self):
+        permit = EugeneCollector._permit(row(**{
+            "Project": "New single family dwelling with attached garage and rear deck.",
+        }))
+        classify_permit(permit)
+        self.assertTrue(permit.qualifies)
+        self.assertEqual(permit.classification, "SINGLE_FAMILY")
+
     def test_token_guard(self):
         token = EugeneCollector._token('<input name="__RequestVerificationToken" type="hidden" value="abc123" />')
         self.assertEqual(token, "abc123")
