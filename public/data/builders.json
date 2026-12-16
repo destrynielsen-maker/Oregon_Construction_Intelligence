@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:32:13+00:00",
+  "generated_at": "2026-12-16T16:41:22+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -1133,30 +1133,6 @@
       "top_score": 23
     },
     {
-      "contractor": "NEIL KELLY COMPANY",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 40000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "KAMINSKI CONSTRUCTION LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 30000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
       "contractor": "ANTHONY PAUL KOACH",
       "permits_90d": 1,
       "single_family": 1,
@@ -1179,18 +1155,6 @@
         "Eugene"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "SCOTT CONTRACTING LLC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 1,
-      "commercial": 0,
-      "combined_valuation": 14000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 48
     },
     {
       "contractor": "KELLCON INC",
@@ -1235,18 +1199,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 6640.81,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "UNITY PACIFIC CONSTRUCTION COR",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 6000.0,
       "jurisdictions": [
         "Eugene"
       ],

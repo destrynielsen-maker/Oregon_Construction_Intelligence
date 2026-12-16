@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
-      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 26-120717-DW
-Issued: 2026-12-15
-Address: 1561 OAK ST SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
       <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -27,6 +13,20 @@ Score: 40
 Permit: 26-122304-DW
 Issued: 2026-12-15
 Address: 4867 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
+      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120717-DW
+Issued: 2026-12-15
+Address: 1561 OAK ST SE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -44,20 +44,6 @@ Address: 18249 LAVA SPRINGS LP BEND, OR 97707
 Contractor: DSPLUMBING LLC
 Valuation: 641247.46
 Units: 1</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-8193-01</guid>
-      <title>[Eugene] New wood deck, stair and roof cover.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-8193-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-8193-01
-Issued: 2026-12-15
-Address: 1220 TYLER ST, Eugene, OR
-Contractor: KAMINSKI CONSTRUCTION LLC
-Valuation: 30000.0
-Units: </description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -142,20 +128,6 @@ Address: SE 134TH AVE, PORTLAND, OR
 Contractor: 
 Valuation: 271777.0
 Units: 1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-7239-01</guid>
-      <title>[Eugene] Building a new deck off the existing second story, replacing window with door access.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7239-01&amp;pdf=False</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: 26-7239-01
-Issued: 2026-12-14
-Address: 2853 TAITO ST, Eugene, OR
-Contractor: UNITY PACIFIC CONSTRUCTION COR
-Valuation: 6000.0
-Units: </description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3802,6 +3774,34 @@ Address: 61066 SW THISTLE LN, BEND, OR 97702
 Contractor: HIVE DEVELOPMENT LLC
 Valuation: 108230.71
 Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-075603-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF TUFF SHED FOR STORAGE.  (16 X 28 448 SQFT). ON CONCRETE PAD.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5299617_did/</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 2026-075603-000-00-RS
+Issued: 2026-11-05
+Address: 9211 SE SUN CREST DR, HAPPY VALLEY, OR
+Contractor: 
+Valuation: 31840.0
+Units: </description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-02844</guid>
+      <title>[Medford] 1 STY : 3/2.5</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02844%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-02844
+Issued: 2026-11-05
+Address: 3025 SKY LAKES DR, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

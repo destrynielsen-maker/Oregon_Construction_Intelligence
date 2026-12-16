@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
-      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 26-120717-DW
-Issued: 2026-12-15
-Address: 1561 OAK ST SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
       <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -27,6 +13,20 @@ Score: 40
 Permit: 26-122304-DW
 Issued: 2026-12-15
 Address: 4867 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
+      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120717-DW
+Issued: 2026-12-15
+Address: 1561 OAK ST SE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -3411,20 +3411,6 @@ Units: </description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-5926-01</guid>
-      <title>[Eugene] New deck</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5926-01&amp;pdf=False</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: 26-5926-01
-Issued: 2026-09-30
-Address: 1500 NORKENZIE RD UNIT 4, Eugene, OR
-Contractor: SCOTT CONTRACTING LLC
-Valuation: 14000.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|eugene|26-6336-01</guid>
       <title>[Eugene] Go over exiting TPO roof install new class A TPO roof.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6336-01&amp;pdf=False</link>
@@ -3825,6 +3811,20 @@ Issued: 2026-09-23
 Address: 257 N SKIDMORE ST, PORTLAND, OR
 Contractor: 
 Valuation: 126481.0
+Units: 1</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-089693-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW BLD A UNIT 5 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5206477_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-089693-000-00-RS
+Issued: 2026-09-23
+Address: 257 N SKIDMORE ST, PORTLAND, OR
+Contractor: 
+Valuation: 171121.0
 Units: 1</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>

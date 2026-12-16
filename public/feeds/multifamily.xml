@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
-      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 26-120717-DW
-Issued: 2026-12-15
-Address: 1561 OAK ST SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
       <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -27,6 +13,20 @@ Score: 40
 Permit: 26-122304-DW
 Issued: 2026-12-15
 Address: 4867 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
+      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120717-DW
+Issued: 2026-12-15
+Address: 1561 OAK ST SE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -2793,20 +2793,6 @@ Units: </description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-5926-01</guid>
-      <title>[Eugene] New deck</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5926-01&amp;pdf=False</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: 26-5926-01
-Issued: 2026-09-30
-Address: 1500 NORKENZIE RD UNIT 4, Eugene, OR
-Contractor: SCOTT CONTRACTING LLC
-Valuation: 14000.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202603184</guid>
       <title>[Bend] New SFD with mother-in-law suite on first floor (this is not an ADU but rather a second kitchen)  and two separate ADU Units over garage.  AM@M to review under ORSC with 3 attached dwelling units - Brad
 
@@ -3881,6 +3867,21 @@ FULL PDOX MHLD BATCH NEW 5 OF 7 UNIT COTTAGE CLUSTER SFR SHARED LOT (LOT TO BE D
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2025-083455-000-00-RS
+Issued: 2026-09-10
+Address: 9064 N CHICAGO AVE, PORTLAND, OR
+Contractor: 
+Valuation: 202234.0
+Units: 1</description>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-083454-000-00-rs</guid>
+      <title>[Portland] ***13D Sprinklers Required by Fire DFS*** 
+FULL PDOX MHLD BATCH NEW 4 OF 7 UNIT COTTAGE CLUSTER SFR SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* EXISTING HOUSE TO REMAIN**TRUSSES * W/ 25-083448/50/53/54/55/59/60-RS W/ 25-083469-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5199946_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-083454-000-00-RS
 Issued: 2026-09-10
 Address: 9064 N CHICAGO AVE, PORTLAND, OR
 Contractor: 
