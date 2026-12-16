@@ -14,6 +14,7 @@ COMMERCIAL = re.compile(
 )
 EXCLUDE_USE = re.compile(r"\b(garage/carport|accessory dwelling|adu\b|shed\b)", re.I)
 DERIVATIVE = re.compile(r"-(?:DFS|REV)-", re.I)
+DECK = re.compile(r"\bdecks?\b", re.I)
 
 # The Portland BDS construction layers identify the permit family, not by
 # themselves whether a specific record is new construction. Require affirmative
@@ -47,6 +48,14 @@ def classify_permit(p: Permit) -> Permit:
 
     if raw.get("source_accessory_structure") is True or DERIVATIVE.search(p.permit_number) or EXCLUDE_USE.search(use):
         return _other(p)
+
+    # Eugene's export categorizes deck work on existing buildings as alteration
+    # or addition, even when the project description says "building a new deck."
+    # The existing building use is not evidence of a new primary structure.
+    if p.state == "OR" and p.jurisdiction == "Eugene":
+        scope = work.strip().casefold()
+        if scope == "deck" or (scope in {"alter building", "addition"} and DECK.search(desc)):
+            return _other(p)
 
     strong_new = bool(STRONG_NEW.search(evidence))
     generic_new = bool(GENERIC_NEW.search(evidence))
