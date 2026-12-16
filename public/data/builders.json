@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:38:40+00:00",
+  "generated_at": "2026-12-16T00:44:31+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -15,11 +15,11 @@
     },
     {
       "contractor": "Lennar Northwest LLC",
-      "permits_90d": 19,
-      "single_family": 18,
+      "permits_90d": 17,
+      "single_family": 16,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 7277200.68,
+      "combined_valuation": 6627290.44,
       "jurisdictions": [
         "Bend"
       ],
@@ -60,18 +60,6 @@
         "Bend"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "STONE BRIDGE HOMES NW LLC",
-      "permits_90d": 6,
-      "single_family": 6,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 3081800.19,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
     },
     {
       "contractor": "CHRISTIANSEN'S CONTRACTING",
@@ -134,6 +122,18 @@
       "top_score": 48
     },
     {
+      "contractor": "STONE BRIDGE HOMES NW LLC",
+      "permits_90d": 5,
+      "single_family": 5,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 2632976.09,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 28
+    },
+    {
       "contractor": "STRUCTURE DEVELOPMENT NW LLC",
       "permits_90d": 5,
       "single_family": 1,
@@ -159,28 +159,16 @@
     },
     {
       "contractor": "LENNAR NORTHWEST LLC",
-      "permits_90d": 5,
-      "single_family": 4,
+      "permits_90d": 4,
+      "single_family": 3,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 1809875.73,
+      "combined_valuation": 1425509.73,
       "jurisdictions": [
         "Eugene",
         "Redmond"
       ],
       "top_score": 45
-    },
-    {
-      "contractor": "Heritage Homes of Molalla",
-      "permits_90d": 3,
-      "single_family": 3,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 1470561.79,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
     },
     {
       "contractor": "Momentasize Construction Inc.",
@@ -315,6 +303,18 @@
         "Bend"
       ],
       "top_score": 28
+    },
+    {
+      "contractor": "Heritage Homes of Molalla",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 908843.55,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 23
     },
     {
       "contractor": "CLOUDCREST HOMES LLC",
