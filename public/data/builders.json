@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:35:21+00:00",
+  "generated_at": "2026-12-16T12:32:13+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -735,6 +735,18 @@
         "Bend"
       ],
       "top_score": 28
+    },
+    {
+      "contractor": "DSPLUMBING LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 641247.46,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "Malace Homes, LLC",

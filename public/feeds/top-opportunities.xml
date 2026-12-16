@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
+      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120717-DW
+Issued: 2026-12-15
+Address: 1561 OAK ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
+      <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-122304-DW
+Issued: 2026-12-15
+Address: 4867 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-031453-000-00-co</guid>
       <title>[Portland] PATH HOME APARTMENTS -**9/22/26 UPDATED - SOLAR and BESS SEPARATE PERMITS** 4-story 38-unit affordable multi-family development with exterior prefab bike enclosure under 120sf.  **w. 26-031454-MT** all RS demos separate submittal.</title>
       <link>https://www.portlandmaps.com/detail/permit/5253718_did/</link>
@@ -107,7 +135,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000652-DWL
@@ -149,7 +177,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000651-DWL
@@ -191,7 +219,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005473-dwl</guid>
       <title>[Deschutes County] LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 247-26-005473-DWL
@@ -276,7 +304,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -290,7 +318,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -318,7 +346,7 @@ Units: 2</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -475,7 +503,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002100-str</guid>
       <title>[Redmond] CARUSO PRODUCE (EZ) - 22,032 S.F. building footprint warehouse and office building. Pre-engineered metal building. Two tenant spaces.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: COMMERCIAL
 Score: 45
 Permit: 711-26-002100-STR
@@ -3797,34 +3825,6 @@ Issued: 2026-09-23
 Address: 257 N SKIDMORE ST, PORTLAND, OR
 Contractor: 
 Valuation: 126481.0
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-089693-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW BLD A UNIT 5 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5206477_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-089693-000-00-RS
-Issued: 2026-09-23
-Address: 257 N SKIDMORE ST, PORTLAND, OR
-Contractor: 
-Valuation: 171121.0
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-089690-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW BLD. A UNIT 4 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ /*SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED PLUMBING MECHANICAL AND ELECTRICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5206474_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-089690-000-00-RS
-Issued: 2026-09-23
-Address: 257 N SKIDMORE ST, PORTLAND, OR
-Contractor: 
-Valuation: 168416.0
 Units: 1</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>

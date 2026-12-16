@@ -5,6 +5,48 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|salem|26-120717-dw</guid>
+      <title>[Salem] NDUP 6BED/4BATH Building a new two story duplex</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227032&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-120717-DW
+Issued: 2026-12-15
+Address: 1561 OAK ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
+      <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 26-122304-DW
+Issued: 2026-12-15
+Address: 4867 DENALI ST SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-003818-dwl</guid>
+      <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: 247-26-003818-DWL
+Issued: 2026-12-15
+Address: 18249 LAVA SPRINGS LP BEND, OR 97707
+Contractor: DSPLUMBING LLC
+Valuation: 641247.46
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-8193-01</guid>
       <title>[Eugene] New wood deck, stair and roof cover.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-8193-01&amp;pdf=False</link>
@@ -211,7 +253,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000652-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1731 SQFT DWL W/ 435 SQFT GARAGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000652-DWL
@@ -287,7 +329,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000651-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) – 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000651-DWL
@@ -356,7 +398,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-002161-DWL
@@ -426,7 +468,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005473-dwl</guid>
       <title>[Deschutes County] LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 247-26-005473-DWL
@@ -612,7 +654,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -626,7 +668,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -696,7 +738,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -1102,7 +1144,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002100-str</guid>
       <title>[Redmond] CARUSO PRODUCE (EZ) - 22,032 S.F. building footprint warehouse and office building. Pre-engineered metal building. Two tenant spaces.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-02&amp;EndDate=2026-12-16&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: COMMERCIAL
 Score: 45
 Permit: 711-26-002100-STR
@@ -3761,48 +3803,6 @@ Contractor: HIVE DEVELOPMENT LLC
 Valuation: 108230.71
 Units: </description>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-075603-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF TUFF SHED FOR STORAGE.  (16 X 28 448 SQFT). ON CONCRETE PAD.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5299617_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-075603-000-00-RS
-Issued: 2026-11-05
-Address: 9211 SE SUN CREST DR, HAPPY VALLEY, OR
-Contractor: 
-Valuation: 31840.0
-Units: </description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|medford|brnw26-02844</guid>
-      <title>[Medford] 1 STY : 3/2.5</title>
-      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-02844%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: BRNW26-02844
-Issued: 2026-11-05
-Address: 3025 SKY LAKES DR, Medford, OR
-Contractor: 
-Valuation: 
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|hermiston|407-26-000295-str</guid>
-      <title>[Hermiston] 12 UNIT 3-STORY MULTI FAMILY COMPLEX</title>
-      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
-      <description>Category: MULTIFAMILY
-Score: 55
-Permit: 407-26-000295-STR
-Issued: 2026-11-04
-Address: 945 E DIAGONAL BLVD, HERMISTON, OR 97838
-Contractor: 
-Valuation: 1011785.04
-Units: 12</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
