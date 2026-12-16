@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:44:31+00:00",
+  "generated_at": "2026-12-16T06:35:21+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -1127,6 +1127,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 40000.0,
+      "jurisdictions": [
+        "Eugene"
+      ],
+      "top_score": 23
+    },
+    {
+      "contractor": "KAMINSKI CONSTRUCTION LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 30000.0,
       "jurisdictions": [
         "Eugene"
       ],

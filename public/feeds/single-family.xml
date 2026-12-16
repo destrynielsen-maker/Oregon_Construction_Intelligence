@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|eugene|26-8193-01</guid>
+      <title>[Eugene] New wood deck, stair and roof cover.</title>
+      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-8193-01&amp;pdf=False</link>
+      <description>Category: SINGLE_FAMILY
+Score: 23
+Permit: 26-8193-01
+Issued: 2026-12-15
+Address: 1220 TYLER ST, Eugene, OR
+Contractor: KAMINSKI CONSTRUCTION LLC
+Valuation: 30000.0
+Units: </description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|eugene|26-7239-01</guid>
       <title>[Eugene] Building a new deck off the existing second story, replacing window with door access.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7239-01&amp;pdf=False</link>
@@ -3818,24 +3832,6 @@ Contractor:
 Valuation: 2000.0
 Units: </description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605543</guid>
-      <title>[Bend] Construction of 2-story single family dwelling - lot 49 
-
-*Is a Fill Lot* 
-*no active SIMPs* 
-*avion water*</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605543
-Issued: 2026-09-30
-Address: 61796 SE CAMELLIA ST, BEND, OR 97702
-Contractor: 44 North Homes
-Valuation: 426006.93
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
