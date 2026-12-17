@@ -2,6 +2,80 @@ state,jurisdiction,permit_number,issued_date,classification,permit_type,building
 OR,Salem,26-123094-DW,2026-12-16,SINGLE_FAMILY,Single Family / New,Single Family,"NSFD 3BED/2.5BATH NSFR Lot 615, East Park Phase 6","487 PIETRO ST NE, Salem, OR",,,,Issued,City of Salem Structure Permits,https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1230755&outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&returnGeometry=false&f=html
 OR,Redmond,711-26-000650-DWL,2026-12-16,MULTIFAMILY,New - Single Family Dwelling,Single Family Dwelling,NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1731 SQFT DWL W/ 435 SQFT GARGE & 84 SQFT PORCH/DECK (3BED/3BATH),"572 NW 29TH ST REDMOND, OR 97756",BLUE COLLAR INVESTMENTS LLC,1,324272.19,Permit Issued,"Deschutes County Building Permits, City of Redmond",https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&EndDate=2026-12-17&sort=permitID&sortdir=ASC&page=6
 OR,Deschutes County,247-26-002694-DWL,2026-12-16,SINGLE_FAMILY,New - Single Family Dwelling,Single Family Dwelling,NEW SFD,"62432 MCCLAIN DR BEND, OR 97703",SEVERSON PLUMBING MECHANICAL INC,1,1047453.33,Permit Issued,Deschutes County Building Permits,https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&EndDate=2026-12-17&sort=permitID&sortdir=ASC&page=1
+OR,Bend,PRNC202606720,2026-12-16,SINGLE_FAMILY,New Construction/Installation / Building Permit,Single Family Dwelling,"2,988 sq. ft. Single Family Home with attached 1,122 sq. ft. Garage
+**NO expired or condiitons**
+**Needs Addressing**SF
+**CoB water**SF","2124 NW 6TH ST, BEND, OR 97703",SKYLINE CUSTOM HOMES LLC,,629983.18,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605734,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
+
+*Lots 42-45 are Fill Lots* 
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+Lot 43 - PRNC202605733
+*Lot 42 - PRNC202605734","61177 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,293779.05,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605733,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
+
+*Lots 42-45 are Fill Lots* 
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+*Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734","61175 SE HARVEST RIDGE DR, BEND, OR 97702",LENNAR NW LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605732,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
+
+*Lots 42-45 are Fill Lots* 
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+*Lot 44 - PRNC202605732
+Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734","61173 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605731,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
+
+*Lots 42-45 are Fill Lots* 
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+*Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734","61171 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605730,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
+
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+*Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734","61169 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
+OR,Bend,PRNC202605706,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit
+
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+*Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734","61167 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,293779.05,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
 OR,Beaverton,R2026-04231,2026-12-16,SINGLE_FAMILY,Residential Building Permit / New House/ADU,Residential Building Permit / SFR Detached - New (Combo permit),SCHOLLS HEIGHTS LOT 132,18680 SW BUCKHORN DR BEAVERTON OR 97007,TAYLOR MORRISON,,399074.94,Processing,City of Beaverton BEPS / Rhythm CIVICS,https://prod.buildinginbeaverton.org/lookup-record
 OR,Beaverton,R2026-04177,2026-12-16,SINGLE_FAMILY,Residential Building Permit / New House/ADU,Residential Building Permit / SFR Detached - New (Combo permit),LOLICH FARMS SCHOLLS HEIGHTS LOT 133,18690 SW BUCKHORN DR BEAVERTON OR 97007,South Cooper Mountain Owner LLC,,431828.01,Processing,City of Beaverton BEPS / Rhythm CIVICS,https://prod.buildinginbeaverton.org/lookup-record
 OR,Beaverton,R2026-04173,2026-12-16,SINGLE_FAMILY,Residential Building Permit / New House/ADU,Residential Building Permit / SFR Detached - New (Combo permit),SCHOLLS HEIGHTS LOT 112,18645 SW BUCKHORN DR BEAVERTON OR 97007,TAYLOR MORRISON,,399074.94,Processing,City of Beaverton BEPS / Rhythm CIVICS,https://prod.buildinginbeaverton.org/lookup-record
@@ -18195,77 +18269,3 @@ OR,Portland,2007-111180-000-00-CO,2007-06-18,COMMERCIAL,Commercial Construction 
 OR,Portland,2007-123289-000-00-CO,2007-06-13,COMMERCIAL,Commercial Construction Permit / Business,Business,PAVING AND IMPROVEMENTS ON VACANT LOT ASSOCIATED WITH PLACEMENT OF MOBILE COFFEE CART (6X12) SELF CONTAINED PLUMBING AND WILL HAVE SEPARATE ELECTRICAL.,"4399 SW MULTNOMAH BLVD, PORTLAND, OR",,,8000.0,MAPPED - FINALED,City of Portland BDS Permit FeatureServer,https://www.portlandmaps.com/detail/permit/2651918_did/
 OR,Portland,2007-109515-000-00-CO,2007-06-12,COMMERCIAL,Commercial Construction Permit / Storage,Storage,"NEW 50,850 SF WAREHOUSE","5235 N MARINE DR, PORTLAND, OR",,,2000000.0,MAPPED - FINALED,City of Portland BDS Permit FeatureServer,https://www.portlandmaps.com/detail/permit/2637726_did/
 OR,Portland,2005-107238-000-00-CO,2007-06-12,COMMERCIAL,Commercial Construction Permit / Business,Business,NEW 7400 SQFT SHELL BUILDING-SUN'S MARKET WILL BE DEMO  - see comments regarding extension,"2446 SE 87TH AVE, PORTLAND, OR",,,450000.0,No Building Plans,City of Portland BDS Permit FeatureServer,https://www.portlandmaps.com/detail/permit/2443901_did/
-OR,Bend,PRNC202605733,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
-
-*Lots 42-45 are Fill Lots* 
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-*Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734","61175 SE HARVEST RIDGE DR, BEND, OR 97702",LENNAR NW LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202605734,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
-
-*Lots 42-45 are Fill Lots* 
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-Lot 43 - PRNC202605733
-*Lot 42 - PRNC202605734","61177 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,293779.05,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202605732,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
-
-*Lots 42-45 are Fill Lots* 
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-*Lot 44 - PRNC202605732
-Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734","61173 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202605731,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
-
-*Lots 42-45 are Fill Lots* 
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-*Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734","61171 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202605730,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit 
-
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-*Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734","61169 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,289213.47,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202605706,2026-12-16,MULTIFAMILY,New Construction/Installation / Building Permit,Townhome (Attached Single Family Dwelling),"Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF & Fern MF_ Combo Building Permit
-
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-*Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734","61167 SE HARVEST RIDGE DR, BEND, OR 97702",Lennar Northwest LLC,,293779.05,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0
-OR,Bend,PRNC202606720,2026-12-16,SINGLE_FAMILY,New Construction/Installation / Building Permit,Single Family Dwelling,"2,988 sq. ft. Single Family Home with attached 1,122 sq. ft. Garage
-**NO expired or condiitons**
-**Needs Addressing**SF
-**CoB water**SF","2124 NW 6TH ST, BEND, OR 97703",SKYLINE CUSTOM HOMES LLC,,629983.18,Permit(s) Issued,City of Bend Open Data — Permits and Contractors,https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0

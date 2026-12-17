@@ -5,31 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202605733</guid>
-      <title>[Bend] Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF &amp; Fern MF_ Combo Building Permit 
-
-*Lots 42-45 are Fill Lots* 
-*HB2306 - Path 2, pre-plat* 
-*Avion Water* 
-
-Lot 47 - PRNC202605706 - reviews happening under this one 
-Lot 46 - PRNC202605730
-Lot 45 - PRNC202605731
-Lot 44 - PRNC202605732
-*Lot 43 - PRNC202605733
-Lot 42 - PRNC202605734</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202605733
-Issued: 2026-12-16
-Address: 61175 SE HARVEST RIDGE DR, BEND, OR 97702
-Contractor: LENNAR NW LLC
-Valuation: 289213.47
-Units: </description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202605734</guid>
       <title>[Bend] Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF &amp; Fern MF_ Combo Building Permit 
 
@@ -51,6 +26,31 @@ Issued: 2026-12-16
 Address: 61177 SE HARVEST RIDGE DR, BEND, OR 97702
 Contractor: Lennar Northwest LLC
 Valuation: 293779.05
+Units: </description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605733</guid>
+      <title>[Bend] Harvest Ridge_ 6 Plex_ HS 42-47_ Laurel MF &amp; Fern MF_ Combo Building Permit 
+
+*Lots 42-45 are Fill Lots* 
+*HB2306 - Path 2, pre-plat* 
+*Avion Water* 
+
+Lot 47 - PRNC202605706 - reviews happening under this one 
+Lot 46 - PRNC202605730
+Lot 45 - PRNC202605731
+Lot 44 - PRNC202605732
+*Lot 43 - PRNC202605733
+Lot 42 - PRNC202605734</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202605733
+Issued: 2026-12-16
+Address: 61175 SE HARVEST RIDGE DR, BEND, OR 97702
+Contractor: LENNAR NW LLC
+Valuation: 289213.47
 Units: </description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
