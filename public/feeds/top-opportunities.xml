@@ -5,6 +5,34 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|redmond|711-26-000650-dwl</guid>
+      <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1731 SQFT DWL W/ 435 SQFT GARGE &amp; 84 SQFT PORCH/DECK (3BED/3BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <description>Category: MULTIFAMILY
+Score: 45
+Permit: 711-26-000650-DWL
+Issued: 2026-12-16
+Address: 572 NW 29TH ST REDMOND, OR 97756
+Contractor: BLUE COLLAR INVESTMENTS LLC
+Valuation: 324272.19
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|deschutes county|247-26-002694-dwl</guid>
+      <title>[Deschutes County] NEW SFD</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <description>Category: SINGLE_FAMILY
+Score: 30
+Permit: 247-26-002694-DWL
+Issued: 2026-12-16
+Address: 62432 MCCLAIN DR BEND, OR 97703
+Contractor: SEVERSON PLUMBING MECHANICAL INC
+Valuation: 1047453.33
+Units: 1</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
       <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -247,7 +275,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-005473-dwl</guid>
       <title>[Deschutes County] LOT 165 - ZERO LOT LINE DWL/TOWNHOUSE AGATE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=3</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 247-26-005473-DWL
@@ -318,7 +346,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000649-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1611 SQFT DWL W/ 435 SQFT GARAGE &amp; 80 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000649-DWL
@@ -332,7 +360,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-000648-dwl</guid>
       <title>[Redmond] NEW SFD ATTACHED ZERO LOT LINE (TOWNHOME) - 1642 SQFT DWL W/435 SQFT GARGE &amp; 38 SQFT PORCH/DECK (3BED/3BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=5</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: MULTIFAMILY
 Score: 45
 Permit: 711-26-000648-DWL
@@ -360,7 +388,7 @@ Units: 2</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-001988-dwl</guid>
       <title>[Redmond] NEW DUPLEX (2 ATTACHED SFD UNITS ON SINGLE LOT) TOTAL: 3618 SQ FT DWL W/ 790 SQFT GARAGE AND 112 SQFT PORCH/DECK (6 BED/6 BATH) EACH UNIT: 1809 SQ FT DWL W/ 395 SQFT GARAGE AND 56 SQFT COVERED PORCH (3 BED/3 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: MULTIFAMILY
 Score: 50
 Permit: 711-26-001988-DWL
@@ -502,7 +530,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002100-str</guid>
       <title>[Redmond] CARUSO PRODUCE (EZ) - 22,032 S.F. building footprint warehouse and office building. Pre-engineered metal building. Two tenant spaces.</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: COMMERCIAL
 Score: 45
 Permit: 711-26-002100-STR
@@ -1267,13 +1295,13 @@ Units: 12</description>
       <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
       <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
       <description>Category: MULTIFAMILY
-Score: 50
+Score: 55
 Permit: 407-26-000294-STR
 Issued: 2026-11-04
 Address: 941 E DIAGONAL BLVD, HERMISTON, OR 97838
 Contractor: 
 Valuation: 1903777.68
-Units: </description>
+Units: 12</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1281,13 +1309,13 @@ Units: </description>
       <title>[Hermiston] 3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS</title>
       <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1</link>
       <description>Category: MULTIFAMILY
-Score: 50
+Score: 55
 Permit: 407-26-000289-STR
 Issued: 2026-11-04
 Address: 957 E DIAGONAL BLVD, HERMISTON, OR 97838
 Contractor: 
 Valuation: 1903777.68
-Units: </description>
+Units: 12</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4014,36 +4042,6 @@ W/ 25-079134/37/42/44/45-RS W/ 25-079149-SD  *ADDED ELECTRICAL PLUMBIMG AND MECH
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2025-079144-000-00-RS
-Issued: 2026-08-26
-Address: 5721 SE WOODSTOCK BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 146629.0
-Units: 1</description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-079142-000-00-rs</guid>
-      <title>[Portland] FULL PDOX NEW 3 OF 5 UNIT ATTACHED TOWN HOUSES ON SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEXE/  TRUSSES/ SEE 25-038447-RS DEMO*
-W/ 25-079134/37/42/44/45-RS W/ 25-079149-SD *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5195493_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-079142-000-00-RS
-Issued: 2026-08-26
-Address: 5721 SE WOODSTOCK BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 146629.0
-Units: 1</description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-079137-000-00-rs</guid>
-      <title>[Portland] FULL PDOX NEW 2 OF 5 UNIT ATTACHED TOWN HOUSES ON SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEXE/  TRUSSES/ SEE 25-038447-RS DEMO*
-W/ 25-079134/37/42/44/45-RS W/ 25-079149-SD *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5195488_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-079137-000-00-RS
 Issued: 2026-08-26
 Address: 5721 SE WOODSTOCK BLVD, PORTLAND, OR
 Contractor: 

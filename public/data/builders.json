@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:41:03+00:00",
+  "generated_at": "2026-12-17T08:40:42+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -50,6 +50,18 @@
       "top_score": 20
     },
     {
+      "contractor": "BLUE COLLAR INVESTMENTS LLC",
+      "permits_90d": 7,
+      "single_family": 0,
+      "multifamily": 7,
+      "commercial": 0,
+      "combined_valuation": 2178536.13,
+      "jurisdictions": [
+        "Redmond"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "CHRISTIANSEN'S CONTRACTING",
       "permits_90d": 6,
       "single_family": 0,
@@ -72,18 +84,6 @@
         "Bend"
       ],
       "top_score": 48
-    },
-    {
-      "contractor": "BLUE COLLAR INVESTMENTS LLC",
-      "permits_90d": 6,
-      "single_family": 0,
-      "multifamily": 6,
-      "commercial": 0,
-      "combined_valuation": 1854263.94,
-      "jurisdictions": [
-        "Redmond"
-      ],
-      "top_score": 45
     },
     {
       "contractor": "HIVE DEVELOPMENT LLC",
@@ -479,6 +479,18 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 1156346.63,
+      "jurisdictions": [
+        "Deschutes County"
+      ],
+      "top_score": 30
+    },
+    {
+      "contractor": "SEVERSON PLUMBING MECHANICAL INC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 1047453.33,
       "jurisdictions": [
         "Deschutes County"
       ],

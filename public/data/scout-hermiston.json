@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:41:03+00:00",
+  "generated_at": "2026-12-17T08:40:42+00:00",
   "issuer": "Hermiston",
   "permits": [
     {
@@ -228,7 +228,7 @@
       "building_use": "Multi-family",
       "project_name": "3 STORY APARTMENT COMPLEX- 12 Type \"G\" UNITS",
       "address": "941 E DIAGONAL BLVD, HERMISTON, OR 97838",
-      "units": null,
+      "units": 12,
       "valuation": 1903777.68,
       "contractor": null,
       "owner": null,
@@ -237,7 +237,7 @@
       "source_url": "https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1",
       "classification": "MULTIFAMILY",
       "qualifies": true,
-      "score": 50,
+      "score": 55,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
       "last_seen_at": "2026-12-08T19:30:24+00:00"
@@ -252,7 +252,7 @@
       "building_use": "Multi-family",
       "project_name": "3 STORY APARTMENT COMPLEX- 12 Type \"G\" UNITS",
       "address": "957 E DIAGONAL BLVD, HERMISTON, OR 97838",
-      "units": null,
+      "units": 12,
       "valuation": 1903777.68,
       "contractor": null,
       "owner": null,
@@ -261,7 +261,7 @@
       "source_url": "https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/november_2026.pdf#page=1",
       "classification": "MULTIFAMILY",
       "qualifies": true,
-      "score": 50,
+      "score": 55,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T19:30:24+00:00",
       "last_seen_at": "2026-12-08T19:30:24+00:00"
