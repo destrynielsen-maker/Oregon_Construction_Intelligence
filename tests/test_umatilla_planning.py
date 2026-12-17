@@ -23,6 +23,27 @@ class UmatillaCityPlanningTests(unittest.TestCase):
         self.assertIsNone(snapshot["next_edition"]["date"])
         self.assertEqual(len(packet_hashes(snapshot["observations"])), 4)
 
+    def test_concept_plan_is_evidence_for_one_existing_planning_case(self):
+        rows = {row["case_id"]: row for row in reviewed_snapshot()["observations"]}
+        plan = rows["CU-2-26"]
+        self.assertEqual(plan["key"], "OR:UMATILLA CITY:PLANNING:CU-2-26:2026-07-28:conditional_use_approved")
+        self.assertEqual(plan["official_scope_url"], "https://umatilla.civicweb.net/document/53393#page=10")
+        self.assertEqual(plan["official_plan_url"], "https://umatilla.civicweb.net/document/53393#page=26")
+        self.assertEqual(plan["official_plan_sha256"], plan["official_scope_sha256"])
+        self.assertIn("six townhomes in Building A", plan["summary"])
+        self.assertIn("14 future townhomes across B (4), C (5) and D (5)", plan["summary"])
+        self.assertIn("tax lot 2200", plan["summary"])
+        self.assertIn("Columbia Boulevard", plan["site"])
+        self.assertEqual(plan["parcel"], "5N2815AA, tax lot 2202")
+        self.assertFalse({"units", "issue_date", "contractor"} & plan.keys())
+        self.assertEqual(rows["CU-3-26"]["official_plan_url"], "")
+        self.assertEqual(rows["CU-3-26"]["official_plan_sha256"], "")
+        for field, invalid in (("official_plan_url", ""), ("official_plan_sha256", ""),
+                               ("official_plan_url", "https://example.org/document/53393#page=26"),
+                               ("official_plan_sha256", "0" * 64)):
+            with self.subTest(field=field, invalid=invalid), self.assertRaises(ValueError):
+                packet_hashes([{**plan, field: invalid}])
+
     def test_repeated_intake_preserves_identity_and_rejects_conflict(self):
         snapshot = reviewed_snapshot()
         raw = json.loads(INTAKE.read_text(encoding="utf-8"))
@@ -52,6 +73,8 @@ class UmatillaCityPlanningTests(unittest.TestCase):
             for row in rows:
                 self.assertEqual(row["record_kind"], "planning")
                 self.assertIn(row["official_evidence_url"], html)
+            self.assertEqual(html.count(">Concept plan</a>"), 1)
+            self.assertIn('href="https://umatilla.civicweb.net/document/53393#page=26"', html)
             mismatched = dict(rows[0], official_scope_sha256="0" * 64)
             with self.assertRaisesRegex(ValueError, "Conflicting official Umatilla packet hash"):
                 packet_hashes([mismatched])

@@ -70,5 +70,16 @@ span selected City Planning Commission cases through November 24. Use the approv
 from the July vote and its subsequent minutes confirmation. A later draft for an unrelated
 shop variance repeats the McNary case and has been excluded. Cloud 45 has no confirmed
 action date. Review the published November 24 minutes or the next Commission packet.
+
+The [preliminary McNary drawing](https://umatilla.civicweb.net/document/53393#page=26)
+shows six townhomes in the current concept and 14 in future buildings. Keep both
+figures in planning. The [conditions](https://umatilla.civicweb.net/document/53393#page=24)
+call for separate review on adjoining lot 2200. The drawing establishes neither
+building issuance nor a construction start. The planning CSV appends the optional
+plan link and document hash. The earlier action, scope and minutes links remain.
+The site follows Columbia Boulevard on pages 10 and 26. Pages 15 and 16 also
+use Columbia Street for the same access. The unit counts come from the four
+building rows of A-101. The Commission vote does not certify these counts.
+
 The City's structural authority code 877 and Umatilla County follow their separate source paths.
 Regular builds republish this reviewed planning intake with its original review timestamp.
