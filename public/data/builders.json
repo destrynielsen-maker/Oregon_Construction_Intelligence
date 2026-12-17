@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-17T12:32:22+00:00",
+  "generated_at": "2026-12-17T18:31:06+00:00",
   "builders": [
+    {
+      "contractor": "Lennar Northwest LLC",
+      "permits_90d": 22,
+      "single_family": 16,
+      "multifamily": 6,
+      "commercial": 0,
+      "combined_valuation": 8082488.95,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
+    },
     {
       "contractor": "PAHLISCH HOMES",
       "permits_90d": 20,
@@ -8,18 +20,6 @@
       "multifamily": 4,
       "commercial": 0,
       "combined_valuation": 8422702.43,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
-    },
-    {
-      "contractor": "Lennar Northwest LLC",
-      "permits_90d": 17,
-      "single_family": 16,
-      "multifamily": 1,
-      "commercial": 0,
-      "combined_valuation": 6627290.44,
       "jurisdictions": [
         "Bend"
       ],
@@ -749,6 +749,18 @@
       "top_score": 25
     },
     {
+      "contractor": "SKYLINE CUSTOM HOMES LLC",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 629983.18,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 28
+    },
+    {
       "contractor": "Malace Homes, LLC",
       "permits_90d": 1,
       "single_family": 1,
@@ -1023,6 +1035,18 @@
         "Bend"
       ],
       "top_score": 23
+    },
+    {
+      "contractor": "LENNAR NW LLC",
+      "permits_90d": 1,
+      "single_family": 0,
+      "multifamily": 1,
+      "commercial": 0,
+      "combined_valuation": 289213.47,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 48
     },
     {
       "contractor": "EMPIRE CONSTRUCTION & DEV",

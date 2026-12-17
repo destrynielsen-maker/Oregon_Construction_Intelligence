@@ -19,6 +19,23 @@ Units: 1</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|bend|prnc202606720</guid>
+      <title>[Bend] 2,988 sq. ft. Single Family Home with attached 1,122 sq. ft. Garage
+**NO expired or condiitons**
+**Needs Addressing**SF
+**CoB water**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: SINGLE_FAMILY
+Score: 28
+Permit: PRNC202606720
+Issued: 2026-12-16
+Address: 2124 NW 6TH ST, BEND, OR 97703
+Contractor: SKYLINE CUSTOM HOMES LLC
+Valuation: 629983.18
+Units: </description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|beaverton|r2026-04231</guid>
       <title>[Beaverton] SCHOLLS HEIGHTS LOT 132</title>
       <link>https://prod.buildinginbeaverton.org/lookup-record</link>
@@ -3766,20 +3783,6 @@ Units: 1</description>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 2026-008907-000-00-RS
-Issued: 2026-10-16
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 203333.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008904-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 1 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230223_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-008904-000-00-RS
 Issued: 2026-10-16
 Address: 7420 N HURON AVE, PORTLAND, OR
 Contractor: 
