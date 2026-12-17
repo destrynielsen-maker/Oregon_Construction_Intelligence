@@ -14,7 +14,29 @@ COMMERCIAL = re.compile(
 )
 EXCLUDE_USE = re.compile(r"\b(garage/carport|accessory dwelling|adu\b|shed\b)", re.I)
 DERIVATIVE = re.compile(r"-(?:DFS|REV)-", re.I)
-DECK = re.compile(r"\bdecks?\b", re.I)
+PORTLAND_ACCESSORY_TYPES = {"accessory structure", "decks, fences, retaining walls"}
+
+# Match the work being permitted at the beginning of the description. A new
+# primary building may mention the same features later in its project scope.
+EUGENE_SECONDARY_WORK = re.compile(
+    r"^(?:new\s+)?(?:(?:workshop |exterior )?accessory (?:structure|storage|open-sided cover)|"
+    r"gazebo|outdoor patio expansion|circus performances|(?:\w+\s+){0,3}adu for middle housing)\b",
+    re.I,
+)
+SITE_SUPPORT_WORK = re.compile(
+    r"^(?:single pdf|(?:full )?pdox(?: ps)?)?[\s*:-]*"
+    r"(?:(?:this permit is for|requesting permit for|construction of|construct|install|the)\s+)?"
+    r"(?:(?:a |an )?new\s+)?(?:\(\d+\)\s+)?(?:\d+\s+(?:(?:sf|space)\s+)?)?"
+    r"(?:(?:detached|covered|screened|engineered)\s+)?"
+    r"(?:(?:trash|garbage|bike) enclosures?|bike shelters?|carports?|retaining walls?|"
+    r"maintenance shed|mail kiosks?|accessory structures?)\b",
+    re.I,
+)
+COMBINED_BUILDING = re.compile(
+    r"(?:\b(?:and|plus|with)\b|[&/])\s+[^.;\n]{0,45}\b"
+    r"(?:building|bldg|house|dwelling|residence|warehouse|store|office|apartments?)\b",
+    re.I,
+)
 
 # The Portland BDS construction layers identify the permit family, not by
 # themselves whether a specific record is new construction. Require affirmative
@@ -49,12 +71,20 @@ def classify_permit(p: Permit) -> Permit:
     if raw.get("source_accessory_structure") is True or DERIVATIVE.search(p.permit_number) or EXCLUDE_USE.search(use):
         return _other(p)
 
-    # Eugene's export categorizes deck work on existing buildings as alteration
-    # or addition, even when the project description says "building a new deck."
-    # The existing building use is not evidence of a new primary structure.
+    # Eugene reports the actual work independently from the existing use.
+    # "New" windows, signs, equipment and decks can all be alterations.
     if p.state == "OR" and p.jurisdiction == "Eugene":
-        scope = work.strip().casefold()
-        if scope == "deck" or (scope in {"alter building", "addition"} and DECK.search(desc)):
+        if work.strip().casefold() != "new building":
+            return _other(p)
+        if EUGENE_SECONDARY_WORK.match(desc.strip()) and not COMBINED_BUILDING.search(desc):
+            return _other(p)
+
+    portland_residential = p.jurisdiction == "Portland" and authoritative_construction and report_kind == "residential"
+    if portland_residential and use.strip().casefold() in PORTLAND_ACCESSORY_TYPES:
+        return _other(p)
+
+    if p.jurisdiction in {"Portland", "Bend"} and not p.units:
+        if SITE_SUPPORT_WORK.match(desc.strip()) and not COMBINED_BUILDING.search(desc):
             return _other(p)
 
     strong_new = bool(STRONG_NEW.search(evidence))
@@ -69,7 +99,11 @@ def classify_permit(p: Permit) -> Permit:
     explicit_single = bool(SINGLE.search(use) or SINGLE.search(desc))
 
     if (authoritative_construction or authoritative_family) and report_kind == "residential":
-        if explicit_multi:
+        # Portland's TYPE and NUMNEWUNITS describe this individual permit.
+        # A shared-lot description often gives the whole development's count.
+        if portland_residential and use.strip().casefold() == "single family dwelling" and units == 1:
+            p.classification = "SINGLE_FAMILY"
+        elif explicit_multi:
             p.classification = "MULTIFAMILY"
         elif explicit_single:
             p.classification = "SINGLE_FAMILY"

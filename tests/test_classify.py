@@ -35,6 +35,58 @@ class Tests(unittest.TestCase):
         classify_permit(x)
         self.assertFalse(x.qualifies)
 
+    def test_eugene_work_involved_and_standalone_accessory_scopes(self):
+        for work, desc in (
+            ("Alter Building", "Installation of 2 new gas unit heaters and gas line."),
+            ("Alter Building", "New window in exterior living room wall of SFD"),
+            ("Grade/Site Work/Fill", "New paved parking lot and site improvements"),
+            ("New Building", "New workshop accessory structure"),
+            ("New Building", "The Joel ADU for Middle Housing."),
+            ("New Building", "Gazebo/Pavilion"),
+        ):
+            with self.subTest(description=desc):
+                permit = p(work=work, use="Single Family Dwelling", desc=desc, kind="residential")
+                permit.jurisdiction = "Eugene"
+                self.assertFalse(classify_permit(permit).qualifies)
+
+    def test_portland_residential_accessory_types_override_new_construction(self):
+        for use, desc in (
+            ("Accessory Structure", "SINGLE PDF - New In-Ground Pool"),
+            ("Decks, Fences, Retaining Walls", "NEW RETAINING WALL WITH FENCE"),
+        ):
+            with self.subTest(use=use):
+                permit = p(use=use, desc=desc, kind="residential", authoritative=True)
+                self.assertFalse(classify_permit(permit).qualifies)
+
+    def test_portland_unit_count_belongs_to_the_permit(self):
+        for use, desc, expected in (
+            ("Single Family Dwelling", "FULL PDOX BATCH 6 OF 6 UNIT COTTAGE CLUSTER", "SINGLE_FAMILY"),
+            ("Townhouse (2 Units)", "NEW 1 OF 2-UNIT TOWNHOUSES ON SHARED LOT", "MULTIFAMILY"),
+        ):
+            with self.subTest(use=use):
+                permit = p(use=use, desc=desc, kind="residential", units=1, authoritative=True)
+                self.assertEqual(classify_permit(permit).classification, expected)
+
+    def test_standalone_support_work_does_not_inherit_the_parent_project(self):
+        for city, description in (
+            ("Bend", "requesting permit for (14) 6 space carports at a 264 unit apartment complex"),
+            ("Portland", "PDOX PS: NEW TRASH ENCLOSURE ALONG EXPANDED SCREENED AREA"),
+            ("Portland", "New retaining wall for apartment project"),
+        ):
+            with self.subTest(description=description):
+                permit = p(use="Utility", desc=description)
+                permit.jurisdiction = city
+                self.assertFalse(classify_permit(permit).qualifies)
+
+    def test_primary_building_with_support_work_stays_qualified(self):
+        for description in (
+            "New office building and trash enclosure",
+            "New trash enclosure and storage building",
+            "New apartment building with carports",
+        ):
+            with self.subTest(description=description):
+                self.assertTrue(classify_permit(p(desc=description)).qualifies)
+
     def test_authoritative_new_structure_qualifies(self):
         x=p(number="26-222223-000-00-RS",work="New Structure",use="R-3",desc="Residence",kind="residential",authoritative=True)
         classify_permit(x)
