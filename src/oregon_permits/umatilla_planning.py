@@ -27,6 +27,7 @@ EVIDENCE = (
     ("official_evidence_url", "official_document_sha256", "Official action or agenda"),
     ("official_scope_url", "official_scope_sha256", "Official case details"),
     ("official_confirmation_url", "official_confirmation_sha256", "Minutes approval"),
+    ("official_plan_url", "official_plan_sha256", "Concept plan"),
 )
 FIELDS = (
     "key", "case_key", "record_kind", "issuer", "city", "county", "case_id", "project_name", "project_type",
@@ -41,7 +42,7 @@ def packet_hashes(records):
     for record in records:
         for url_field, hash_field, _ in EVIDENCE:
             url, digest = record[url_field], record[hash_field]
-            if url_field == "official_confirmation_url" and not url and not digest:
+            if url_field in ("official_confirmation_url", "official_plan_url") and not url and not digest:
                 continue
             packet = urlsplit(url)
             if (
@@ -83,6 +84,8 @@ def reviewed_snapshot(path=INTAKE):
             "city": "Umatilla", "county": "Umatilla County", "stage": STAGES[stage],
             "confirmed_action_date": event.isoformat() if stage != DOCKET else None,
         }
+        record.setdefault("official_plan_url", "")
+        record.setdefault("official_plan_sha256", "")
         if key in milestones and milestones[key] != record:
             raise ValueError(f"Conflicting Umatilla planning milestone {key}")
         milestones[key] = record
