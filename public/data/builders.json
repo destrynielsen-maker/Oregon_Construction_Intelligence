@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:41:37+00:00",
+  "generated_at": "2026-12-17T05:10:32+00:00",
   "builders": [
     {
       "contractor": "PAHLISCH HOMES",
@@ -208,18 +208,6 @@
       "top_score": 45
     },
     {
-      "contractor": "CS CONSTRUCTION",
-      "permits_90d": 3,
-      "single_family": 0,
-      "multifamily": 1,
-      "commercial": 2,
-      "combined_valuation": 268239.0,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 48
-    },
-    {
       "contractor": "WILDISH BUILDING CO",
       "permits_90d": 2,
       "single_family": 0,
@@ -377,14 +365,14 @@
       "top_score": 23
     },
     {
-      "contractor": "E S & A SIGN & AWNING DBA",
+      "contractor": "CS CONSTRUCTION",
       "permits_90d": 2,
       "single_family": 0,
       "multifamily": 0,
       "commercial": 2,
-      "combined_valuation": 11238.0,
+      "combined_valuation": 63000.0,
       "jurisdictions": [
-        "Eugene"
+        "Bend"
       ],
       "top_score": 38
     },
@@ -1083,210 +1071,6 @@
         "Bend"
       ],
       "top_score": 23
-    },
-    {
-      "contractor": "STONEWOOD CONSTRUCTION",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 53160.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "MATT BENNETT CONSTRUCTION LLC",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 45378.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "A & J CONSTRUCTION",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 41033.41,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "ANTHONY PAUL KOACH",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 20000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "K W BUILDING & DESIGN",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 16491.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "KELLCON INC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 12000.0,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "MCCLAIN CONSTRUCTION LLC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 8000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "3D EXCAVATION LLC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 7500.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "VALLEY RIVER BUILDERS",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 6640.81,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "HEDLUND CONSTRUCTION COMPANY",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 4000.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "2ND CHANCE ROOF AND CHIMNEY LL",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 2100.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "TEMP RITE MECHANICAL",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 500.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "RIVERBEND CONSTRUCTION INC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 500.0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "ADVANCED ENERGY SYSTEM",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "IRON HEAD ROOFING LLC",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "NATIONAL ROOFING AND CONSTRUCT",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
-    },
-    {
-      "contractor": "COMMERCIAL INDUSTRIAL ROOFING",
-      "permits_90d": 1,
-      "single_family": 0,
-      "multifamily": 0,
-      "commercial": 1,
-      "combined_valuation": 0,
-      "jurisdictions": [
-        "Eugene"
-      ],
-      "top_score": 38
     }
   ]
 }

@@ -33,6 +33,34 @@ Units: </description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|portland|2026-063382-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - MHLD: NEW UNIT 2 OF 2-UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / DUPLEX FOR ZONING CODE / 2-STORY / 1-CAR GARAGE / SLOPED LOT / COMPLEX w/26-063372-RS***ADDED ELECTRICAL, MECHANICAL, AND PLUMBING***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5286871_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-063382-000-00-RS
+Issued: 2026-12-15
+Address: NE 43RD AVE, PORTLAND, OR
+Contractor: 
+Valuation: 333100.0
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-063372-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - MHLD: NEW UNIT 1 OF 2-UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / DUPLEX FOR ZONING CODE / 2-STORY / 1-CAR GARAGE / SLOPED LOT / COMPLEX w/26-063382-RS***ADDED ELECTRICAL, MECHANICAL, AND PLUMBING***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5286861_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-063372-000-00-RS
+Issued: 2026-12-15
+Address: NE 43RD AVE, PORTLAND, OR
+Contractor: 
+Valuation: 333100.0
+Units: 1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|portland|2026-031453-000-00-co</guid>
       <title>[Portland] PATH HOME APARTMENTS -**9/22/26 UPDATED - SOLAR and BESS SEPARATE PERMITS** 4-story 38-unit affordable multi-family development with exterior prefab bike enclosure under 120sf.  **w. 26-031454-MT** all RS demos separate submittal.</title>
       <link>https://www.portlandmaps.com/detail/permit/5253718_did/</link>
@@ -245,20 +273,6 @@ Units: </description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-3705-01</guid>
-      <title>[Eugene] Installation of 2 new gas unit heaters and gas line.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3705-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-3705-01
-Issued: 2026-12-09
-Address: 2797 ROOSEVELT BLVD, Eugene, OR
-Contractor: TEMP RITE MECHANICAL
-Valuation: 500.0
-Units: </description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202508748</guid>
       <title>[Bend] North Empire Self Storage - Phase 1 Building
 Tech: Margaret</title>
@@ -371,21 +385,6 @@ Address: 21492 OCONNOR WAY, BEND, OR 97701
 Contractor: 
 Valuation: 901542.0
 Units: </description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-049912-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF NEW SINGLE FAMILY RESIDENCE ON SHARED LOT/ 2 STORY/ WITH GARAGE/FLAT LOT/ COMPLEX/ TRUSSES/  W/ DETACHED 2 STORY SHARED WALL 2 UNIT ADU. 
- W/ 26-049912/23-RS  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5272918_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-049912-000-00-RS
-Issued: 2026-12-04
-Address: 8890 N DRUMMOND AVE, PORTLAND, OR
-Contractor: 
-Valuation: 319847.0
-Units: 1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -589,21 +588,6 @@ Units: 2</description>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202607235</guid>
-      <title>[Bend] This permit is for 155 engineered carports with full foundation systems and all electrical, solar and landscaping changes.
-Tech: Julie O. ****This is a permit to capture all of the carports. It is my understanding there will be solar panels on top of the carports, so this will be the rough-ins only for that. The panel systems will be a separate permit.**** [joconnor @ 10/30/2026 9:41 AM]</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 33
-Permit: PRNC202607235
-Issued: 2026-12-02
-Address: 20067 SE EASTON PL, BEND, OR 97702
-Contractor: 
-Valuation: 423500.0
-Units: </description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
       <title>[Eugene] Construction of R-4, Condition 2 residential care facility with 16 sleeping units.</title>
       <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=25-2112-01&amp;pdf=False</link>
@@ -713,96 +697,6 @@ Address: 2667 SKYLINE RANCH RD, BEND, OR 97703
 Contractor: STRUCTURE DEVELOPMENT NW LLC
 Valuation: 449354.05
 Units: </description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007011-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 6 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228272_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007011-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007010-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 5 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228271_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007010-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007009-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 4 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228270_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007009-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007008-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 3 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228269_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007008-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007007-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 2 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228268_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007007-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-007004-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH MHLD 1 OF 6 UNIT COTTAGE CLUSTER/ SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD/ 3 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ TRUSSES/ 
-*ET PT MT SEPARATE* *SEE DEMO** W/ 26-007004/07/08/09/10/11-RS W/ 26-007014-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5228265_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-007004-000-00-RS
-Issued: 2026-11-24
-Address: 904 SE MILLER ST, PORTLAND, OR
-Contractor: 
-Valuation: 235207.0
-Units: 1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -959,20 +853,6 @@ Units: </description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-048162-000-00-co</guid>
-      <title>[Portland] PDOX PS: NEW TRASH ENCLOSURE ALONG EXPANDED SCREENED AREA WITH RETAINING WALL SOUTH PLAZA.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5271084_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-048162-000-00-CO
-Issued: 2026-11-20
-Address: 10522 SE WASHINGTON ST, PORTLAND, OR
-Contractor: 
-Valuation: 35000.0
-Units: </description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202602881</guid>
       <title>[Bend] DUPLEX WITH ATTACHED GARAGES - MASTER RE-ISSUE PROT202501303 
 
@@ -1116,160 +996,6 @@ Issued: 2026-11-18
 Address: 949 E DIAGONAL BLVD, HERMISTON, OR 97838
 Contractor: 
 Valuation: 993355.44
-Units: </description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006361-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 6 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX ***MT SEPARATE w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL, MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227595_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006361-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 186339.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006359-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 5 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX ***MT SEPARATE w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL,MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227593_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006359-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 190398.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006358-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 4 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX ***MT SEPARATE w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL, MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227592_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006358-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 190398.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006357-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 3 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX ***MT SEPARATE w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL, MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227591_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006357-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 190398.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006356-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 2 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX  w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227590_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006356-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 190398.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-006352-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 1 OF 6 UNIT COTTAGE CLUSTER / WITHOUT GARAGE/ 2 STORY/ FLAT LOT COMPLEX  w/ 26-006352/56/57/58/59/61 RS &amp; 26-006364 SD  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5227586_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-006352-000-00-RS
-Issued: 2026-11-18
-Address: 4604 NE 77TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 186339.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-022448-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  4 of 4 MHLD NEW 4 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE W/ 25-022445/46/47/48/49 - DFS 13D FIRE SPRINKLERS.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5136418_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-022448-000-00-RS
-Issued: 2026-11-18
-Address: 5132 SW FREEMAN CT, PORTLAND, OR
-Contractor: 
-Valuation: 141862.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-022447-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  3 of 4 MHLD NEW 4 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE W/ 25-022445/46/47/48/49-13d fire sprinklers as a dfs.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5136417_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-022447-000-00-RS
-Issued: 2026-11-18
-Address: 5132 SW FREEMAN CT, PORTLAND, OR
-Contractor: 
-Valuation: 239666.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-022446-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  2 of 4 MHLD NEW 4 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE W/ 25-022445/46/47/48/49 13D fire sprinklers as a dfs</title>
-      <link>https://www.portlandmaps.com/detail/permit/5136416_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-022446-000-00-RS
-Issued: 2026-11-18
-Address: 5132 SW FREEMAN CT, PORTLAND, OR
-Contractor: 
-Valuation: 239666.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-022445-000-00-rs</guid>
-      <title>[Portland] FULL PDOX -  1 of 4 MHLD NEW 4 UNIT COTTAGE CLUSTER ON SHARED LOT, LOT TO BE DIVIDED UNDER FUTURE MHLD/2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT, PT SEPARATE W/ 25-022445/46/47/48/49 - 13D fire sprinklers as a dfs.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5136415_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-022445-000-00-RS
-Issued: 2026-11-18
-Address: 5132 SW FREEMAN CT, PORTLAND, OR
-Contractor: 
-Valuation: 239666.0
-Units: 1</description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-023081-000-00-co</guid>
-      <title>[Portland] PDOX - NEW TRASH ENCLOSURE AND BIKE PARKING STRUCTURE. **W/ 26-018115 CO**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5245012_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-023081-000-00-CO
-Issued: 2026-11-18
-Address: 8409 SE WOODSTOCK BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 20000.0
 Units: </description>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1537,20 +1263,6 @@ Units: 1</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-7133-01</guid>
-      <title>[Eugene] New interior illuminated projecting sign for Hop Valley.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7133-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-7133-01
-Issued: 2026-11-12
-Address: 550 PEARL ST UNIT 150, Eugene, OR
-Contractor: E S &amp; A SIGN &amp; AWNING DBA
-Valuation: 8663.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-113078-dw</guid>
       <title>[Salem] NSFD 4BED/3BATH New SFR Townhouse Lot 8</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219174&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -1561,25 +1273,6 @@ Issued: 2026-11-10
 Address: 2339 TINA AV NW, Salem, OR
 Contractor: 
 Valuation: 
-Units: </description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202606451</guid>
-      <title>[Bend] CONSTRUCTION OF A NEW TRASH ENCLOSURE SERVING THE NEW
-DEVELOPMENT ON THE SAME PROPERTY, 3600 N HWY 97. PERMIT REFERENCE
-PRSIMP202408290. THE ENCLOSURE WILL PROVIDE SCREENED TRASH AND
-RECYCLING STORAGE SERVING THE DEVELOPMENT.
-
-**Building Permit PRNC202500718***</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202606451
-Issued: 2026-11-10
-Address: 63030 NELS ANDERSON RD, BEND, OR 97703
-Contractor: KELLCON INC
-Valuation: 12000.0
 Units: </description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1596,92 +1289,6 @@ Contractor:
 Valuation: 
 Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081257-000-00-rs</guid>
-      <title>[Portland] *** DFS NFPA 13D Fire Sprinklers Required***
-FULL PDOX MHLD BATCH NEW 6 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197672_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081257-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 189538.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081255-000-00-rs</guid>
-      <title>[Portland] *** DFS NFPA 13D Fire Sprinklers Required ***
-FULL PDOX MHLD BATCH NEW 5 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197670_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081255-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 189538.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081253-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD BATCH NEW 4 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197668_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081253-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 189538.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081249-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD BATCH NEW 3 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197664_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081249-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 272491.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081247-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD BATCH NEW 2 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197662_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081247-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 272491.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-081243-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD BATCH NEW 1 OF 6 UNIT COTTAGE CLUSTER SINGLE FAMILY HOUSES/ SHARED LOT (LOT TO BE DIVIDED UNDER FUTURE MHLD)/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT MT SEPERATE* SEE DEMO/ TRUSSES/ **W/ 25-081243/47/49/53/55/57-RS W/ 25-081261-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5197658_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-081243-000-00-RS
-Issued: 2026-11-05
-Address: 224 SE 50TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 272491.0
-Units: 1</description>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|hermiston|407-26-000295-str</guid>
@@ -1759,36 +1366,6 @@ Address: 3875 EAGLE RD, BEND, OR 97701
 Contractor: PAHLISCH HOMES
 Valuation: 284720.38
 Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038335-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  5 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-*W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL AND PLUMBING ELECTRICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260906_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038335-000-00-RS
-Issued: 2026-11-04
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038333-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  3 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/
- *W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED ELECTRICAL MECHANICAL and PLUMBING *</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260904_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038333-000-00-RS
-Issued: 2026-11-04
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1969,20 +1546,6 @@ Units: 1</description>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-5449-01</guid>
-      <title>[Eugene] New vestibule built under existing roof. Theater 2</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5449-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-5449-01
-Issued: 2026-11-04
-Address: 492 E 13TH AVE UNIT 100, Eugene, OR
-Contractor: MCCLAIN CONSTRUCTION LLC
-Valuation: 8000.0
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2026-023078-000-00-co</guid>
       <title>[Portland] FLATWORKS - New, 8-story, 143 unit affordable housing building with ground floor parking.  **w/ 26-023755-MT</title>
       <link>https://www.portlandmaps.com/detail/permit/5245009_did/</link>
@@ -2023,171 +1586,6 @@ Contractor:
 Valuation: 
 Units: 1</description>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038334-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  4 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL ELECTRICAL AND PLUMBING*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260905_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038334-000-00-RS
-Issued: 2026-11-02
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 217467.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038332-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  2 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/  SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-*W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD***ADDED PLUMBING MECHANICAL and ELECTRICAL***</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260903_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038332-000-00-RS
-Issued: 2026-11-02
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 268101.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038330-000-00-rs</guid>
-      <title>[Portland] FULL PDOX MHLD NEW  1 OF 5 UNIT SINGLE FAMILY COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ UNITS 1, 2 WITH GARAGE/ UNITS 3,4,5 NO GARAGE/ FLAT LOT/ COMPLEX/ *ET PT SEPARATE*/ SEE 24-060653-RS 25-060524-RS FOR DEMOS/ TRUSSES/ 
-W/ 26-038330/32/33/34/35-RS W/ 26-038340-SD  *ADDED MECHANICAL, PLUMBING  and ELECTRICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5260901_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-038330-000-00-RS
-Issued: 2026-11-02
-Address: 6635 SE FLAVEL ST, PORTLAND, OR
-Contractor: 
-Valuation: 268101.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008810-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 8 OF 8 UNIT H COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230125_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008810-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008809-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 7 OF 8 UNIT G COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230124_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008809-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008806-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 6 OF 8 UNIT F COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230121_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008806-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008805-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 5 OF 8 UNIT E COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230120_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008805-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008803-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 4 OF 8 UNIT D COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230118_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008803-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008802-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 3 OF 8 UNIT C COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230117_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008802-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008800-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 2 OF 8 UNIT B COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  PT MT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230115_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008800-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008798-000-00-rs</guid>
-      <title>[Portland] FULL PDOX BATCH NEW 1 OF 8 UNIT A COTTAGE CLUSTER SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ PT SEPARATE/ *SEE25-091800-LU*  *ADDED ELECTRICAL AND MECHANICAL*
-*W/ 26-008798/800/02/03/05/06/09/10-RS W/ 26-008816-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230113_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008798-000-00-RS
-Issued: 2026-11-02
-Address: 6541 N DENVER AVE, PORTLAND, OR
-Contractor: 
-Valuation: 167401.0
-Units: 1</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|medford|brnw26-02914</guid>
@@ -2302,20 +1700,6 @@ Units: </description>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-032956-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW SINGLE-FAMILY RESIDENCE ON LOT WITH EXISTING SFR (DETACHED DUPLEX) / 2-STORY W/GARAGE ON FIRST LEVEL / SLOPED LOT / COMPLEX *** DEFERRED SUBMITTAL ROOF TRUSSES *** ET, MT, AND PT PERMITS SEPARATE**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5255276_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-032956-000-00-RS
-Issued: 2026-10-30
-Address: 9956 N JAMES ST, PORTLAND, OR
-Contractor: 
-Valuation: 211029.0
-Units: 1</description>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|salem|26-113704-bp</guid>
       <title>[Salem] Construction of a new multi-tenant commercial pad building ("Hilfiker New Pad Building") with associated site improvements, utilities, landscaping, trash enclosure, parking modifications, and MEP systems. (Suite Occupancy on separate permit) (detached structures under separate permit)</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1219816&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -2392,20 +1776,6 @@ Units: </description>
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-033091-000-00-co</guid>
-      <title>[Portland] PDOX - NEW RETAINING WALL</title>
-      <link>https://www.portlandmaps.com/detail/permit/5255417_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-033091-000-00-CO
-Issued: 2026-10-26
-Address: 1607 SW MONTGOMERY ST, PORTLAND, OR
-Contractor: 
-Valuation: 180000.0
-Units: </description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2026-013495-000-00-co</guid>
       <title>[Portland] SEI GARFIELD - New 45,530 sf, 6-story, 59-unit apartment building with ground level community room, shared outdoor space, shared laundry, and support office space; includes associated site work *** w/26-013499-MT ***</title>
       <link>https://www.portlandmaps.com/detail/permit/5235024_did/</link>
@@ -2417,21 +1787,6 @@ Address: 3816 NE GARFIELD AVE, PORTLAND, OR
 Contractor: 
 Valuation: 8488703.0
 Units: 59</description>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202606143</guid>
-      <title>[Bend] requesting permit for (14) 6 space carports and (8) 8 space carports at a 264 unit, type V-A three story 
-walk up apartments/clubhouse on a 8.4 acre site. The apartments/clubhouse are currently under construction.</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: MULTIFAMILY
-Score: 48
-Permit: PRNC202606143
-Issued: 2026-10-23
-Address: 61129 SE NEW JOURNEY DR, BEND, OR 97702
-Contractor: CS CONSTRUCTION
-Valuation: 205239.0
-Units: </description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2450,7 +1805,7 @@ Units: 2</description>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2026-021624-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - NEW DUPLEX/TWO-FAMILY DWELLING / 2-STORY WITH FINISHED BASEMENT / NO GARAGE / SLOPED LOT / COMPLEX**ET, MT, AND PT PERMITS SEPARATE**13 FIRE SPRINKLERS AS A DFS**DEMO OF EXISTING SFR SEPARATE***Cesspool decommission required. Call inspection #842 prior to new house construction*** Septic Decommissioning Required.  Call for Inspection 842.</title>
+      <title>[Portland] SINGLE PDF - NEW DUPLEX/TWO-FAMILY DWELLING / 2-STORY WITH FINISHED BASEMENT / NO GARAGE / SLOPED LOT / COMPLEX**ET, MT, AND PT PERMITS SEPARATE**13 FIRE SPRINKLERS AS A DFS**DEMO OF EXISTING SFR SEPARATE***Cesspool decommission required. Call inspection #842 prior to new house construction***</title>
       <link>https://www.portlandmaps.com/detail/permit/5243498_did/</link>
       <description>Category: MULTIFAMILY
 Score: 45
@@ -2491,20 +1846,6 @@ Contractor:
 Valuation: 36480.0
 Units: </description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3054-01</guid>
-      <title>[Eugene] New paved parking lot and stite/storm improvements</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3054-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-3054-01
-Issued: 2026-10-22
-Address: 555 DAY ISLAND RD, Eugene, OR
-Contractor: RIVERBEND CONSTRUCTION INC
-Valuation: 500.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202608075</guid>
@@ -2565,34 +1906,6 @@ Units: </description>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2025-028031-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 5 OF 5 NEW 5 UNIT COTTAGE CLUSTER ON SHARED LOT /2 STORY/NO GARAGE/SLOPED LOT/COMPLEX - 13D FIRE SPRINKLERS AS A DFS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5142248_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-028031-000-00-RS
-Issued: 2026-10-20
-Address: 340 NE 143RD AVE, PORTLAND, OR
-Contractor: 
-Valuation: 250709.0
-Units: 1</description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4015-01</guid>
-      <title>[Eugene] Accessory open-sided cover storage</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4015-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4015-01
-Issued: 2026-10-20
-Address: 1820 ROOSEVELT BLVD, Eugene, OR
-Contractor: 3D EXCAVATION LLC
-Valuation: 7500.0
-Units: </description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2026-047284-000-00-co</guid>
       <title>[Portland] PDOX - NEW EXTERIOR CONCRETE PAD AND ANCHORAGE FOR BACKUP GENERATOR. REMOVE EXISTING GENERATOR.</title>
       <link>https://www.portlandmaps.com/detail/permit/5270175_did/</link>
@@ -2643,62 +1956,6 @@ Address: 61542 SE STONE CREEK LN, BEND, OR 97702
 Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
 Valuation: 332516.1
 Units: </description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-028030-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 4 OF 5 NEW 5 UNIT COTTAGE CLUSTER ON SHARED LOT /2 STORY/NO GARAGE/SLOPED LOT/COMPLEX - 13D FIRE SPRINKLERS AS A DFS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5142247_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-028030-000-00-RS
-Issued: 2026-10-19
-Address: 340 NE 143RD AVE, PORTLAND, OR
-Contractor: 
-Valuation: 250709.0
-Units: 1</description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-028029-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 3 OF 5 NEW 5 UNIT COTTAGE CLUSTER ON SHARED LOT /2 STORY/NO GARAGE/SLOPED LOT/COMPLEX - 13D FIRE SPRINKLERS AS A DFS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5142246_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-028029-000-00-RS
-Issued: 2026-10-19
-Address: 340 NE 143RD AVE, PORTLAND, OR
-Contractor: 
-Valuation: 250709.0
-Units: 1</description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-028028-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 2 OF 5 NEW 5 UNIT COTTAGE CLUSTER ON SHARED LOT /2 STORY/NO GARAGE/SLOPED LOT/COMPLEX - 13D FIRE SPRINKLERS AS A DFS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5142245_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-028028-000-00-RS
-Issued: 2026-10-19
-Address: 340 NE 143RD AVE, PORTLAND, OR
-Contractor: 
-Valuation: 250709.0
-Units: 1</description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-028027-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 1 OF 5 NEW 5 UNIT COTTAGE CLUSTER ON SHARED LOT /2 STORY/NO GARAGE/SLOPED LOT/COMPLEX /13D FIRE SPRINKLERS DFS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5142244_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-028027-000-00-RS
-Issued: 2026-10-19
-Address: 340 NE 143RD AVE, PORTLAND, OR
-Contractor: 
-Valuation: 250709.0
-Units: 1</description>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -2830,48 +2087,6 @@ Units: </description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-008909-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 3 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230228_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008909-000-00-RS
-Issued: 2026-10-16
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 162497.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008907-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 2 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230226_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008907-000-00-RS
-Issued: 2026-10-16
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 203333.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008904-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 1 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230223_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008904-000-00-RS
-Issued: 2026-10-16
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 203333.0
-Units: 1</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2026-063288-000-00-co</guid>
       <title>[Portland] Construct canopy roof structure on existing posts</title>
       <link>https://www.portlandmaps.com/detail/permit/5286777_did/</link>
@@ -2897,48 +2112,6 @@ Address: 1055 WILLAMETTE ST, Eugene, OR
 Contractor: C S CONSTRUCTION INC
 Valuation: 20300000.0
 Units: </description>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008912-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 6 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO.  W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD***CESSPOOL DECOMM/842 REQUIRED PRIOR TO FOOTING/FOUNDATION INSECTIONS. Septic Decommissioning Required.  Call for Inspection 842.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230231_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008912-000-00-RS
-Issued: 2026-10-15
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 230134.0
-Units: 1</description>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008911-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 5 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230230_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008911-000-00-RS
-Issued: 2026-10-15
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 230134.0
-Units: 1</description>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008910-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 4 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO. W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230229_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-008910-000-00-RS
-Issued: 2026-10-15
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 162497.0
-Units: 1</description>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3308,76 +2481,6 @@ Units: 1</description>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-019046-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 5 OF 5 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ ***13D AS A DFS*** ET PT MT SEPARATE - 26-019038/43/44/45/46-RS w/26-019048-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5240803_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-019046-000-00-RS
-Issued: 2026-10-01
-Address: 137 S ORCHID CT, PORTLAND, OR
-Contractor: 
-Valuation: 219989.0
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-019045-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 4 OF 5 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** 13D FIRE SPRINKLERS AS A DFS***ET PT MT SEPARATE - 26-019038/43/44/45/46-RS w/26-019048-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5240801_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-019045-000-00-RS
-Issued: 2026-10-01
-Address: 137 S ORCHID CT, PORTLAND, OR
-Contractor: 
-Valuation: 204094.0
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-019044-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 3 OF 5 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** 13D FIRE SPRINKLERS AS A DFS***ET PT MT SEPARATE - 26-019038/43/44/45/46-RS w/26-019048-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5240800_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-019044-000-00-RS
-Issued: 2026-10-01
-Address: 137 S ORCHID CT, PORTLAND, OR
-Contractor: 
-Valuation: 204094.0
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-019043-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 2 OF 5 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** 13D FIRE SPRINKLERS***ET PT MT SEPARATE - 26-019038/43/44/45/46-RS w/26-019048-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5240799_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-019043-000-00-RS
-Issued: 2026-10-01
-Address: 137 S ORCHID CT, PORTLAND, OR
-Contractor: 
-Valuation: 216607.0
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-019038-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - NEW 1 OF 5 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** 13D FIRE SPRINKLERS AS A DFS***ET PT MT SEPARATE - 26-019038/43/44/45/46-RS w/26-019048-SD</title>
-      <link>https://www.portlandmaps.com/detail/permit/5240794_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-019038-000-00-RS
-Issued: 2026-10-01
-Address: 137 S ORCHID CT, PORTLAND, OR
-Contractor: 
-Valuation: 216607.0
-Units: 1</description>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|malheur county|541-25-001299-str</guid>
       <title>[Malheur County] 2400 SF COMMUNITY FITNESS BUILDING.</title>
       <link>https://bldgmalheurco.org/wp-content/uploads/2026/11/PermitsIssuedDetailSummaryOct2026.pdf#page=7</link>
@@ -3411,34 +2514,6 @@ Units: </description>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-6336-01</guid>
-      <title>[Eugene] Go over exiting TPO roof install new class A TPO roof.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6336-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6336-01
-Issued: 2026-09-30
-Address: 1031 GREEN ACRES RD, Eugene, OR
-Contractor: IRON HEAD ROOFING LLC
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6046-01</guid>
-      <title>[Eugene] New wall sign on the East side of the building for The Venue.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6046-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6046-01
-Issued: 2026-09-30
-Address: 252 LAWRENCE ST, Eugene, OR
-Contractor: E S &amp; A SIGN &amp; AWNING DBA
-Valuation: 2575.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202603184</guid>
       <title>[Bend] New SFD with mother-in-law suite on first floor (this is not an ADU but rather a second kitchen)  and two separate ADU Units over garage.  AM@M to review under ORSC with 3 attached dwelling units - Brad
 
@@ -3457,48 +2532,6 @@ Issued: 2026-09-29
 Address: 155 NW ST HELENS PL, BEND, OR 97703
 Contractor: Ollin Construction LLC
 Valuation: 754566.25
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4494-01</guid>
-      <title>[Eugene] The Joel ADU for Middle Housing.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4494-01&amp;pdf=False</link>
-      <description>Category: MULTIFAMILY
-Score: 43
-Permit: 26-4494-01
-Issued: 2026-09-29
-Address: 1536 BARBER DR UNIT A, Eugene, OR
-Contractor: 
-Valuation: 101330.0
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6518-01</guid>
-      <title>[Eugene] Tearing off old roof materials and installing new TPO membrane single ply material.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6518-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6518-01
-Issued: 2026-09-29
-Address: 3365 E AMAZON DR, Eugene, OR
-Contractor: NATIONAL ROOFING AND CONSTRUCT
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6422-01</guid>
-      <title>[Eugene] Recover existing roof with new high density poly-iso and 60mil TPO.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6422-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6422-01
-Issued: 2026-09-29
-Address: 2815 CHAD DR, Eugene, OR
-Contractor: COMMERCIAL INDUSTRIAL ROOFING
-Valuation: 
 Units: </description>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
@@ -3609,20 +2642,6 @@ Units: </description>
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-042261-000-00-rs</guid>
-      <title>[Portland] SINGLE PDF - MHLD: NEW SINGLE-FAMILY RESIDENCE (DETACHED DUPLEX) ON SHARED LOT WITH AN EXISTING SFR / LOT TO BE DIVIDED BY FUTURE MHLD / 2-STORY / NO GARAGE / FLAT LOT / COMPLEX**ET, MT, AND PT PERMITS SEPARATE</title>
-      <link>https://www.portlandmaps.com/detail/permit/5264967_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2026-042261-000-00-RS
-Issued: 2026-09-24
-Address: 4808 NE 12TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 269144.0
-Units: 1</description>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|hermiston|407-26-000293-str</guid>
       <title>[Hermiston] 3 STORY 12 UNIT APARTMENT BUILDING</title>
       <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=1</link>
@@ -3686,48 +2705,6 @@ Address: 1312 NW OCHOA DR, BEND, OR 97703
 Contractor: PAHLISCH HOMES
 Valuation: 392752.78
 Units: </description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-100393-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - MHLD: NEW 3 OF 3-UNIT SINGLE FAMILY RESIDENCES (COTTAGE CLUSTER) ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / 2-STORY / NO GARAGE / SLOPED LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE w/25-100387-RS, 25-100392-RS, AND 25-100396-SD**DEMO PERMIT UNDER REVIEW</title>
-      <link>https://www.portlandmaps.com/detail/permit/5217628_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-100393-000-00-RS
-Issued: 2026-09-23
-Address: 3607 NE 11TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 245373.0
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-100392-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - MHLD: NEW 2 OF 3-UNIT SINGLE FAMILY RESIDENCES (COTTAGE CLUSTER) ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / 2-STORY / NO GARAGE / SLOPED LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE w/25-100387-RS, 25-100393-RS, AND 25-100396-SD**DEMO PERMIT UNDER REVIEW</title>
-      <link>https://www.portlandmaps.com/detail/permit/5217627_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-100392-000-00-RS
-Issued: 2026-09-23
-Address: 3607 NE 11TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 205954.0
-Units: 1</description>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-100387-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - MHLD: NEW 1 OF 3-UNIT SINGLE FAMILY RESIDENCES (COTTAGE CLUSTER) ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / 2-STORY / ATTACHED 1-CAR GARAGE / SLOPED LOT / COMPLEX *ET, MT, AND PT PERMITS SEPARATE w/25-100392-RS, 25-100393-RS, AND 25-100396-SD**DEMO PERMIT UNDER REVIEW</title>
-      <link>https://www.portlandmaps.com/detail/permit/5217621_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-100387-000-00-RS
-Issued: 2026-09-23
-Address: 3607 NE 11TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 224709.0
-Units: 1</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3827,6 +2804,1240 @@ Contractor:
 Valuation: 171121.0
 Units: 1</description>
       <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-089690-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW BLD. A UNIT 4 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ /*SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED PLUMBING MECHANICAL AND ELECTRICAL*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5206474_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-089690-000-00-RS
+Issued: 2026-09-23
+Address: 257 N SKIDMORE ST, PORTLAND, OR
+Contractor: 
+Valuation: 168416.0
+Units: 1</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-089687-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW BLD. A UNIT 3 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ /*SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5206470_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-089687-000-00-RS
+Issued: 2026-09-23
+Address: 257 N SKIDMORE ST, PORTLAND, OR
+Contractor: 
+Valuation: 168416.0
+Units: 1</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-089681-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW BLD. A UNIT 2 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  *SEE 22-170156-PR  25-069411-WT*W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED PLUMBING MECHANICAL AND ELECTRICAL*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5206464_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-089681-000-00-RS
+Issued: 2026-09-23
+Address: 257 N SKIDMORE ST, PORTLAND, OR
+Contractor: 
+Valuation: 168416.0
+Units: 1</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-089679-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW BLD. A UNIT 1 OF 2 BUILDINGS WITH TOTAL OF 11 UNIT TOWNHOUSES,(BLD A 1-5, BLD B 6-11)/ SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/  *SEE 22-170156-PR  25-069411-WT**W/ 25-089679/81/87/90/93/701/707/711/712/716/722-RS W/25-089733-SD  *ADDED ELECTRICAL PLUMBING AND MECHANICAL*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5206462_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-089679-000-00-RS
+Issued: 2026-09-23
+Address: 257 N SKIDMORE ST, PORTLAND, OR
+Contractor: 
+Valuation: 171121.0
+Units: 1</description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601444</guid>
+      <title>[Bend] Pergola going on development site 1301 NE MEDICAL CENTER DR, BEND, OR 97701, shown on SIM PRSMIP202404996
+Tech: Lori</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202601444
+Issued: 2026-09-23
+Address: 1125 NE WATT WAY, BEND, OR 97701
+Contractor: CS CONSTRUCTION
+Valuation: 50000.0
+Units: </description>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-036983-000-00-rs</guid>
+      <title>[Portland] SNGLE PDF - MHLD: 2 OF 2-UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / DUPLEX FOR ZONING / 3-STORY / 2-CAR GARAGE / SLOPED LOT / COMPLEX w/26-036977-RS**ET, MT, AND PT PERMITS SEPARATE ***DFS NFPA 13D SPRINKLERS REQUIRED BY FIRE - SEE FIRE CODE APPEAL***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5259503_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-036983-000-00-RS
+Issued: 2026-09-22
+Address: SW VIEW POINT TER, PORTLAND, OR
+Contractor: 
+Valuation: 369242.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-036977-000-00-rs</guid>
+      <title>[Portland] SNGLE PDF - MHLD: 1 OF 2-UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED UNDER FUTURE MHLD / DUPLEX FOR ZONING / 3-STORY / 2-CAR GARAGE / SLOPED LOT / COMPLEX w/26-036983-RS**ET, MT, AND PT PERMITS SEPARATE ***DFS NFPA 13D SPRINKLERS REQUIRED BY FIRE - SEE FIRE CODE APPEAL***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5259497_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-036977-000-00-RS
+Issued: 2026-09-22
+Address: SW VIEW POINT TER, PORTLAND, OR
+Contractor: 
+Valuation: 369242.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-013957-000-00-co</guid>
+      <title>[Portland] BOBS METALS - New 2-Story Office Building &amp; In-Ground Pit Scale.  Associated Site Work Including Paving of Northern Drive Aisle Area.  See 25-064121-LU.  **w. demo of 'scale house' trailer 26-014483-CO* Mechanical separate submittal.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5235503_did/</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 2026-013957-000-00-CO
+Issued: 2026-09-22
+Address: 1815 N COLUMBIA BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 2795000.0
+Units: </description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-054612-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF- NEW 4 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5057114_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2024-054612-000-00-RS
+Issued: 2026-09-22
+Address: 2705 SE 67TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 135349.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-054607-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF- NEW 3 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5057109_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2024-054607-000-00-RS
+Issued: 2026-09-22
+Address: 2705 SE 67TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 135349.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-054600-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF- NEW 2 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/SIMPLE *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5057102_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2024-054600-000-00-RS
+Issued: 2026-09-22
+Address: 2705 SE 67TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 135349.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-054589-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF- NEW 1 OF 4 UNIT TOWNHOUSE ON SHARED LOT. 2 STORY/NO GARAGE/FLAT LOT/COMPLEX *ET,MT,PT SEPARATE* W/ 24-054589/600/607/612 RS AND 24-054617 SD***DFS ROOF TRUSSES***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5057091_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2024-054589-000-00-RS
+Issued: 2026-09-22
+Address: 2705 SE 67TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 135349.0
+Units: 1</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2022-135932-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF: NEW 4 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/  SLOPED LOT/ COMPLEX 
+***TRADE PERMITS ET AND MT SEPARATE***  *ADDED PLUMBING*
+W/22-135419-RS/ 22-135451-RS/ 22-135889-RS &amp; 22-135946-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/4797833_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2022-135932-000-00-RS
+Issued: 2026-09-22
+Address: 8807 SW CAPITOL HWY, PORTLAND, OR
+Contractor: 
+Valuation: 141370.0
+Units: 4</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2022-135889-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF: NEW 3 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/ SLOPED LOT/ COMPLEX ***TRADE PERMITS ET AND MT SEPARATE***  *ADDED PLUMBING*
+W22-135419-RS/ 22-135451-RS/ 22-135932-RS &amp; 22-135946-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/4797787_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2022-135889-000-00-RS
+Issued: 2026-09-22
+Address: 8807 SW CAPITOL HWY, PORTLAND, OR
+Contractor: 
+Valuation: 169903.0
+Units: 4</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2022-135451-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF: NEW 2 OF 4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/1 GARAGE/  SLOPED LOT/ COMPLEX ***TRADE PERMITS ET AND MT SEPARATE***  *ADDED PLUMBING*
+W/22-135419-RS/22-135889-RS/ 22-135932-RS &amp; 22-135946-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/4797323_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2022-135451-000-00-RS
+Issued: 2026-09-22
+Address: 8807 SW CAPITOL HWY, PORTLAND, OR
+Contractor: 
+Valuation: 165220.0
+Units: 4</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2022-135419-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF: NEW 1 OF  4 TOWNHOUSE UNITS ON SINGLE LOT/ 2-STORY/ 1-GARAGE/  SLOPED LOT/ COMPLEX ***TRADE PERMITS ET AND MT SEPARATE***  *ADDED PLUMBING*
+W/22-135451-RS/ 22-135889-RS/ 22-135932-RS &amp; 22-135946-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/4797286_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2022-135419-000-00-RS
+Issued: 2026-09-22
+Address: 8807 SW CAPITOL HWY, PORTLAND, OR
+Contractor: 
+Valuation: 160833.0
+Units: 4</description>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202601723</guid>
+      <title>[Bend] Construction of a new single-family residence with attached garage and accessory dwelling unit (ADU) at 61520 Tanya Drive. Existing structure to be demolished under separate permit PRDE202502720.
+
+The proposed residence includes multiple levels. Work includes excavation and foundation construction, wood-framed structural systems, building envelope, roofing, windows and doors, interior construction, and installation of mechanical, electrical, and plumbing systems. Exterior work includes covered entry, patio, and associated site improvements.
+condition added chw</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 58
+Permit: PRNC202601723
+Issued: 2026-09-21
+Address: 61520 TANYA DR, BEND, OR 97702
+Contractor: Best Builds LLC
+Valuation: 1033516.0
+Units: </description>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604427</guid>
+      <title>[Bend] Application for new 4 bedroom, 2.5 bath duplex with previously approved master building and site plan applications.  
+Master Plan permit approval -  PROT202600866, Master Site plan permit approval - PROT202600865
+
+*COB Water (on PRSIMP202600179)*
+*Conditions (also see comments)*
+**Active SIMP - PRSIMP202600179**
+**4+ resi units on site, needs Planning/Engineering reviews**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202604427
+Issued: 2026-09-17
+Address: 61554 SE STONE CREEK LN, BEND, OR 97702
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 507414.18
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604426</guid>
+      <title>[Bend] Application for new 4 bedroom, 2.5 bath duplex with previously approved master building and site plan applications.  
+Master Plan permit approval -  PROT202600866, Master Site plan permit approval - PROT202600865
+*COB Water (on PRSIMP202600179)*
+*Conditions (also see comments)*
+**Active SIMP - PRSIMP202600179**
+**4+ resi units on site, needs Planning/Engineering reviews**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202604426
+Issued: 2026-09-17
+Address: 61552 SE STONE CREEK LN, BEND, OR 97702
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 507414.18
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604548</guid>
+      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967.
+
+*HB2306 - Path 1* 
+*CoB water - meter needed* 
+
+PRNC202604106 lot 9 - reviews happening under this application 
+PRNC202604547 - lot 10 
+PRNC202604548 - lot 11</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604548
+Issued: 2026-09-17
+Address: 674 SW COLUMBIA ST, BEND, OR 97702
+Contractor: Christiansen's Contracting Company (QC)
+Valuation: 434581.0
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604547</guid>
+      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967.
+
+*HB2306 - Path 1* 
+*CoB water - meter needed* 
+
+PRNC202604106 lot 9 - reviews happening under this application 
+PRNC202604547 - lot 10 
+PRNC202604548 - lot 11</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604547
+Issued: 2026-09-17
+Address: 672 SW COLUMBIA ST, BEND, OR 97702
+Contractor: Christiansen's Contracting Company (QC)
+Valuation: 434581.0
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604435</guid>
+      <title>[Bend] Reissue: Application for new 2 bedroom, 1 bath duplex with previously approved master building and site plan applications.  
+Master Plan permit approval - PROT202600867, Master Site plan permit approval - PROT202600865
+***COB Water (on PRSIMP202600179)*** SN
+***Conditions (also see comments)*** SN
+***Active SIMP - PRSIMP202600179*** SN
+***4+ resi units on site, needs Planning/Engineering reviews*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604435
+Issued: 2026-09-17
+Address: 61548 SE STONE CREEK LN, BEND, OR 97702
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 332516.1
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604432</guid>
+      <title>[Bend] **Reissue: Application for new 2 bedroom, 1 bath duplex with previously approved master building and site plan applications.  
+Master Plan permit approval - PROT202600867, Master Site plan permit approval - PROT202600865
+
+*Condition, see comments**
+*Active PRSIMP202600179*SF
+*CoB water, meter on PRSIMP202600179*SF
+**4+ resi units on site, needs Planning/Engineering review**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604432
+Issued: 2026-09-17
+Address: 61544 SE STONE CREEK LN, BEND, OR 97702
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 332516.1
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604106</guid>
+      <title>[Bend] Construction of a new townhome building #8 under master permit #PROT202506967. 
+
+*HB2306 - Path 1* 
+*CoB water - meter needed* 
+
+PRNC202604106 - lot 9 - reviews happening under this application 
+PRNC202604547 - lot 10 
+PRNC202604548 - lot 11</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604106
+Issued: 2026-09-17
+Address: 670 SW COLUMBIA ST, BEND, OR 97702
+Contractor: Christiansen's Contracting Company (QC)
+Valuation: 434581.0
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-017589-000-00-rs</guid>
+      <title>[Portland] FULL PDOX MHLD BATCH NEW 4 OF 4 UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARGE/ FLAT LOT/ COMPLEX/ **ET PT MT ENTERED/ 
+*W/ 26-017575/85/88/89-RS W/ 26-017598-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5239275_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-017589-000-00-RS
+Issued: 2026-09-17
+Address: 4323 SE ALDER ST, PORTLAND, OR
+Contractor: 
+Valuation: 136626.0
+Units: 1</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-017588-000-00-rs</guid>
+      <title>[Portland] FULL PDOX MHLD BATCH NEW 3 OF 4 UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARGE/ FLAT LOT/ COMPLEX/ **ET PT MT ENTERED/ 
+*W/ 26-017575/85/88/89-RS W/ 26-017598-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5239274_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-017588-000-00-RS
+Issued: 2026-09-17
+Address: 4323 SE ALDER ST, PORTLAND, OR
+Contractor: 
+Valuation: 134935.0
+Units: 1</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-017585-000-00-rs</guid>
+      <title>[Portland] FULL PDOX MHLD BATCH NEW 2 OF 4 UNIT TOWNHOUSES ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ 2 STORY/ NO GARGE/ FLAT LOT/ COMPLEX/ **ET PT MT ENTERED/ 
+*W/ 26-017575/85/88/89-RS W/ 26-017598-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5239271_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-017585-000-00-RS
+Issued: 2026-09-17
+Address: 4323 SE ALDER ST, PORTLAND, OR
+Contractor: 
+Valuation: 134935.0
+Units: 1</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-017575-000-00-rs</guid>
+      <title>[Portland] FULL PDOX BATCH NEW 1 OF 4 UNIT TOWNHOUSES ON SHARED LOT / 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ **ET PT MT ENTERED/ 
+*W/ 26-017575/85/88/89-RS W/ 26-017598-SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5239260_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-017575-000-00-RS
+Issued: 2026-09-17
+Address: 4323 SE ALDER ST, PORTLAND, OR
+Contractor: 
+Valuation: 147279.0
+Units: 1</description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-095039-000-00-co</guid>
+      <title>[Portland] PDOX PS: INSTALL NEW CONCRETE MIXING BATCH PLANT AND FOUNDATION.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5212043_did/</link>
+      <description>Category: COMMERCIAL
+Score: 35
+Permit: 2025-095039-000-00-CO
+Issued: 2026-09-17
+Address: 12005 N BURGARD RD, PORTLAND, OR
+Contractor: 
+Valuation: 950000.0
+Units: </description>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202603312</guid>
+      <title>[Bend] PRNC202603199 - PT351 - 3873 Eagle Rd - Single Family Dwelling (TH)  ***Plans reviewed under this permit*** 
+
+PRNC202603312 - PT352 - 3871 Eagle Rd - Single Family Dwelling (TH)   
+
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202603312
+Issued: 2026-09-15
+Address: 3871 EAGLE RD, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 272785.9
+Units: </description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202603199</guid>
+      <title>[Bend] PRNC202603199 - PT351 - 3873 Eagle Rd - Single Family Dwelling (TH)  ***Plans reviewed under this permit*** 
+
+PRNC202603312 - PT352 - 3871 Eagle Rd - Single Family Dwelling (TH)   
+
+***Avion Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202603199
+Issued: 2026-09-15
+Address: 3873 EAGLE RD, BEND, OR 97701
+Contractor: PAHLISCH HOMES
+Valuation: 272785.9
+Units: </description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-071271-000-00-rs</guid>
+      <title>[Portland] SINGLE PDF - NEW DUPLEX / 2 STORY/ W CARPORTS/ FLAT LOT/ COMPLEX  W/ 25 071296 000 00 RS  *ADDED ELECTRICAL MECHANICAL AND PLUMBING*</title>
+      <link>https://www.portlandmaps.com/detail/permit/5187268_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-071271-000-00-RS
+Issued: 2026-09-15
+Address: SE 77TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 453350.0
+Units: 2</description>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|hermiston|407-26-000609-str</guid>
+      <title>[Hermiston] New industrial warehouse building with 4 loading dock bays, 3 single restrooms, a breakroom, fire riser room, 3 offices, and 2 storage</title>
+      <link>https://www.hermiston.gov/sites/default/files/fileattachments/community_development/page/17593/septermber_2026.pdf#page=3</link>
+      <description>Category: COMMERCIAL
+Score: 45
+Permit: 407-26-000609-STR
+Issued: 2026-09-10
+Address: 16 SE CAMPBELL DR, HERMISTON, OR 97838
+Contractor: 
+Valuation: 8509232.14
+Units: </description>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202605595</guid>
+      <title>[Bend] Looking for a building permit for the Firerock Bridge project. 
+Remove existing bridge and construct new stairs. 
+Project Number 1WFRB
+TECH LORI
+
+Please contact Jason Suhr at the City of Bend for this request. 
+***Work is minor***</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202605595
+Issued: 2026-09-10
+Address: 
+Contractor: CASCADE CIVIL CORP
+Valuation: 240000.0
+Units: </description>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202406817</guid>
+      <title>[Bend] New duplex under middle income family housing.
+
+PRNC202406817 - Unit 1 - all plans reviewed under this permit
+PRNC202508295 - Unit 2
+
+no conditions/expirations chw
+addressing needed</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202406817
+Issued: 2026-09-09
+Address: 466 NE KEARNEY AVE, UNIT:1, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 583987.04
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202406814</guid>
+      <title>[Bend] New  duplex under middle income family housing. 
+
+PRNC202406814 - Unit 1 - all reviews under this permit
+PRNC202508293 - Unit 2
+
+no conditions/expireds chw 
+needs addressing</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202406814
+Issued: 2026-09-09
+Address: 470 NE KEARNEY AVE, UNIT:1, BEND, OR 97701
+Contractor: SPRING RIVER BUILDERS LLC
+Valuation: 583987.04
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202406813</guid>
+      <title>[Bend] New duplex under middle income family housing. 
+
+PRNC202406813 - Unit 1 - all reviews done under this permit
+PRNC202508297 - Unit 2
+
+no conditions/expirations chw
+addressing needed</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202406813
+Issued: 2026-09-09
+Address: 458 NE KEARNEY AVE, UNIT:1, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 583987.04
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202406812</guid>
+      <title>[Bend] New duplex under middle income family housing. 
+
+PRNC202406812 - Unit 1 - all plans reviewed under this permit
+PRNC202508296 - Unit 2
+
+No conditions/expireds chw
+Addressing needed -  ***MHLD  ****</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 53
+Permit: PRNC202406812
+Issued: 2026-09-09
+Address: 462 NE KEARNEY AVE, UNIT:1, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 583987.04
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202508297</guid>
+      <title>[Bend] New duplex under middle income family housing. 
+
+PRNC202406813 - Unit 1 - all reviews done under this permit
+PRNC202508297 - Unit 2
+
+no conditions/expirations chw
+addressing needed</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202508297
+Issued: 2026-09-09
+Address: 458 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202508296</guid>
+      <title>[Bend] New duplex under middle income family housing. 
+
+PRNC202406812 - Unit 1 - all plans reviewed under this permit
+PRNC202508296 - Unit 2
+
+No conditions/expireds chw
+Addressing needed -  ***MHLD  ****</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202508296
+Issued: 2026-09-09
+Address: 462 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202508295</guid>
+      <title>[Bend] New duplex under middle income family housing.
+
+PRNC202406817 - Unit 1 - all plans reviewed under this permit
+PRNC202508295 - Unit 2
+
+no conditions/expirations chw
+addressing needed</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202508295
+Issued: 2026-09-09
+Address: 466 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
+Contractor: Spring River Builders LLC
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202508293</guid>
+      <title>[Bend] New  duplex under middle income family housing.
+
+PRNC202406814 - Unit 1 - all reviews under this permit
+PRNC202508293 - Unit 2
+
+no conditions/expireds chw 
+needs addressing</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202508293
+Issued: 2026-09-09
+Address: 470 NE KEARNEY AVE, UNIT:2, BEND, OR 97701
+Contractor: SPRING RIVER BUILDERS LLC
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202506727</guid>
+      <title>[Bend] Two sets of duplexes/townhomes will be built on this lot and later divided into four separate lots/townhomes. **Middle Housing Land Division (PLLD20250332).
+Other duplex permit PRNC202506726
+
+***PRNC202506727 Lot 3 - ***Plans reviewed under this permit***
+      PRNC202508465  Lot 4 (clone)
+
+***COB Water (meter added)*** SN
+***Demo Permit Condition*** SN
+***No Active SIMPs*** SN
+***Needs Addressing*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202506727
+Issued: 2026-09-09
+Address: 1123 NE 5TH ST, BEND, OR 97701
+Contractor: Spring River Builders, LLC
+Valuation: 360363.68
+Units: </description>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202602719</guid>
+      <title>[Bend] DUPLEX WITH ATTACHED GARAGES
+MASTER RE-ISSUE PROT202501303
+***COB Water*** SN
+***No Conditions (see comments)*** SN
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202602719
+Issued: 2026-09-08
+Address: 63277 NW SKI LN, BEND, OR 97703
+Contractor: H &amp; B Developers
+Valuation: 455793.2
+Units: </description>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202508466</guid>
+      <title>[Bend] Two sets of duplexes will be built on this lot that will then be divided into 4 separate townhomes/lots. - ** Middle Housing Land Division (PLLD20250332).
+Other duplex permit: PRNC202506727
+
+***PRNC202506726 - Lot 2, Plans reviewed under this permit***
+***PRNC202508466 - Lot 1
+
+***COB Water (meter added)** SF
+***No Conditions***
+***No Active SIMPs*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202508466
+Issued: 2026-09-08
+Address: 1143 NE 5TH ST, BEND, OR 97701
+Contractor: Spring River Builders, LLC
+Valuation: 360363.68
+Units: </description>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202506726</guid>
+      <title>[Bend] Two sets of townhomes will be built on this lot that will then be divided into 4 separate townhomes/lots. - ** Middle Housing Land Division (PLLD20250332).
+Other duplex/townhome permit: PRNC202506727
+
+***PRNC202506726 - Lot 2, Plans reviewed under this permit***
+***PRNC202508466 - Lot 1 (clone)
+
+***COB Water (meter added)*** SF
+***Demo permit condition added***
+***No Active SIMPs*** SN
+**Needs addressing**SF</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202506726
+Issued: 2026-09-08
+Address: 1133 NE 5TH ST, BEND, OR 97701
+Contractor: Spring River Builders, LLC
+Valuation: 360363.68
+Units: </description>
+      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077009-000-00-rs</guid>
+      <title>[Portland] FULL PDOX -  (BUILDING A) NEW 6 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193253_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077009-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 154550.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077007-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING A) NEW 5 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193251_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077007-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077006-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING A) NEW 4 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193250_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077006-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077005-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING A) NEW 3 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193249_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077005-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077004-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING A) NEW 2 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193248_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077004-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 155226.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-077002-000-00-rs</guid>
+      <title>[Portland] FULL PDOX -  (BUILDING A) NEW 1 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-077002/04/05/06/07/09 RS 25-077014 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5193246_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-077002-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 160637.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075550-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING B) NEW 6 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191737_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075550-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 154550.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075549-000-00-rs</guid>
+      <title>[Portland] FULL PDOX -  (BUILDING B) NEW 5 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191736_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075549-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075548-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING B) NEW 4 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE  W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191735_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075548-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075547-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING B) NEW 3 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191734_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075547-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 151845.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075546-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING B)  NEW 2 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191733_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075546-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 155226.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-075545-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - (BUILDING B) NEW 1 OF 6 UNIT TOWNHOUSES ON SHARED LOT /2 STORY/NO GARAGE/FLAT LOT/COMPLEX /***ET ,MT,  INCLUDED PT SEPARATE W/ 25-075545/46/47/48/49/50 RS 25-075552 SD</title>
+      <link>https://www.portlandmaps.com/detail/permit/5191732_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2025-075545-000-00-RS
+Issued: 2026-09-04
+Address: 10335 SE YUKON ST, PORTLAND, OR
+Contractor: 
+Valuation: 160637.0
+Units: 1</description>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604828</guid>
+      <title>[Bend] **REISSUE** A new residential duplex unit (building code) on a shared lot (quadplex). This is a reissue permit for Master Permit number: PROT202603000.
+This is an affordable housing project for Habitat for Humanity. An Expedited Review Letter will follow.
+Parcel 3, Building B, Units 7&amp;8
+
+**Condition added, also see comments**SF 
+**CoB water, meter on PRSIMP202501086**SF
+**Active PRSIMP202501086**
+**+4 units, route to Planning and Engineering**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604828
+Issued: 2026-09-03
+Address: 1244 NE BEAR CREEK RD, BEND, OR 97701
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 490882.0
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604827</guid>
+      <title>[Bend] ***REISSUE*** A new residential duplex unit (building code) on a shared lot (quadplex). This is a reissue permit for Master Permit number: PROT202602998.
+This is an affordable housing project for Habitat for Humanity. An Expedited Review Letter will follow
+Parcel 3, Building A, Units 5&amp;6
+**Conditions added, see comments**SF
+**Active PRSIMP202501086**SF
+**CoB water**SF 
+**+4 units, route to Planning and Engineering**SF
+**Grading and Stormwater marked on checklist**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604827
+Issued: 2026-09-03
+Address: 1242 NE BEAR CREEK RD, BEND, OR 97701
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 457738.56
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604826</guid>
+      <title>[Bend] **REISSUE** A new residential duplex unit (building code) on a shared lot (quadplex). This is a reissue permit for Master Permit number: PROT202603000.
+This is an affordable housing project for Habitat for Humanity. An Expedited Review Letter will follow.
+**Condition added, see comments**SF
+**CoB water**SF
+**Active PRSIMP202501086 **SF
+**+4 units, route to Planning and Engineering**SF 
+**Grading and Stormwater marked on checklist**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604826
+Issued: 2026-09-03
+Address: 1234 NE BEAR CREEK RD, BEND, OR 97701
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 490882.0
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202604825</guid>
+      <title>[Bend] ***Reissue*** A new residential duplex unit (building code) on a shared lot (quadplex). This is a reissue permit for Master Permit number: PROT202602998.
+This is an affordable housing project for Habitat for Humanity. An Expedited Review Letter will follow.
+***COB Water (meters on PRSIMP202501086)*** SN
+***Conditions (see also comments)*** SN
+***PRSIMP202501086*** SN
+***4+ units on lot, route to planning/engineering*** SN</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202604825
+Issued: 2026-09-03
+Address: 1232 NE BEAR CREEK RD, BEND, OR 97701
+Contractor: BEND-REDMOND HABITAT FOR HUMANITY contractor
+Valuation: 457738.56
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505658</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505658
+Issued: 2026-09-03
+Address: 61033 SE BUXTON LOOP, BEND, OR 97702
+Contractor: D.R. HORTON
+Valuation: 275024.35
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505657</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505657
+Issued: 2026-09-03
+Address: 61031 SE BUXTON LOOP, BEND, OR 97702
+Contractor: D.R. HORTON
+Valuation: 267105.84
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505656</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505656
+Issued: 2026-09-03
+Address: 61029 SE BUXTON LOOP, BEND, OR 97702
+Contractor: D.R. HORTON
+Valuation: 267105.84
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505655</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505655
+Issued: 2026-09-03
+Address: 61027 SE BUXTON LOOP, BEND, OR 97702
+Contractor: D.R. HORTON
+Valuation: 267105.84
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505654</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505654
+Issued: 2026-09-03
+Address: 61025 SE BUXTON LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 267105.84
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505653</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - lot 17 Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505653
+Issued: 2026-09-03
+Address: 61023 SE BUXTON LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 267105.84
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202505590</guid>
+      <title>[Bend] Parrell RD Lots 17-23
+PRNC202505590 - lot 17 Plans reviewed under this permit
+PRNC202505653 - lot 18
+PRNC202505654 - lot 19
+PRNC202505655 - lot 20
+PRNC202505656 - lot 21
+PRNC202505657 - lot 22
+PRNC202505658 - lot 23
+*conditions and comments added*
+**Roats water**</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: MULTIFAMILY
+Score: 48
+Permit: PRNC202505590
+Issued: 2026-09-03
+Address: 61021 SE BUXTON LOOP, BEND, OR 97702
+Contractor: DR Horton, Inc
+Valuation: 275024.35
+Units: </description>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-021124-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - NEW 4 OF 4 UNIT TOWNHOUSE ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26-002580 RS FOR DEMO W/26-021119/22/23/24/25</title>
+      <link>https://www.portlandmaps.com/detail/permit/5242970_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-021124-000-00-RS
+Issued: 2026-09-02
+Address: 5635 NE 18TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 202025.0
+Units: 1</description>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2026-021123-000-00-rs</guid>
+      <title>[Portland] FULL PDOX - NEW 3 OF 4 UNIT TOWNHOUSE ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26-002580 RS FOR DEMO W/ 26-021119/22/23/24/25</title>
+      <link>https://www.portlandmaps.com/detail/permit/5242969_did/</link>
+      <description>Category: MULTIFAMILY
+Score: 40
+Permit: 2026-021123-000-00-RS
+Issued: 2026-09-02
+Address: 5635 NE 18TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 154808.0
+Units: 1</description>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

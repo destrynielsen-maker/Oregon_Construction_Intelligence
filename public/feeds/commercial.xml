@@ -5,20 +5,6 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-3705-01</guid>
-      <title>[Eugene] Installation of 2 new gas unit heaters and gas line.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3705-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-3705-01
-Issued: 2026-12-09
-Address: 2797 ROOSEVELT BLVD, Eugene, OR
-Contractor: TEMP RITE MECHANICAL
-Valuation: 500.0
-Units: </description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202508748</guid>
       <title>[Bend] North Empire Self Storage - Phase 1 Building
 Tech: Margaret</title>
@@ -60,21 +46,6 @@ Contractor: CHRISTIANSENS CONTRACTING COMPANY LLC
 Valuation: 4000000.0
 Units: </description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202607235</guid>
-      <title>[Bend] This permit is for 155 engineered carports with full foundation systems and all electrical, solar and landscaping changes.
-Tech: Julie O. ****This is a permit to capture all of the carports. It is my understanding there will be solar panels on top of the carports, so this will be the rough-ins only for that. The panel systems will be a separate permit.**** [joconnor @ 10/30/2026 9:41 AM]</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 33
-Permit: PRNC202607235
-Issued: 2026-12-02
-Address: 20067 SE EASTON PL, BEND, OR 97702
-Contractor: 
-Valuation: 423500.0
-Units: </description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|eugene|25-2112-01</guid>
@@ -162,34 +133,6 @@ Units: </description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-048162-000-00-co</guid>
-      <title>[Portland] PDOX PS: NEW TRASH ENCLOSURE ALONG EXPANDED SCREENED AREA WITH RETAINING WALL SOUTH PLAZA.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5271084_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-048162-000-00-CO
-Issued: 2026-11-20
-Address: 10522 SE WASHINGTON ST, PORTLAND, OR
-Contractor: 
-Valuation: 35000.0
-Units: </description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-023081-000-00-co</guid>
-      <title>[Portland] PDOX - NEW TRASH ENCLOSURE AND BIKE PARKING STRUCTURE. **W/ 26-018115 CO**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5245012_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-023081-000-00-CO
-Issued: 2026-11-18
-Address: 8409 SE WOODSTOCK BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 20000.0
-Units: </description>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2026-018115-000-00-co</guid>
       <title>[Portland] PDOX PS - NEW BUILDING THAT CONTAINS SEATING AND RESTROOMS FOR NEW FOOD CART SITE. SITE WORK AND 9 FOOD CARTS INCLUDED. **W/ 26-023081 CO**</title>
       <link>https://www.portlandmaps.com/detail/permit/5239825_did/</link>
@@ -232,39 +175,6 @@ Units: </description>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-7133-01</guid>
-      <title>[Eugene] New interior illuminated projecting sign for Hop Valley.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-7133-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-7133-01
-Issued: 2026-11-12
-Address: 550 PEARL ST UNIT 150, Eugene, OR
-Contractor: E S &amp; A SIGN &amp; AWNING DBA
-Valuation: 8663.0
-Units: </description>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202606451</guid>
-      <title>[Bend] CONSTRUCTION OF A NEW TRASH ENCLOSURE SERVING THE NEW
-DEVELOPMENT ON THE SAME PROPERTY, 3600 N HWY 97. PERMIT REFERENCE
-PRSIMP202408290. THE ENCLOSURE WILL PROVIDE SCREENED TRASH AND
-RECYCLING STORAGE SERVING THE DEVELOPMENT.
-
-**Building Permit PRNC202500718***</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202606451
-Issued: 2026-11-10
-Address: 63030 NELS ANDERSON RD, BEND, OR 97703
-Contractor: KELLCON INC
-Valuation: 12000.0
-Units: </description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|pendleton|673-26-000662-str</guid>
       <title>[Pendleton] WWTRRF Improvements Project SW 30th St Construction of a new 3,199 SF Admin building, a new 3,000 SF storage building (PEMB), and small renovation to the existing Admin Building.</title>
       <link>https://aca-oregon.accela.com/oregon/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=000P4&amp;agencyCode=PENDLETON&amp;IsToShowInspection=</link>
@@ -277,20 +187,6 @@ Contractor:
 Valuation: 
 Units: </description>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-5449-01</guid>
-      <title>[Eugene] New vestibule built under existing roof. Theater 2</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5449-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-5449-01
-Issued: 2026-11-04
-Address: 492 E 13TH AVE UNIT 100, Eugene, OR
-Contractor: MCCLAIN CONSTRUCTION LLC
-Valuation: 8000.0
-Units: </description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|eugene|25-6727-01</guid>
@@ -353,20 +249,6 @@ Units: </description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2026-033091-000-00-co</guid>
-      <title>[Portland] PDOX - NEW RETAINING WALL</title>
-      <link>https://www.portlandmaps.com/detail/permit/5255417_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-033091-000-00-CO
-Issued: 2026-10-26
-Address: 1607 SW MONTGOMERY ST, PORTLAND, OR
-Contractor: 
-Valuation: 180000.0
-Units: </description>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202601685</guid>
       <title>[Bend] 7,235 s.f. building. Single story. Convenience store and fueling station with future restaurant space for lease. Planning review #PLSPR20220270.
 Deferring: Roof Trusses, Station Canopy and pumps
@@ -395,20 +277,6 @@ Contractor:
 Valuation: 36480.0
 Units: </description>
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3054-01</guid>
-      <title>[Eugene] New paved parking lot and stite/storm improvements</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3054-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-3054-01
-Issued: 2026-10-22
-Address: 555 DAY ISLAND RD, Eugene, OR
-Contractor: RIVERBEND CONSTRUCTION INC
-Valuation: 500.0
-Units: </description>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202608075</guid>
@@ -453,20 +321,6 @@ Contractor:
 Valuation: 100000.0
 Units: </description>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4015-01</guid>
-      <title>[Eugene] Accessory open-sided cover storage</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4015-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4015-01
-Issued: 2026-10-20
-Address: 1820 ROOSEVELT BLVD, Eugene, OR
-Contractor: 3D EXCAVATION LLC
-Valuation: 7500.0
-Units: </description>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2026-047284-000-00-co</guid>
@@ -581,62 +435,6 @@ Units: </description>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-6336-01</guid>
-      <title>[Eugene] Go over exiting TPO roof install new class A TPO roof.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6336-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6336-01
-Issued: 2026-09-30
-Address: 1031 GREEN ACRES RD, Eugene, OR
-Contractor: IRON HEAD ROOFING LLC
-Valuation: 
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6046-01</guid>
-      <title>[Eugene] New wall sign on the East side of the building for The Venue.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6046-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6046-01
-Issued: 2026-09-30
-Address: 252 LAWRENCE ST, Eugene, OR
-Contractor: E S &amp; A SIGN &amp; AWNING DBA
-Valuation: 2575.0
-Units: </description>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6518-01</guid>
-      <title>[Eugene] Tearing off old roof materials and installing new TPO membrane single ply material.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6518-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6518-01
-Issued: 2026-09-29
-Address: 3365 E AMAZON DR, Eugene, OR
-Contractor: NATIONAL ROOFING AND CONSTRUCT
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-6422-01</guid>
-      <title>[Eugene] Recover existing roof with new high density poly-iso and 60mil TPO.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-6422-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-6422-01
-Issued: 2026-09-29
-Address: 2815 CHAD DR, Eugene, OR
-Contractor: COMMERCIAL INDUSTRIAL ROOFING
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202601444</guid>
       <title>[Bend] Pergola going on development site 1301 NE MEDICAL CENTER DR, BEND, OR 97701, shown on SIM PRSMIP202404996
 Tech: Lori</title>
@@ -714,62 +512,6 @@ Units: </description>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|eugene|26-5712-01</guid>
-      <title>[Eugene] REPLACE (1) 2.5-TON GAS PACKAGE ROOFTOP UNIT, USING CURB ADAPTER. REUSING EXISTING THERMOSTAT.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-5712-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-5712-01
-Issued: 2026-09-02
-Address: 2200 MARTIN LUTHER KING J BLVD, Eugene, OR
-Contractor: COMFORT FLOW HEATING COMPANY L
-Valuation: 500.0
-Units: </description>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4104-01</guid>
-      <title>[Eugene] New mechanical cooling systems.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4104-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 48
-Permit: 26-4104-01
-Issued: 2026-08-26
-Address: 3307 HONEYWOOD ST, Eugene, OR
-Contractor: APEX MECHANICAL LLC
-Valuation: 1200000.0
-Units: </description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-3737-01</guid>
-      <title>[Eugene] Outdoor patio expansion (335 SF) with freestanding pergola at existing courtyard area.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-3737-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-3737-01
-Issued: 2026-08-26
-Address: 1000 VALLEY RIVER WAY, Eugene, OR
-Contractor: CRAWFORD OBRIEN CONSTRUCTION O
-Valuation: 50000.0
-Units: </description>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-038638-000-00-co</guid>
-      <title>[Portland] PDOX - NEW TRASH ENCLOSURE TO REPLACE EXISTING. W 26-038641-CO</title>
-      <link>https://www.portlandmaps.com/detail/permit/5261210_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-038638-000-00-CO
-Issued: 2026-08-25
-Address: 247 SE 160TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 45000.0
-Units: </description>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2022-153756-000-00-co</guid>
       <title>[Portland] BLDG C - Construct new tilt warehouse w/ office and fabrication area. **w/22-155777-CO &amp; 22-154820-MT**</title>
       <link>https://www.portlandmaps.com/detail/permit/4816619_did/</link>
@@ -782,20 +524,6 @@ Contractor:
 Valuation: 11144037.0
 Units: </description>
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-1619-01</guid>
-      <title>[Eugene] New fitness center in exsiting building; additional use A3 added this permit</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-1619-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 43
-Permit: 26-1619-01
-Issued: 2026-08-21
-Address: 1960 ECHO HOLLOW RD, Eugene, OR
-Contractor: NNI CONSTRUCTION CO
-Valuation: 600000.0
-Units: </description>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2026-048658-000-00-co</guid>
@@ -824,20 +552,6 @@ Contractor:
 Valuation: 57975.0
 Units: </description>
       <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202604882</guid>
-      <title>[Bend] 350 SF screened trash enclosure (chain link fence with slats) located at existing parallel parking stalls on site.</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202604882
-Issued: 2026-08-18
-Address: 1165 NE WATT WAY, BEND, OR 97701
-Contractor: CS CONSTRUCTION
-Valuation: 
-Units: </description>
-      <pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2026-020055-000-00-co</guid>
@@ -880,20 +594,6 @@ Contractor: OZLAND GENERAL CONTRACTING LLC
 Valuation: 10000.0
 Units: </description>
       <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4976-01</guid>
-      <title>[Eugene] ADD NEW INTERIOR PARTITION, PASS THROUGH, AND DOOR TO AN EXISTING SPACE.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4976-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4976-01
-Issued: 2026-08-13
-Address: 100 W 13TH AVE UNIT 100, Eugene, OR
-Contractor: MCINTYRE CONSTRUCTION
-Valuation: 350000.0
-Units: </description>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2026-043114-000-00-co</guid>
@@ -956,34 +656,6 @@ Contractor: Arrowood Development, LLC
 Valuation: 613859.0
 Units: </description>
       <pubDate>Fri, 07 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4374-01</guid>
-      <title>[Eugene] Add interior (non-structural) walls in Children's Area and add 6 new windows on exterior walls.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4374-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4374-01
-Issued: 2026-08-06
-Address: 275 W 5TH AVE, Eugene, OR
-Contractor: MEILI CONSTRUCTION
-Valuation: 104000.0
-Units: </description>
-      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4850-01</guid>
-      <title>[Eugene] Tenant infill, 2 adjacent tenant spaces to be utilized by single new tenant. Former Heritage Distill</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4850-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4850-01
-Issued: 2026-07-30
-Address: 550 PEARL ST UNIT 150, Eugene, OR
-Contractor: BHM CONSTRUCTION LLC
-Valuation: 155000.0
-Units: </description>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202602946</guid>
@@ -1105,48 +777,6 @@ Units: </description>
       <pubDate>Wed, 22 Jul 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202602261</guid>
-      <title>[Bend] construction of trash enclosure</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 33
-Permit: PRNC202602261
-Issued: 2026-07-21
-Address: 21085 DON ST, BEND, OR 97701
-Contractor: 
-Valuation: 10000.0
-Units: </description>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-4682-01</guid>
-      <title>[Eugene] Circus performances under big top tent.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-4682-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-4682-01
-Issued: 2026-07-16
-Address: 495 VALLEY RIVER CENTER, Eugene, OR
-Contractor: ARTSYMAN DARYA
-Valuation: 2000.0
-Units: </description>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|eugene|26-2869-01</guid>
-      <title>[Eugene] Replacing existing Trane roof top unit with new.</title>
-      <link>https://pdd.eugene-or.gov/BuildingPermits/PermitReport?expand=True&amp;log=26-2869-01&amp;pdf=False</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: 26-2869-01
-Issued: 2026-07-13
-Address: 1060 VALLEY RIVER WAY, Eugene, OR
-Contractor: CLAY'S REFRIGERATION
-Valuation: 500.0
-Units: </description>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2025-101855-000-00-co</guid>
       <title>[Portland] GOODWILL EXPANSION - A new 2-story building. The ground floor containing structured parking for employees only, and an entrance lobby, and the second story for offices and classrooms as well as administrative and reception area. **w. 25-101859-MT &amp; 25-101861-CO Alteration to existing building at loading dock.</title>
       <link>https://www.portlandmaps.com/detail/permit/5219157_did/</link>
@@ -1199,20 +829,6 @@ Issued: 2026-07-08
 Address: 7620 N DELAWARE AVE, PORTLAND, OR
 Contractor: 
 Valuation: 39545.0
-Units: </description>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-002116-000-00-co</guid>
-      <title>[Portland] PDOX PS: NEW TRASH ENCLOSURE. **W 25-102377-CO, 26-002118-CO &amp; 25-102378 MT**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5223200_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2026-002116-000-00-CO
-Issued: 2026-07-08
-Address: 7620 N DELAWARE AVE, PORTLAND, OR
-Contractor: 
-Valuation: 71569.0
 Units: </description>
       <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
     </item>
@@ -1387,20 +1003,6 @@ Contractor:
 Valuation: 7400000.0
 Units: </description>
       <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-098804-000-00-co</guid>
-      <title>[Portland] PDOX PS: NEW TRASH ENCLOSURE.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5215964_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-098804-000-00-CO
-Issued: 2026-06-05
-Address: 13200 SE LINCOLN ST, PORTLAND, OR
-Contractor: 
-Valuation: 33500.0
-Units: </description>
-      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2025-008838-000-00-co</guid>
@@ -1587,21 +1189,6 @@ Units: </description>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2025-097741-000-00-co</guid>
-      <title>[Portland] PDOX - NEW DETACHED TRASH ENCLOSURE.
-**25-097739/41/43 CO AND 25-097745/47 MT ON SAME SET OF PLANS**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5214855_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-097741-000-00-CO
-Issued: 2026-05-05
-Address: 1900 SE 117TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 33500.0
-Units: </description>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202600786</guid>
       <title>[Bend] Tenant: Juniper Ridge Lot 6 Bldg #2 - Shell Only
 Tech: Darcy 
@@ -1729,20 +1316,6 @@ Units: </description>
       <pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2025-039791-000-00-co</guid>
-      <title>[Portland] SINGLE PDF - NEW TRASH ENCLOSURE **W/ 25-039788 CO***CESSPOOL DECOMMISSIONING REQUIRED*** Septic Decommissioning Required.  Call for Inspection 842. Septic Decommissioning Required.  Call for Inspection 842.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5154512_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-039791-000-00-CO
-Issued: 2026-04-17
-Address: 10625 NE HALSEY ST, PORTLAND, OR
-Contractor: 
-Valuation: 27067.0
-Units: </description>
-      <pubDate>Fri, 17 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202403689</guid>
       <title>[Bend] Tenant: COGA - BLDG 3
 42,956 sf gymnastics building with 2,750 sf mezzanine 
@@ -1804,20 +1377,6 @@ Contractor:
 Valuation: 25000.0
 Units: </description>
       <pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-097691-000-00-co</guid>
-      <title>[Portland] New Trash Enclosure **w/25-094177-CO**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5214805_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-097691-000-00-CO
-Issued: 2026-04-08
-Address: 6800 N CUTTER CIR, PORTLAND, OR
-Contractor: 
-Valuation: 65000.0
-Units: </description>
-      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2025-100088-000-00-co</guid>
@@ -1974,20 +1533,6 @@ Units: </description>
       <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2025-042030-000-00-co</guid>
-      <title>[Portland] PDOX - NEW DETACHED TRASH ENCLOSURE. **w/25-035340-CO, 25-042030-CO, 25-079748/51/54-CO**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5156860_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-042030-000-00-CO
-Issued: 2026-03-13
-Address: 3311 NE M L KING BLVD, PORTLAND, OR
-Contractor: 
-Valuation: 16439.0
-Units: </description>
-      <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2025-080185-000-00-co</guid>
       <title>[Portland] PDOX PS: RECONSTRUCTION OF LIKE FOR LIKE PARK SHELTER ON SLAB OF DAMAGED AND DEMOLISHED SHELTER.</title>
       <link>https://www.portlandmaps.com/detail/permit/5196579_did/</link>
@@ -2031,34 +1576,6 @@ Contractor:
 Valuation: 5941235.0
 Units: </description>
       <pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2022-148541-000-00-co</guid>
-      <title>[Portland] SINGLE PDF: NEW DETACHED TRASH ENCLOSURE ON NORTH-WEST OF EXISTING BUILDING. **W/ 22-148637 CO**</title>
-      <link>https://www.portlandmaps.com/detail/permit/4811128_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2022-148541-000-00-CO
-Issued: 2026-03-03
-Address: 3675 SW TROY ST, PORTLAND, OR
-Contractor: 
-Valuation: 25000.0
-Units: </description>
-      <pubDate>Tue, 03 Mar 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202508675</guid>
-      <title>[Bend] Trash enclosure permit for PRNC202507211</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202508675
-Issued: 2026-03-02
-Address: 63278 LYMAN PL, BEND, OR 97701
-Contractor: EMPIRE CONSTRUCTION &amp; DEV
-Valuation: 10250.0
-Units: </description>
-      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202507211</guid>
@@ -2116,20 +1633,6 @@ Contractor:
 Valuation: 205000.0
 Units: </description>
       <pubDate>Thu, 19 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2024-073913-000-00-co</guid>
-      <title>[Portland] SINGLE PDF - NEW DETACHED TRASH ENCLOSURE w/23-075926-CO</title>
-      <link>https://www.portlandmaps.com/detail/permit/5077207_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2024-073913-000-00-CO
-Issued: 2026-02-18
-Address: 2685 SE 119TH AVE, PORTLAND, OR
-Contractor: 
-Valuation: 1000.0
-Units: </description>
-      <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|portland|2024-062674-000-00-co</guid>
@@ -2216,35 +1719,6 @@ Units: </description>
       <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|bend|prnc202506953</guid>
-      <title>[Bend] The 2 Trash Enclosures on the South Parcel Tax Lot 800 are 1 story structures of type VB construction.
-Tech: Lori</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202506953
-Issued: 2026-02-02
-Address: 
-Contractor: CS CONSTRUCTION
-Valuation: 25951.0
-Units: </description>
-      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202506785</guid>
-      <title>[Bend] The 4 Trash Enclosures spread out on the North and South parcels are 1 story structures of Type VB construction.</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202506785
-Issued: 2026-02-02
-Address: 61071 SE NEW JOURNEY DR, BEND, OR 97702
-Contractor: CS CONSTRUCTION
-Valuation: 25951.0
-Units: </description>
-      <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|bend|prnc202503823</guid>
       <title>[Bend] Maintenance + Kayak and Bike Storage is a 1 story building of Type VB construction, located adjacent to the Clubhouse.
 ****Simp permit is: PRSIMP202504142*****JOC
@@ -2259,23 +1733,6 @@ Contractor: CS CONSTRUCTION
 Valuation: 92756.0
 Units: </description>
       <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202503821</guid>
-      <title>[Bend] The 2 Mail Kiosks, 12 box North parcel and 15 box South parcel, are 1 story structures of Type VB construction. 
-simp permit: PRSIMP202504142
-***Deferring Roof Truss &amp; Truss calculation and carports****JOC
-Tech: Lori D.</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: COMMERCIAL
-Score: 38
-Permit: PRNC202503821
-Issued: 2026-01-30
-Address: 61071 SE NEW JOURNEY DR, BEND, OR 97702
-Contractor: CS CONSTRUCTION
-Valuation: 38596.0
-Units: </description>
-      <pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202503820</guid>
@@ -2339,20 +1796,6 @@ Issued: 2026-01-20
 Address: 10421 N LOMBARD ST, PORTLAND, OR
 Contractor: 
 Valuation: 17542.0
-Units: </description>
-      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-051022-000-00-co</guid>
-      <title>[Portland] New Trash Enclosure **w/25-047631-CO &amp; 25-047633-MT**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5166266_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-051022-000-00-CO
-Issued: 2026-01-20
-Address: 10230 SE CHERRY BLOSSOM DR, PORTLAND, OR
-Contractor: 
-Valuation: 50000.0
 Units: </description>
       <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
     </item>
@@ -2573,20 +2016,6 @@ Contractor:
 Valuation: 88000.0
 Units: </description>
       <pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-061519-000-00-co</guid>
-      <title>[Portland] PDOX PS - NEW RETAINING WALLS WITH RAILING, AND SITE GRADING FOR MEMORIALS</title>
-      <link>https://www.portlandmaps.com/detail/permit/5177123_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-061519-000-00-CO
-Issued: 2025-11-21
-Address: 300 S TAYLORS FERRY RD, PORTLAND, OR
-Contractor: 
-Valuation: 35000.0
-Units: </description>
-      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
       <guid isPermaLink="false">OR|bend|prnc202507057</guid>
@@ -3321,20 +2750,6 @@ Units: </description>
       <pubDate>Wed, 30 Jul 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2024-103308-000-00-co</guid>
-      <title>[Portland] PDOX - NEW DETACHED TRASH ENCLOSURE **24-103306 CO, 24-103308 CO, 24-103311 MT ON SAME SET OF PLANS**</title>
-      <link>https://www.portlandmaps.com/detail/permit/5107725_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2024-103308-000-00-CO
-Issued: 2025-07-29
-Address: 3011 N LOMBARD ST, PORTLAND, OR
-Contractor: 
-Valuation: 23659.0
-Units: </description>
-      <pubDate>Tue, 29 Jul 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <guid isPermaLink="false">OR|portland|2025-013715-000-00-co</guid>
       <title>[Portland] UPS - MODULAR - Install prefabricated modular building for package sorting on existing concrete slab; includes associated site work *** w/25-013718-MT ***</title>
       <link>https://www.portlandmaps.com/detail/permit/5127342_did/</link>
@@ -3504,20 +2919,6 @@ Issued: 2025-06-27
 Address: 4941 NE 17TH AVE, PORTLAND, OR
 Contractor: 
 Valuation: 2800000.0
-Units: </description>
-      <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-029669-000-00-co</guid>
-      <title>[Portland] PDOX PS - NEW DETACHED TRASH ENCLOSURE w/25-027644-CO</title>
-      <link>https://www.portlandmaps.com/detail/permit/5143963_did/</link>
-      <description>Category: COMMERCIAL
-Score: 30
-Permit: 2025-029669-000-00-CO
-Issued: 2025-06-27
-Address: 7451 N HODGE AVE, PORTLAND, OR
-Contractor: 
-Valuation: 30000.0
 Units: </description>
       <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
     </item>
@@ -3740,18 +3141,667 @@ Units: </description>
       <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|portland|2024-007865-000-00-co</guid>
-      <title>[Portland] PDOX PS - NEW DETACHED TRASH ENCLOSURE w/24-007856-CO &amp; 24-010946-MT</title>
-      <link>https://www.portlandmaps.com/detail/permit/5008527_did/</link>
+      <guid isPermaLink="false">OR|bend|prnc202504080</guid>
+      <title>[Bend] Old Mill Shops Building "Y" permit for the trash enclosure ****SIMP - PRSIMP202302022****
+TECH: Margaret
+PE: Sean Q.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202504080
+Issued: 2025-06-03
+Address: 610 SW MILL A DR, BEND, OR 97702
+Contractor: Kirby Nagelhout Construction
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 03 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202503728</guid>
+      <title>[Bend] Old Mill Shops Building "Z" permit for the trash enclosure ****SIMP - PRSIMP202302022****
+TECH: Margaret
+PE: Sean Q.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202503728
+Issued: 2025-06-03
+Address: 610 SW MILL A DR, BEND, OR 97702
+Contractor: Kirby Nagelhout Construction
+Valuation: 
+Units: </description>
+      <pubDate>Tue, 03 Jun 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202501518</guid>
+      <title>[Bend] Installation of two art sculpture pieces in Discovery west park. One is a steel tree aprox 18' high &amp; weighing 450 lbs, the other is a 5-1/2' tall coyote on a basalt block, both to be anchored to small concrete footing.
+
+No lighting will be installed with the pieces.
+*no conditions/nothing expired*</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202501518
+Issued: 2025-05-29
+Address: 1315 NW DISCOVERY PARK DR, BEND, OR 97703
+Contractor: Hardway Fab Co LLC
+Valuation: 30000.0
+Units: </description>
+      <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-035773-000-00-co</guid>
+      <title>[Portland] GARDEN BROS CIRCUS - temporary circus tents, big top tent 157'x235', entrance tent 40'x40', assembled seating.  NO ANIMALS Event 5/29/25 - 6/1/25 ***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5150317_did/</link>
       <description>Category: COMMERCIAL
 Score: 30
-Permit: 2024-007865-000-00-CO
-Issued: 2025-06-04
-Address: 430 NE LLOYD BLVD, PORTLAND, OR
+Permit: 2025-035773-000-00-CO
+Issued: 2025-05-29
+Address: 1940 N VICTORY BLVD, PORTLAND, OR
 Contractor: 
-Valuation: 20000.0
+Valuation: 103928.0
 Units: </description>
-      <pubDate>Wed, 04 Jun 2025 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 29 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-012351-000-00-co</guid>
+      <title>[Portland] PDOX PS - DEVELOP PUBLIC PLAZA TO INCLUDE OVERHEAD FABRIC CANOPY, PLANTERS, TREES, DOG RUN, AND STORAGE CONTAINER. NEW PERIMETER FENCING WITH GATES TO BE REMAIN OPEN DURING PARK HOURS.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5125942_did/</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 2025-012351-000-00-CO
+Issued: 2025-05-28
+Address: 800 SW HARVEY MILK ST, PORTLAND, OR
+Contractor: 
+Valuation: 4000000.0
+Units: </description>
+      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-024333-000-00-co</guid>
+      <title>[Portland] SINGLE PDF: INSTALL CLEARANCE BAR, MENU AND ORDER POINT CANOPY FOR DRIVE THRU.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5138380_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-024333-000-00-CO
+Issued: 2025-05-28
+Address: 3171 N LOMBARD ST, PORTLAND, OR
+Contractor: 
+Valuation: 12000.0
+Units: </description>
+      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-006943-000-00-co</guid>
+      <title>[Portland] SINGLE PDF - NEW ABOVE GROUND FUEL STORAGE TANK CONNECTING TO EXISTING DISPENSING STATION. STORMWATER MANAGEMENT UPGRADES.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5120347_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-006943-000-00-CO
+Issued: 2025-05-21
+Address: 6000 SW RAAB RD, PORTLAND, OR
+Contractor: 
+Valuation: 400000.0
+Units: </description>
+      <pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-045147-000-00-co</guid>
+      <title>[Portland] BLUEPEARL ANIMAL CLINIC - TRASH - New covered trash enclosure *** w/24-039382-CO ***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5047282_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-045147-000-00-CO
+Issued: 2025-05-20
+Address: 3550 NE BROADWAY, PORTLAND, OR
+Contractor: 
+Valuation: 42000.0
+Units: </description>
+      <pubDate>Tue, 20 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-011084-000-00-co</guid>
+      <title>[Portland] PDOX PS: CONSTRUCT AN EGRESS WALKWAY AND FREESTANDING STORAGE STRUCTURE FOR OUTDOOR DECK. W 25-011077-CO.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5124619_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-011084-000-00-CO
+Issued: 2025-05-19
+Address: 4928 NE 11TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 60000.0
+Units: </description>
+      <pubDate>Mon, 19 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-011077-000-00-co</guid>
+      <title>[Portland] PDOX PS: CONSTRUCT NEW PATIO DECK, IN GROUND HOT TUB, FIRE PIT, FREESTANDING SAUNA STRUCTURE, OUTDOOR SHOWER, AND PREFAB GREENHOUSE&lt;120 SF. W 25-011084-CO.***Cesspool decommission required, call inspection #842 prior to concrete placement***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5124612_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-011077-000-00-CO
+Issued: 2025-05-19
+Address: 4928 NE 11TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 160000.0
+Units: </description>
+      <pubDate>Mon, 19 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-083347-000-00-co</guid>
+      <title>[Portland] PORT OF PORTLAND T6 - Flexible storage project including mill and inlay of B604/B605 throughway, mill and overlay of B606, pavement reconstruction around existing pump station, installation of catch basins and stormwater line, pavement striping, installation of new lighting on existing light poles, installation of new light pole, installation of new electrical duct bank, removal of existing transformers &amp; miscellaneous electrical equipment, installation of new transformers, and installation of bollard protection system for new transformers</title>
+      <link>https://www.portlandmaps.com/detail/permit/5086991_did/</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 2024-083347-000-00-CO
+Issued: 2025-05-15
+Address: 8101 N MARINE DR, PORTLAND, OR
+Contractor: 
+Valuation: 1140000.0
+Units: </description>
+      <pubDate>Thu, 15 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202402752</guid>
+      <title>[Bend] NEW CONSTRUCTION OF A TRASH ENCLOSURE &amp; BIKE SHELTER FOR PHASE I OF ROOTED HOME SIMPSON DEVELOPMENT. SITE IMPROVEMENTS ARE SUBMITTED UNDER A SEPARATE PERMIT (PRSIMP202307380). (needs addressing even if just to confirm correct parcel is primary - two were listed mpaule)</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202402752
+Issued: 2025-05-15
+Address: 215 SW 18TH ST, BEND, OR 97702
+Contractor: O'Brien &amp; Company
+Valuation: 5000.0
+Units: </description>
+      <pubDate>Thu, 15 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202502319</guid>
+      <title>[Bend] EAST TRASH ENCLOSURE &amp; BIKE SHELTER FOR PHASE VI . SITE IMPROVEMENTS ARE SUBMITTED UNDER A SEPARATE PERMIT (PRSIMP202307380).</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202502319
+Issued: 2025-05-13
+Address: 
+Contractor: 
+Valuation: 5000.0
+Units: </description>
+      <pubDate>Tue, 13 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202502318</guid>
+      <title>[Bend] WEST TRASH ENCLOSURE &amp; BIKE SHELTER FOR PHASE III. SITE IMPROVEMENTS ARE SUBMITTED UNDER A SEPARATE PERMIT (PRSIMP202307380).</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202502318
+Issued: 2025-05-13
+Address: 
+Contractor: 
+Valuation: 5000.0
+Units: </description>
+      <pubDate>Tue, 13 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-102676-000-00-co</guid>
+      <title>[Portland] SINGLE PDF:  NEW ONE-STORY METAL OFFICE BUILDING AND ASSOCIATED SITEWORKS.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5107077_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-102676-000-00-CO
+Issued: 2025-05-12
+Address: 6732 NE 47TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 350000.0
+Units: </description>
+      <pubDate>Mon, 12 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202501040</guid>
+      <title>[Bend] Tenant: DC Tower Only
+Tech: Darcy
+New 50-ft radio tower with antennas and new communications equipment room (pre-fabricated structure) for emergency communications.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202501040
+Issued: 2025-05-09
+Address: 61150 27TH ST, BEND, OR 97702
+Contractor: KEETON KING CONTRACTING LLC
+Valuation: 32000.0
+Units: </description>
+      <pubDate>Fri, 09 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-039382-000-00-co</guid>
+      <title>[Portland] BLUEPEARL ANIMAL CLINIC - New 17,562 square foot, two-story commercial building shell for future single tenant build out; includes site work and parking *** w/24-045147-CO *** MECHANICAL AND TI PERMITS TO BE SEPARATE ***</title>
+      <link>https://www.portlandmaps.com/detail/permit/5041295_did/</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 2024-039382-000-00-CO
+Issued: 2025-05-08
+Address: 3550 NE BROADWAY, PORTLAND, OR
+Contractor: 
+Valuation: 3730958.0
+Units: </description>
+      <pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202500830</guid>
+      <title>[Bend] Tenant: Public Works- Carports and Solar
+Tech: Darcy
+PE: Ethan
+Carports and Solar- Install 424.9kw solar on carports</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202500830
+Issued: 2025-05-06
+Address: 21051 NE TALUS PL, BEND, OR 97701
+Contractor: 
+Valuation: 736144.0
+Units: </description>
+      <pubDate>Tue, 06 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-099960-000-00-co</guid>
+      <title>[Portland] SINGLE PDF: BUILD NEW DETACHED OFFICE BUILDING WITH ACCESSIBLE CONCRETE RAMP ON EXISTING SITE WITH REPAIR SHOP. INCLUDES ASSOCIATED SITEWORKS.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5104266_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-099960-000-00-CO
+Issued: 2025-05-05
+Address: 6203 NE SANDY BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 150000.0
+Units: </description>
+      <pubDate>Mon, 05 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-027519-000-00-co</guid>
+      <title>[Portland] Providence Park - New concert and sporting event seating layouts.  Project is an Alteration of existing stadium.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5028938_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-027519-000-00-CO
+Issued: 2025-05-01
+Address: 1844 SW MORRISON ST, PORTLAND, OR
+Contractor: 
+Valuation: 100000.0
+Units: </description>
+      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202405871</guid>
+      <title>[Bend] An approximately 33,193 gross square foot (GSF) building to be used for a Goodwill Industries donation site and retail store. The hours of operation are generally 10 AM – 6 PM, with frequent donation deliveries.   The proposed development includes:
+
+• A 116-stall parking lot, including 4 accessible parking spaces, 2 being van accessible;
+• Site landscaping;
+• A pedestrian plaza;
+• Water, sewer, and stormwater system connections;
+• Loading facilities;
+• Donation drive-through aisles
+
+Site work has been submitted under SIMP permit application PRSIMP202403611 and infrastructure scope under permit application PRINF2024-03733.
+TECH: LORI</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 53
+Permit: PRNC202405871
+Issued: 2025-04-25
+Address: 63545 HUNNELL RD, BEND, OR 97703
+Contractor: Pence Contractors
+Valuation: 8462494.0
+Units: </description>
+      <pubDate>Fri, 25 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202500362</guid>
+      <title>[Bend] installation of bronze sculpture at 15th Street and Knott Road roundabout - request to expedite mpaule</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202500362
+Issued: 2025-04-25
+Address: 
+Contractor: 
+Valuation: 11000.0
+Units: </description>
+      <pubDate>Fri, 25 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202402340</guid>
+      <title>[Bend] Tenant: COB Public Works- Bike shelter &amp; trash enclosures
+Tech: Darcy
+This permit package consists of a new Bike shelter and Trash enclosure. The bike shelter is approximately 698sf single story covered structure for bicycle parking. The structure is constructed of steel posts and steel roof beams with metal wall panels and roof panels. The trash enclosure it approximately 210 sf single story, "open air" structure. 
+Structural with solar permit PREL202500829.
+
+the structural calculation for these structures should remain in the solar permit 
+PREL202500829.  This way they are filed in one location and revisions/modifications 
+will only need to be made under one permit.  This permit references the solar permit 
+(plans and calculations) as reference only.  Structural inspections should also remain 
+under the solar permit.  This permit PRNC202402340  still contains Land Use and 
+electrical items.</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202402340
+Issued: 2025-04-17
+Address: 21051 NE TALUS PL, BEND, OR 97701
+Contractor: KIRBY NAGELHOUT CONSTRUCTION C
+Valuation: 190000.0
+Units: </description>
+      <pubDate>Thu, 17 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-010646-000-00-co</guid>
+      <title>[Portland] SINGLE PDF - NEW 551 SF CONVERED TRASH ENCLOSURE WITH SINGLE SANITARTY DRAIN AND SCREENING. with 24- 093011-CO, 25-010644-CO AND  25-012861-MT</title>
+      <link>https://www.portlandmaps.com/detail/permit/5124173_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-010646-000-00-CO
+Issued: 2025-04-16
+Address: 16401 SE DIVISION ST, PORTLAND, OR
+Contractor: 
+Valuation: 200000.0
+Units: </description>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2025-018193-000-00-co</guid>
+      <title>[Portland] BES STEP - New Racking permit associated with new storage tent permitted under 23-055922-CO (permit required per building inspector).</title>
+      <link>https://www.portlandmaps.com/detail/permit/5132026_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2025-018193-000-00-CO
+Issued: 2025-04-15
+Address: 5001 N COLUMBIA BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 30000.0
+Units: </description>
+      <pubDate>Tue, 15 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-089761-000-00-co</guid>
+      <title>[Portland] SINGLE PDF INSTALLATION OF NEW DRA SKID UNIT ON NEW FOUNDATION **w/ 23-090824 MT**</title>
+      <link>https://www.portlandmaps.com/detail/permit/4975012_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2023-089761-000-00-CO
+Issued: 2025-04-10
+Address: 6565 NW ST HELENS RD, PORTLAND, OR
+Contractor: 
+Valuation: 40000.0
+Units: </description>
+      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2022-106867-000-00-co</guid>
+      <title>[Portland] BES STEP Project - MPG - Construction of concrete pad for new satellite boiler (this will be a DFS).</title>
+      <link>https://www.portlandmaps.com/detail/permit/4767495_did/</link>
+      <description>Category: COMMERCIAL
+Score: 35
+Permit: 2022-106867-000-00-CO
+Issued: 2025-04-09
+Address: 5001 N COLUMBIA BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 500000.0
+Units: </description>
+      <pubDate>Wed, 09 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202403136</guid>
+      <title>[Bend] The project proposes to develop an approximate 6,815 square foot AutoZone store on mostly 
+Parcel 4000. Parcel 1800 is encumbered with an existing Swalley District irrigation easement and 
+other public easements in almost its entirety. The subject site is currently commercially 
+developed land with an existing building and pavement.  A property line adjustment will be 
+completed separately by the Owner to support the proposed AutoZone use. In addition to the 
+new building, there will be parking, landscaping, lighting, pedestrian access, and circulation, 
+stormwater, and utility infrastructure improvements to serve the proposed use in accordance 
+with the city of Bend development codes and standards.  Normal hours of operation are typically 
+between 8:00am to 9:00pm seven days a week. Delivery hours vary, but typically occur once 
+during the midday hours of the middle of the week.
+TECH JULIE OConnor</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 48
+Permit: PRNC202403136
+Issued: 2025-04-08
+Address: 2940 N HWY 97 , BEND, OR 97703
+Contractor: Hanna Design Group
+Valuation: 1361210.0
+Units: </description>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202500523</guid>
+      <title>[Bend] Tenant: Public Works- Art Work Only
+Tech: Darcy
+Site Artwork Installation Only. There is no occupancy, no MEP components to this item. There are two separate structural designs/engineers; one for the superstructure and one for the substructure (foundation &amp; footing).</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202500523
+Issued: 2025-04-08
+Address: 21051 NE TALUS PL, BEND, OR 97701
+Contractor: 
+Valuation: 500000.0
+Units: </description>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-034865-000-00-co</guid>
+      <title>[Portland] PDOX PS - NEW ONE STORY CONVENIENCE STORE AND COFFEE SHOP WITH DRIVE UP WINDOW. ASSOCIATED SITEWORK AND GRADING TO CREATE GAS/DIESEL FILLING STATION. DETACHED TRASH ENCLOSURE &lt;120 SQFT. **W/23-034865/873/875-CO, 23-043209-MT**</title>
+      <link>https://www.portlandmaps.com/detail/permit/4917777_did/</link>
+      <description>Category: COMMERCIAL
+Score: 40
+Permit: 2023-034865-000-00-CO
+Issued: 2025-04-03
+Address: NE COLUMBIA BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 1229700.0
+Units: </description>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-097331-000-00-co</guid>
+      <title>[Portland] SINGLE PDF - NEW PREFAB STATE APPROVED STRUCTURE FOR SWITCHGEAR ENCLOSURE.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5101539_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-097331-000-00-CO
+Issued: 2025-04-03
+Address: 1925 SE 8TH AVE, PORTLAND, OR
+Contractor: 
+Valuation: 35917.0
+Units: </description>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202407501</guid>
+      <title>[Bend] Tenant: New warehouse- Bldg #6 (BLDG) 
+Tech: Darcy
+19,993 SF PEMB, Type VB Industrial/Commercial Warehouse Building. Include Spec TI spaces with office and restroom. Loading dock Building #6.
+SIMP: 202405970 (water meter under the SIMP permit)
+Foundation Only:</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 48
+Permit: PRNC202407501
+Issued: 2025-04-01
+Address: 63622 NE ANDESITE ST, BEND, OR 97701
+Contractor: SUNWEST BUILDERS
+Valuation: 1917928.49
+Units: </description>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202407500</guid>
+      <title>[Bend] Tenant: Juniper Ridge Bldg #8 (BLDG and TI)
+Tech: Darcy
+Phased Building Permit- 17,166 SF PEMB, Type VB Industrial/Commercial Warehouse Building
+Phase 1: Foundation Permit- 202406819 
+Phase 2: Building (this permit)
+**PRSIMP202405970
+PLSPR20240034: Land Use Approval, PRFR202404301, PRINF202405196, PRINF202401691</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 48
+Permit: PRNC202407500
+Issued: 2025-04-01
+Address: 63626 NE ANDESITE ST, BEND, OR 97701
+Contractor: SUNWEST BUILDERS
+Valuation: 1647981.47
+Units: </description>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-083613-000-00-co</guid>
+      <title>[Portland] SINGLE PDF - NEW LAUNDRY BUILDING, NEW ASPHALT AND UTILITY HOOKUPS FOR TWO RV PADS.</title>
+      <link>https://www.portlandmaps.com/detail/permit/4968581_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2023-083613-000-00-CO
+Issued: 2025-04-01
+Address: 9035 SE DIVISION ST, PORTLAND, OR
+Contractor: 
+Valuation: 20642.0
+Units: </description>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202405107</guid>
+      <title>[Bend] Upgrade an existing open area into a park- including good night lighting, a fire pit, , accsessable walkways, a barbecue area with a lattus roof, and a dining area with a roof.
+TECH: Julie</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 38
+Permit: PRNC202405107
+Issued: 2025-03-28
+Address: 1855 NE LOTUS DR, BEND, OR 97701
+Contractor: Morrison Construction LLC
+Valuation: 150000.0
+Units: </description>
+      <pubDate>Fri, 28 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2024-095292-000-00-co</guid>
+      <title>[Portland] TriMet - New temporary 8' x 10' manufactured container office to be used as guard shack with adjacent access gate.</title>
+      <link>https://www.portlandmaps.com/detail/permit/5099396_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2024-095292-000-00-CO
+Issued: 2025-03-27
+Address: 4421 NE COLUMBIA BLVD, PORTLAND, OR
+Contractor: 
+Valuation: 40000.0
+Units: </description>
+      <pubDate>Thu, 27 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-106518-000-00-co</guid>
+      <title>[Portland] PDOX - NEW METAL BUILDING FOR EQUIPMENT STORAGE, WITH OFFICE, BREAK ROOM, RESTROOM, MEZZANINE, AND ASSOCIATED SITE WORK. W/23-106521,523-CO</title>
+      <link>https://www.portlandmaps.com/detail/permit/4992546_did/</link>
+      <description>Category: COMMERCIAL
+Score: 35
+Permit: 2023-106518-000-00-CO
+Issued: 2025-03-20
+Address: NE HOLLAND ST, PORTLAND, OR
+Contractor: 
+Valuation: 657878.0
+Units: </description>
+      <pubDate>Thu, 20 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-106523-000-00-co</guid>
+      <title>[Portland] PDOX - NEW TANK FARM W/23-106518,521-co</title>
+      <link>https://www.portlandmaps.com/detail/permit/4992551_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2023-106523-000-00-CO
+Issued: 2025-03-20
+Address: NE HOLLAND ST, PORTLAND, OR
+Contractor: 
+Valuation: 110000.0
+Units: </description>
+      <pubDate>Thu, 20 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|portland|2023-106521-000-00-co</guid>
+      <title>[Portland] PDOX - NEW WASTE CONTAINMENT AREA W/23-106518,523-CO</title>
+      <link>https://www.portlandmaps.com/detail/permit/4992549_did/</link>
+      <description>Category: COMMERCIAL
+Score: 30
+Permit: 2023-106521-000-00-CO
+Issued: 2025-03-20
+Address: NE HOLLAND ST, PORTLAND, OR
+Contractor: 
+Valuation: 410000.0
+Units: </description>
+      <pubDate>Thu, 20 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202403976</guid>
+      <title>[Bend] BUILDING #10
+TECH: JULIE</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 43
+Permit: PRNC202403976
+Issued: 2025-03-13
+Address: 20715 ROLEN AVE, BEND, OR 97702
+Contractor: AM-1 ROOFING INC
+Valuation: 798451.2
+Units: </description>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202403967</guid>
+      <title>[Bend] Building #7
+TECH: Julie</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 43
+Permit: PRNC202403967
+Issued: 2025-03-13
+Address: 20715 ROLEN AVE, BEND, OR 97702
+Contractor: AM-1 ROOFING INC
+Valuation: 780096.0
+Units: </description>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202403972</guid>
+      <title>[Bend] Building #9
+TECH JULIE OConnor
+PE: Kendra Cole</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202403972
+Issued: 2025-03-13
+Address: 20715 ROLEN AVE, BEND, OR 97702
+Contractor: 
+Valuation: 411937.5
+Units: </description>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|bend|prnc202403968</guid>
+      <title>[Bend] Building #8
+TECH JULIE OConnor
+PE: Kendra Cole</title>
+      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
+      <description>Category: COMMERCIAL
+Score: 33
+Permit: PRNC202403968
+Issued: 2025-03-13
+Address: 20715 ROLEN AVE, BEND, OR 97702
+Contractor: 
+Valuation: 405600.0
+Units: </description>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
