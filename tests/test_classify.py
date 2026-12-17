@@ -102,6 +102,33 @@ class Tests(unittest.TestCase):
                 permit = classify_permit(p(desc=description, authoritative=True))
                 self.assertEqual((permit.qualifies, permit.classification, permit.score), (False, "OTHER", 0))
 
+    def test_portland_utility_scope_and_project_unit_counts(self):
+        infrastructure = (
+            "Phase 1 - Site infrastructure for 52-unit townhome development, including demolition, "
+            "grading, utility installation, and new private driveways *** Reviewed under 24-001234-RS in PDOX ***"
+        )
+        for scope in (
+            infrastructure,
+            "PDOX - New 8 FT tall wrought iron fence around existing substation",
+            "Single PDF - New chain link fence over 8 ft in height",
+            "Single PDF - New trash enclosoure",
+            "Single PDF - New concrete slab and anchorage for generator",
+        ):
+            with self.subTest(scope=scope):
+                self.assertFalse(classify_permit(p(desc=scope, use="Utility", authoritative=True)).qualifies)
+
+        for scope in (
+            "Pump station - New control building related to the remodel of an existing pump station",
+            "New chain link fence and storage building",
+            "New concrete slab for generator with a new office",
+            "New hydrogen refueling station anchored to a slab",
+            infrastructure.replace("utility installation", "utility installation, new dwellings"),
+        ):
+            with self.subTest(scope=scope):
+                self.assertTrue(classify_permit(p(desc=scope, use="Utility", authoritative=True)).qualifies)
+        self.assertTrue(classify_permit(p(desc=infrastructure, use="Utility", units=1, authoritative=True)).qualifies)
+        self.assertTrue(classify_permit(p(desc=infrastructure, use="Business", authoritative=True)).qualifies)
+
     def test_independent_new_buildings_keep_their_scope(self):
         for description in (
             "New warehouse with light poles and concrete generator pad",

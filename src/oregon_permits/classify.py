@@ -26,8 +26,9 @@ HARDSHIP_CONVERSION = re.compile(
 
 # The City's commercial layer includes standalone site permits. Match what
 # the permit opens with and retain any evidence of a primary building.
+PORTLAND_PREAMBLE = r"^(?:single pdf|(?:full )?pdox(?: ps)?)?[\s*:-]*"
 PORTLAND_SITE_SCOPE = re.compile(
-    r"^(?:single pdf|(?:full )?pdox(?: ps)?)?[\s*:-]*"
+    PORTLAND_PREAMBLE +
     r"(?:(?:installation of|install|construct|construction of|legalize|build)\s+)?"
     r"(?:(?:new|a|an|one|two|three|\(\d+\)|\d+)\s+){0,3}"
     r"(?:(?:outdoor|exterior|covered|cmu|detached|conex)\s+){0,2}"
@@ -38,6 +39,19 @@ PORTLAND_SITE_SCOPE = re.compile(
     r"canopy roof structure on existing posts|chemical containment canopy|"
     r"(?:electric vehicle|ev) charging stations?)\b",
     re.I,
+)
+PORTLAND_UTILITY_SCOPE = re.compile(
+    PORTLAND_PREAMBLE +
+    r"(?:(?:install|construct|build) )?(?:new )?"
+    r"(?:(?:\d+ (?:ft|foot|feet) (?:tall |high )?)?(?:(?:wrought iron|chain[- ]link) )?fences?|"
+    r"trash encloso?ure|concrete slab(?: and anchorage)? (?:for|with) (?:a )?(?:new )?generator)\b",
+    re.I,
+)
+PORTLAND_TOWNHOME_SITE = re.compile(
+    r"(?:^| - )site infrastructure for \d+[- ]unit townhome development, including "
+    r"(?=[^*]*\b(?:grading|utility installation)\b)"
+    r"(?:(?:demolition|grading|utility installation|new private driveways|and)[, ]+)+"
+    r"\*+ reviewed under \d{2}-\d{6}-RS(?: in pdox)?\s*\**$", re.I,
 )
 PORTLAND_BUILDING = re.compile(
     r"\b(?:buildings?|bldgs?|offices?|houses?|apartments?|residences?|sfd|warehouses?|"
@@ -98,7 +112,13 @@ NON_NEW = re.compile(
     re.I,
 )
 
-def _portland_site_only(scope: str, permit_number: str) -> bool:
+def _portland_site_only(scope: str, permit_number: str, use: str) -> bool:
+    if use.strip().casefold() == "utility":
+        if PORTLAND_UTILITY_SCOPE.match(scope) and not PORTLAND_BUILDING.search(scope):
+            return True
+        site = PORTLAND_TOWNHOME_SITE.search(scope)
+        if site and not PORTLAND_BUILDING.search(scope[:site.start()]):
+            return True
     if PORTLAND_SITE_SCOPE.match(scope) and not PORTLAND_BUILDING.search(scope):
         return True
     # A separate CO number in the linked-permit note identifies the building
@@ -140,7 +160,7 @@ def classify_permit(p: Permit) -> Permit:
         if SIGN_ONLY.fullmatch(scope) or HARDSHIP_CONVERSION.fullmatch(scope):
             return _other(p)
         if (p.jurisdiction == "Portland" and authoritative_construction and report_kind == "commercial"
-                and not p.units and _portland_site_only(scope, p.permit_number)):
+                and not p.units and _portland_site_only(scope, p.permit_number, use)):
             return _other(p)
         if (p.jurisdiction == "Bend" and use.casefold() == "commercial or industrial"
                 and _bend_inspection_only(scope, p.permit_number)):
