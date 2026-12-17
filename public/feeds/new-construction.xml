@@ -75,6 +75,20 @@ Units: </description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-123094-dw</guid>
+      <title>[Salem] NSFD 3BED/2.5BATH NSFR Lot 615, East Park Phase 6</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1230755&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-123094-DW
+Issued: 2026-12-16
+Address: 487 PIETRO ST NE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|salem|26-122304-dw</guid>
       <title>[Salem] NDUP 6BED/6BATH LOT 26 JACKSON RIDGE</title>
       <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1229865&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
@@ -3787,20 +3801,6 @@ Units: 1</description>
       <description>Category: MULTIFAMILY
 Score: 40
 Permit: 2025-068025-000-00-RS
-Issued: 2026-11-04
-Address: SE CLAYBOURNE ST, PORTLAND, OR
-Contractor: 
-Valuation: 143390.0
-Units: 1</description>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2025-068021-000-00-rs</guid>
-      <title>[Portland] FULL PDOX 3 BUILDINGS OF 4 UNIT TOWN HOUSES FOR A TOTAL OF 12 UNITS.  BUILDING B UNIT 7.  SHARED LOT/ 2 STORY/ NO GARAGE/ FLAT LOT/ COMPLEX/ W/ 25-067998/8005/09/12/14/19/21/25/27/33/35/42-RS W/25-068048-SD  *ADDED ELECTRICAL,PLUMBING AND MECHANICAL*</title>
-      <link>https://www.portlandmaps.com/detail/permit/5183885_did/</link>
-      <description>Category: MULTIFAMILY
-Score: 40
-Permit: 2025-068021-000-00-RS
 Issued: 2026-11-04
 Address: SE CLAYBOURNE ST, PORTLAND, OR
 Contractor: 

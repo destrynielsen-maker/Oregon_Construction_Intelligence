@@ -61,6 +61,20 @@ Units: </description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <guid isPermaLink="false">OR|salem|26-123094-dw</guid>
+      <title>[Salem] NSFD 3BED/2.5BATH NSFR Lot 615, East Park Phase 6</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1230755&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-123094-DW
+Issued: 2026-12-16
+Address: 487 PIETRO ST NE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-003818-dwl</guid>
       <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-03&amp;EndDate=2026-12-17&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
@@ -3772,20 +3786,6 @@ Contractor:
 Valuation: 203333.0
 Units: 1</description>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|portland|2026-008912-000-00-rs</guid>
-      <title>[Portland] FULL PDOX - 6 OF 6 UNIT COTTAGE CLUSTER ON SHARED LOT TO BE DIVIDED BY FUTURE MHLD/ NO GARAGE/ 2 STORY/ FLAT LOT/ COMPLEX/ *** ET PT MT INCLUDED*** SEE 26 000775 000 00 RS RS FOR DEMO.  W/ 26-008904/07/09/10/11/12 RS &amp; 26-008914 SD***CESSPOOL DECOMM/842 REQUIRED PRIOR TO FOOTING/FOUNDATION INSECTIONS. Septic Decommissioning Required.  Call for Inspection 842.</title>
-      <link>https://www.portlandmaps.com/detail/permit/5230231_did/</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 2026-008912-000-00-RS
-Issued: 2026-10-15
-Address: 7420 N HURON AVE, PORTLAND, OR
-Contractor: 
-Valuation: 230134.0
-Units: 1</description>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
