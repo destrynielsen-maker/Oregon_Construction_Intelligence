@@ -5,6 +5,7 @@ from pathlib import Path
 from .classify import classify_permit
 from .collectors import COLLECTORS
 from .collectors.base import SourceAccessHold
+from .collectors.hermiston import restore_reported_units
 from .dashboard import write_public_data
 from .hermiston_planning import reviewed_snapshot as hermiston_snapshot
 from .hermiston_planning import write_planning as write_hermiston_planning
@@ -163,8 +164,9 @@ def run(root: Path) -> dict:
             result=collector.collect(); total+=len(result.permits); qualified=0
             for p in result.permits:
                 old=existing.get(p.key)
-                # New Hermiston collection never rewrites accepted historical evidence.
+                # Preserve the original report and observation dates, even on an enrichment.
                 if old and p.jurisdiction == collector.name == 'Hermiston':
+                    restore_reported_units(old, p)
                     classify_permit(p); qualified+=int(p.qualifies)
                     continue
                 p = _preserve_bend_recovery_observation(p,old,generated)

@@ -1,10 +1,11 @@
 import unittest
+from copy import deepcopy
 from datetime import date
 from types import SimpleNamespace
 from unittest.mock import patch
 
 from oregon_permits.classify import classify_permit
-from oregon_permits.collectors.hermiston import HermistonCollector
+from oregon_permits.collectors.hermiston import HermistonCollector, restore_reported_units
 
 
 def blank_page(entries):
@@ -36,6 +37,30 @@ class HermistonTests(unittest.TestCase):
         page = SimpleNamespace(extract_text=lambda **_: blank_page(rows))
         with patch("oregon_permits.collectors.hermiston.PdfReader", return_value=SimpleNamespace(pages=[page])):
             return self.c._parse(b"%PDF-fake", "https://www.hermiston.gov/sample.pdf", month or self.month, today)
+
+    def test_typed_apartment_units_are_specific_to_one_issued_permit(self):
+        title = '3 STORY APARTMENT COMPLEX- 12 Type "G" UNITS'
+        descriptions = (title, '3-STORY APARTMENT COMPLEX BUILDING', title + ' AND 6 TYPE "H" UNITS',
+                        '3 STORY APARTMENT COMPLEX- TYPE "G" UNITS', '12 TYPE "G" UNITS ACROSS TWO APARTMENTS')
+        rows, _ = self.parse([entry(f"407-26-{index:06d}-STR", "Multi-family", desc=description)
+                              for index, description in enumerate(descriptions, 1)])
+        self.assertEqual([r.units for r in rows], [12, None, None, None, None])
+        current = rows[0]
+        for change in ("address", "source_url", "permit_number", "issued_date", "project_name", "digest", "valid"):
+            stored = deepcopy(current)
+            stored.units = None
+            if change == "digest":
+                stored.raw["report_sha256"] = "1" * 64
+            elif change != "valid":
+                setattr(stored, change, "changed")
+            before = stored.to_dict()
+            restore_reported_units(stored, current)
+            if change == "valid":
+                before.update(units=12)
+            self.assertEqual(before, stored.to_dict())
+        stored.units = 11
+        restore_reported_units(stored, current)
+        self.assertEqual(stored.units, 11)
 
     def test_primary_only_and_ccb_role_not_assigned(self):
         rows, newest = self.parse([
