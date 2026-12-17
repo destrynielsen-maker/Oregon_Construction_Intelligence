@@ -87,6 +87,57 @@ class Tests(unittest.TestCase):
             with self.subTest(description=description):
                 self.assertTrue(classify_permit(p(desc=description)).qualifies)
 
+    def test_portland_commercial_site_permits_retain_no_primary_building_score(self):
+        for description in (
+            "PDOX - NEW EXTERIOR CONCRETE PAD AND ANCHORAGE FOR BACKUP GENERATOR.",
+            "SINGLE PDF - (2) NEW SHIPPING CONTAINERS FOR STORAGE.",
+            "PDOX PS - NEW ROOF COVER OVER EXISTING TRASH ENCLOSURE",
+            "Install new light poles for baseball and football fields",
+            "Install 3 EV charging stations in existing parking lot",
+            "New covered seating deck for food carts",
+            "Campus - New 300 sf bike hub structure to serve new residence hall *** w/26-009999-CO",
+            "Yards - relocating trash enclosure to serve existing building **submitted w. 26-009999-CO",
+        ):
+            with self.subTest(description=description):
+                permit = classify_permit(p(desc=description, authoritative=True))
+                self.assertEqual((permit.qualifies, permit.classification, permit.score), (False, "OTHER", 0))
+
+    def test_independent_new_buildings_keep_their_scope(self):
+        for description in (
+            "New warehouse with light poles and concrete generator pad",
+            "Install new light poles and construct a new office building",
+            "New concrete pad and equipment for industrial processing plant",
+            "New shipping containers for storage and new fire station building",
+            "New apartment building - New bike hub structure to serve new residence hall *** w/26-009999-CO",
+            "Convert AGE permit EX-AGE to a temporary hardship dwelling and build new store",
+        ):
+            with self.subTest(description=description):
+                permit = classify_permit(p(desc=description, authoritative=True))
+                self.assertTrue(permit.qualifies)
+        units = p(desc="New generator pad", units=12, authoritative=True)
+        self.assertEqual(classify_permit(units).classification, "MULTIFAMILY")
+
+    def test_bend_inspection_records_and_originals_are_distinct(self):
+        for scope, qualifies in (
+            ("THIS IS A CLONED PERMIT - USE THIS ONE FOR SCHEDULING INSPECTIONS. "
+             "Please refer to the permit PRNC900001 for plans.", False),
+            ("This is a cloned permit for the purposes of inspections only. Original permit PRNC900001.", False),
+            ("For inspections only, created separate permit for trash enclosure.", False),
+            ("THIS IS A CLONED PERMIT - USE THIS ONE FOR THE PLANS AND DOCUMENTS. INSPECTIONS. "
+             "Please refer to the permit PRNC900001 FOR SCHEDULING AND APPROVING INSPECTIONS.", True),
+            ("This is a cloned permit for the purposes of inspections only. Original permit PRNC900002.", True),
+            ("Plans reviewed under this permit. PRNC900001 is a cloned permit for inspections only.", True),
+        ):
+            with self.subTest(scope=scope):
+                permit = p(number="PRNC900002", use="Commercial or Industrial", desc="New hotel. " + scope)
+                permit.jurisdiction = "Bend"
+                self.assertEqual(classify_permit(permit).qualifies, qualifies)
+
+        house = p(number="PRNC900010", use="Townhome", kind="residential",
+                  desc="New townhome on Lot 2 (clone). Plans reviewed under PRNC900009.")
+        house.jurisdiction = "Bend"
+        self.assertEqual(classify_permit(house).classification, "MULTIFAMILY")
+
     def test_authoritative_new_structure_qualifies(self):
         x=p(number="26-222223-000-00-RS",work="New Structure",use="R-3",desc="Residence",kind="residential",authoritative=True)
         classify_permit(x)

@@ -16,6 +16,50 @@ EXCLUDE_USE = re.compile(r"\b(garage/carport|accessory dwelling|adu\b|shed\b)", 
 DERIVATIVE = re.compile(r"-(?:DFS|REV)-", re.I)
 PORTLAND_ACCESSORY_TYPES = {"accessory structure", "decks, fences, retaining walls"}
 
+# Issued structural registers can label a sign, a change to an existing
+# permission, or a separate fire-system permit as "New".
+SIGN_ONLY = re.compile(r"(?:install )?(?:new )?(?:(?:monument|wall|freestanding) )?signs?\.?", re.I)
+HARDSHIP_CONVERSION = re.compile(
+    r"convert (?:an? )?(?:existing )?age permit(?: [\w#-]+)? to (?:a )?temporary hardship dwelling"
+    r"(?: - (?!.*(?:\b(?:and|new|construct|plus|with)\b|[&+/])).*)?\.?", re.I,
+)
+
+# The City's commercial layer includes standalone site permits. Match what
+# the permit opens with and retain any evidence of a primary building.
+PORTLAND_SITE_SCOPE = re.compile(
+    r"^(?:single pdf|(?:full )?pdox(?: ps)?)?[\s*:-]*"
+    r"(?:(?:installation of|install|construct|construction of|legalize|build)\s+)?"
+    r"(?:(?:new|a|an|one|two|three|\(\d+\)|\d+)\s+){0,3}"
+    r"(?:(?:outdoor|exterior|covered|cmu|detached|conex)\s+){0,2}"
+    r"(?:(?:roof(?: cover)? (?:over|for) (?:existing )?)?(?:trash|garbage) enclosures?|"
+    r"generator pads?|concrete pads?(?=.*\b(?:generators?|transformers?|equipment|tanks?|chillers?)\b)|"
+    r"(?:shipping|cargo) containers? for storage|light poles?|retaining walls?|"
+    r"(?:\d+ sf )?covered patio structure for seating for existing business|covered seating deck|"
+    r"canopy roof structure on existing posts|chemical containment canopy|"
+    r"(?:electric vehicle|ev) charging stations?)\b",
+    re.I,
+)
+PORTLAND_BUILDING = re.compile(
+    r"\b(?:buildings?|bldgs?|offices?|houses?|apartments?|residences?|sfd|warehouses?|"
+    r"facility|stores?|retail|dwellings?|plant|shops?|shell|foundations?|restrooms?|"
+    r"garage|shelter|clinic|school|classrooms?|hospital|hotel|restaurant|gym|church|daycare|library|"
+    r"factory|labs?|hangars?|barns?|duplex|townhomes?|townhouses?|condos?|residential|commercial)\b",
+    re.I,
+)
+PORTLAND_RELATED_SCOPE = re.compile(
+    r"(?:^| - )(?:new|relocating) (?:\d+ sf )?(?:bike hub structure|trash enclosure) "
+    r"to serve (?:new|existing) (?:residence hall|building)\s*\*{2,}[^*]*?\b(\d{2}-\d{6})-CO\b",
+    re.I,
+)
+
+# Bend also calls independent homes built from shared plans "clones".
+# Only an inspection instruction pointing to another permit is evidence.
+BEND_INSPECTION_COPY = re.compile(
+    r"\bthis is a cloned permit(?: for the purposes? of inspections? only|"
+    r" - use this one for scheduling inspections?)\b.{0,100}\b"
+    r"(?:original permit|refer to the permit) (PRNC\d+)\b", re.I,
+)
+
 # Match the work being permitted at the beginning of the description. A new
 # primary building may mention the same features later in its project scope.
 EUGENE_SECONDARY_WORK = re.compile(
@@ -54,6 +98,24 @@ NON_NEW = re.compile(
     re.I,
 )
 
+def _portland_site_only(scope: str, permit_number: str) -> bool:
+    if PORTLAND_SITE_SCOPE.match(scope) and not PORTLAND_BUILDING.search(scope):
+        return True
+    # A separate CO number in the linked-permit note identifies the building
+    # served by this permit. Preserve a primary structure in the work itself.
+    related = PORTLAND_RELATED_SCOPE.search(scope)
+    if not related or PORTLAND_BUILDING.search(scope[:related.start()]):
+        return False
+    return not permit_number.startswith(("20" + related[1], related[1]))
+
+
+def _bend_inspection_only(scope: str, permit_number: str) -> bool:
+    inspection_copy = BEND_INSPECTION_COPY.search(scope)
+    if inspection_copy and inspection_copy[1].upper() != permit_number.upper():
+        return True
+    return "for inspections only, created separate permit for trash enclosure" in scope.casefold()
+
+
 def classify_permit(p: Permit) -> Permit:
     raw = p.raw or {}
     work = str(raw.get("work_proposed") or "")
@@ -70,6 +132,19 @@ def classify_permit(p: Permit) -> Permit:
 
     if raw.get("source_accessory_structure") is True or DERIVATIVE.search(p.permit_number) or EXCLUDE_USE.search(use):
         return _other(p)
+
+    if p.state == "OR":
+        if p.permit_number.strip().upper().endswith("-FIRE") or (p.permit_type or "").strip().casefold() == "fire":
+            return _other(p)
+        scope = " ".join(desc.split())
+        if SIGN_ONLY.fullmatch(scope) or HARDSHIP_CONVERSION.fullmatch(scope):
+            return _other(p)
+        if (p.jurisdiction == "Portland" and authoritative_construction and report_kind == "commercial"
+                and not p.units and _portland_site_only(scope, p.permit_number)):
+            return _other(p)
+        if (p.jurisdiction == "Bend" and use.casefold() == "commercial or industrial"
+                and _bend_inspection_only(scope, p.permit_number)):
+            return _other(p)
 
     # Eugene reports the actual work independently from the existing use.
     # "New" windows, signs, equipment and decks can all be alterations.
