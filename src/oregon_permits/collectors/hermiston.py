@@ -15,6 +15,30 @@ from .base import CollectionResult, new_session
 from ..models import Permit
 
 
+# This is a single building's count. Do not use stories, plan labels or a site total.
+TYPED_APARTMENTS = re.compile(
+    r'\d+[- ]story apartment complex\s*-\s*([1-9]\d{0,3}) type "[a-z]" units\.?', re.I
+)
+
+
+def restore_reported_units(old: Permit, observed: Permit) -> None:
+    """Fill an absent count only from the identical official page and permit."""
+    if old.units is not None or not observed.units or old.key != observed.key:
+        return
+    raw = old.raw or {}
+    if (not raw.get("source_issued_validated") or not raw.get("source_page")
+            or not re.fullmatch(r"[a-f0-9]{64}", raw.get("report_sha256") or "")
+            or old.raw != observed.raw):
+        return
+    fields = ("source_url", "address", "issued_date", "project_name", "building_use", "status")
+    if any(getattr(old, k) != getattr(observed, k) for k in fields):
+        return
+    match = TYPED_APARTMENTS.fullmatch(old.project_name or "")
+    if (old.jurisdiction == "Hermiston" and old.status == "Issued" and old.building_use == "Multi-family"
+            and match and int(match[1]) == observed.units):
+        old.units = observed.units
+
+
 class HermistonCollector:
     name = "Hermiston"
     source_url = "https://www.hermiston.gov/commdev/page/issued-structural-permits-permits-archive"
@@ -162,6 +186,8 @@ class HermistonCollector:
                     if not re.search(r"\b(?:multi[ -]?family|apartments?|condominiums?|townhomes?|duplex|triplex|fourplex)\b", description, re.I):
                         continue
                     reported_units = re.search(r"\b(\d+)\s*[- ]\s*(?:dwelling\s+)?units?\b", description, re.I)
+                    if not reported_units:
+                        reported_units = TYPED_APARTMENTS.fullmatch(description)
                     if reported_units:
                         units = int(reported_units[1])
                 elif not (

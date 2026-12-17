@@ -14,7 +14,8 @@ jobs:
   source:
     if: >-
       github.head_ref == 'independent/hermiston-production' ||
-      (github.head_ref == 'collector/hermiston-primary-structural' && github.event.pull_request.head.repo.full_name == github.repository)
+      ((github.head_ref == 'collector/hermiston-primary-structural' || github.head_ref == 'fix/hermiston-unit-evidence') &&
+      github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -37,7 +38,7 @@ jobs:
           from pathlib import Path
           from tempfile import TemporaryDirectory
           from unittest.mock import patch
-          import shutil, json
+          import csv, shutil, json, xml.etree.ElementTree as ET
           from oregon_permits import pipeline
           from oregon_permits.collectors.hermiston import HermistonCollector
           from oregon_permits.storage import load_permits
@@ -49,6 +50,17 @@ jobs:
           assert len({p.key for p in observed.permits})==len(observed.permits)
           assert len({p.raw['report_period_start'] for p in observed.permits})>=2
           controls = {p.permit_number: p for p in observed.permits}
+          corrected = set()
+          if '${{ github.head_ref }}' == 'fix/hermiston-unit-evidence':
+              for number, site in [('407-26-000289-STR', '957'), ('407-26-000294-STR', '941')]:
+                  p = controls[number]
+                  assert p.address.startswith(site+' E DIAGONAL BLVD,') and p.issued_date=='2026-11-04'
+                  assert p.units == 12 and p.classification=='MULTIFAMILY' and not p.contractor
+                  assert p.raw['report_sha256']=='40adfedbd68f0488647a06b83492f8c598da781de207f72cfd6a5f4895b41ab1'
+                  assert p.source_url.endswith('/november_2026.pdf#page=1')
+                  corrected.add(p.key)
+              assert controls['407-26-000304-STR'].units is None
+              assert controls['407-26-000295-STR'].units == 12
           residences = {'407-26-000290-STR', '407-26-000293-STR'}
           if '${{ github.head_ref }}' == 'collector/hermiston-primary-structural':
               assert all(controls[number].issued_date == '2026-09-23' for number in residences)
@@ -60,6 +72,10 @@ jobs:
               root=Path(tmp)
               shutil.copytree('data',root/'data')
               shutil.copytree('public',root/'public')
+              def feeds():
+                  return {p.name: {i.findtext('guid'):i.findtext('pubDate') for i in ET.parse(p).findall('./channel/item')}
+                          for p in (root/'public/feeds').glob('*.xml')}
+              before_rss=feeds()
               old=load_permits(root/'data/permits.json')
               prior=json.loads((root/'public/data/permits.json').read_text())
               def rows(x):
@@ -72,7 +88,25 @@ jobs:
                   second=pipeline.run(root)
                   repeated=load_permits(root/'data/permits.json')
               assert set(old)<=set(after)
-              assert all(old[k].to_dict()==after[k].to_dict() for k in old)
+              assert all(old[k].to_dict()==after[k].to_dict() for k in old.keys()-corrected)
+              if corrected:
+                  assert len(corrected)==2 and len(before_rss)==5 and before_rss==feeds()
+                  for key in corrected:
+                      assert old[key].units is None and after[key].units==12
+                      assert {**old[key].to_dict(), 'units':12, 'score':old[key].score+5}==after[key].to_dict()
+                  for name in ['permits','scout-hermiston']:
+                      path=root/'public/data'/name
+                      public=rows(json.loads(path.with_suffix('.json').read_text()))
+                      with path.with_suffix('.csv').open(encoding='utf-8-sig', newline='') as f:
+                          exported=list(csv.DictReader(f))
+                      for table in [public, exported]:
+                          hits=[row for row in table if Permit.from_dict(row).key in corrected]
+                          assert len(hits)==2 and all(int(row['units'])==12 for row in hits)
+                  with patch.object(pipeline,'COLLECTORS',[c]),patch.object(c,'collect',side_effect=TimeoutError('control')):
+                      failure=pipeline.run(root)
+                  assert failure['sources'][0]['status'] in {'error','degraded'}
+                  assert load_permits(root/'data/permits.json')==after and feeds()==before_rss
+                  print('Verified two 12-unit cases, both exports, five RSS feeds and timeout retention.')
               additions={p.key for p in observed.permits}-set(old)
               assert set(after)-set(old)==additions
               assert published==previous|additions
