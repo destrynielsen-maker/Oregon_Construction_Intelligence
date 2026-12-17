@@ -56,6 +56,36 @@ def xlsx():
 
 
 class AuthorizedImportTest(unittest.TestCase):
+    def test_new_work_is_not_always_a_new_building(self):
+        # Synthetic mixed register. All seven rows are issued and reviewed.
+        # Only three authorize a primary building.
+        data = (
+            b"Permit ID,Issue Date,Type,Work,Use,Site,Scope\n"
+            b"T1-STR,2026-11-02,Commercial Structural,New,Commercial,1 Example St,Signs\n"
+            b"T2-STR,2026-11-03,Residential Structural,New,Single Family Dwelling,2 Example St,"
+            b"Convert AGE permit EXAMPLE-AGE to a temporary hardship dwelling - Example Lot\n"
+            b"T3-FIRE,2026-11-04,Fire,New,Commercial,3 Example St,Install system for new warehouse\n"
+            b"T4-FIRE,2026-11-05,Commercial Structural,New,Commercial,4 Example St,Office sprinklers\n"
+            b"T5-STR,2026-11-06,Residential Structural,New,Single Family Dwelling,5 Example St,New SFD\n"
+            b"T6-STR,2026-11-07,Commercial Structural,New,Commercial,6 Example St,New office with signs\n"
+            b"T7-STR,2026-11-08,Commercial Structural,New,Commercial,7 Example St,New fire station\n"
+        )
+        profile = manifest(data, expected_rows=7, issuers={}, fixed_issuer="Baker City",
+                           issued_only=True, columns={
+                               "permit_number": "Permit ID", "issued_date": "Issue Date", "permit_type": "Type",
+                               "work_type": "Work", "building_use": "Use", "address": "Site", "description": "Scope",
+                           })
+        out = preview(data, profile, {}, TODAY)
+        self.assertEqual((out["inspected"], len(out["additions"]), out["rejected"]), (7, 7, []))
+        permits = [Permit.from_dict(row) for row in out["additions"]]
+        self.assertEqual({r.permit_number: r.classification for r in permits if r.qualifies}, {
+            "T5-STR": "SINGLE_FAMILY", "T6-STR": "COMMERCIAL", "T7-STR": "COMMERCIAL",
+        })
+        self.assertTrue(all(r.classification == "OTHER" and r.score == 0 for r in permits if not r.qualifies))
+        replay = preview(data, profile, {r.key: r for r in permits}, TODAY)
+        self.assertCountEqual(replay["unchanged_ids"], [r.key for r in permits])
+        self.assertEqual((replay["additions"], replay["corrections"]), ([], []))
+
     def test_issuance_window_replay_and_roles(self):
         data = HEADER + ROW + ROW
         profile = manifest(data, expected_rows=2)
