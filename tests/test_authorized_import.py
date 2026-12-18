@@ -76,6 +76,18 @@ class AuthorizedImportTest(unittest.TestCase):
                 self.assertEqual((replay["additions"], replay["corrections"]), ([], []))
                 self.assertEqual(replay["rejected"], out["rejected"])
 
+    def test_countywide_programs_preserve_the_verified_service_area(self):
+        for code, county in (("124", "Baker County"), ("489", "Union County")):
+            with self.subTest(county=county):
+                data = HEADER + ROW.replace(b"124-", code.encode() + b"-").replace(b"Baker City,", b"Area,")
+                out = preview(data, manifest(data, issuers={"Area": county}), {}, TODAY)
+                self.assertEqual(out["rejected"], [])
+                self.assertEqual([p["jurisdiction"] for p in out["additions"]], [county])
+                for other in ("489" if code == "124" else "124", "879"):
+                    wrong = data.replace(code.encode() + b"-26-", other.encode() + b"-26-")
+                    result = preview(wrong, manifest(wrong, issuers={"Area": county}), {}, TODAY)
+                    self.assertEqual((len(result["rejected"]), result["additions"]), (1, []))
+
     def test_fixed_issuer_conflict_and_unrelated_issuer(self):
         data = xlsx("879-26-000001-DWL")
         profile = manifest(data, layout="xlsx", sheet="Issued", issuers=None,
