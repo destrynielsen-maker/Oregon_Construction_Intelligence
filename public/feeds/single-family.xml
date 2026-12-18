@@ -5,112 +5,28 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
-      <guid isPermaLink="false">OR|salem|26-107664-dw</guid>
-      <title>[Salem] NSFD 4BED/2BATH New Single Family Dwelling</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1213549&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|redmond|711-26-002158-dwl</guid>
+      <title>[Redmond] NEW SFD 1916 SQ FT DWL W/ 648 SQ FT GARAGE AND 74 SQ FT PORCH/COVERED PATIO (3 BED/2 BATH)</title>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-04&amp;EndDate=2026-12-18&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
       <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-107664-DW
+Score: 20
+Permit: 711-26-002158-DWL
 Issued: 2026-12-17
-Address: 3769 CROISAN CREEK RD S, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
+Address: 2460 NW 23RD LP REDMOND, OR 97756
+Contractor: LENNAR NORTHWEST LLC
+Valuation: 385746.04
+Units: 1</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|salem|26-121206-dw</guid>
-      <title>[Salem] NSFD 4BED/3.5BATH New SFR 2748 SF, Garage 529 SF, Entryway 147 SF, Patio 188 SF</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227530&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|salem|26-123095-dw</guid>
+      <title>[Salem] NSFD 4BED/2.5BATH NSFR Lot 616</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1230756&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-121206-DW
+Permit: 26-123095-DW
 Issued: 2026-12-17
-Address: 1916 ORCHARD RIDGE RD SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-121287-dw</guid>
-      <title>[Salem] NSFD 3BED/2.5BATH Lot 589</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227615&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-121287-DW
-Issued: 2026-12-17
-Address: 465 REDMOND ST NE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-121289-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH Lot 590</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227617&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-121289-DW
-Issued: 2026-12-17
-Address: 461 REDMOND ST NE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118300-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 12</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224562&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118300-DW
-Issued: 2026-12-17
-Address: 2674 SOAPSTONE AV SE, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118310-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH SORRENTO ESTATES LOT 31</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224572&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118310-DW
-Issued: 2026-12-17
-Address: 6178 EVANGELISTA ST S, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-118312-dw</guid>
-      <title>[Salem] NSFD 4BED/2.5BATH SORRENTO ESTATES LOT 30</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224574&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-118312-DW
-Issued: 2026-12-17
-Address: 6168 EVANGELISTA ST S, Salem, OR
-Contractor: 
-Valuation: 
-Units: </description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|salem|26-116071-dw</guid>
-      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 11</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1222258&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 26-116071-DW
-Issued: 2026-12-17
-Address: 2682 SOAPSTONE AV SE, Salem, OR
+Address: 491 PIETRO ST NE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
@@ -131,17 +47,129 @@ Units: </description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <guid isPermaLink="false">OR|salem|26-123095-dw</guid>
-      <title>[Salem] NSFD 4BED/2.5BATH NSFR Lot 616</title>
-      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1230756&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <guid isPermaLink="false">OR|salem|26-121289-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH Lot 590</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227617&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
-Permit: 26-123095-DW
+Permit: 26-121289-DW
 Issued: 2026-12-17
-Address: 491 PIETRO ST NE, Salem, OR
+Address: 461 REDMOND ST NE, Salem, OR
 Contractor: 
 Valuation: 
 Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-121287-dw</guid>
+      <title>[Salem] NSFD 3BED/2.5BATH Lot 589</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227615&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-121287-DW
+Issued: 2026-12-17
+Address: 465 REDMOND ST NE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-121206-dw</guid>
+      <title>[Salem] NSFD 4BED/3.5BATH New SFR 2748 SF, Garage 529 SF, Entryway 147 SF, Patio 188 SF</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1227530&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-121206-DW
+Issued: 2026-12-17
+Address: 1916 ORCHARD RIDGE RD SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-118312-dw</guid>
+      <title>[Salem] NSFD 4BED/2.5BATH SORRENTO ESTATES LOT 30</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224574&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-118312-DW
+Issued: 2026-12-17
+Address: 6168 EVANGELISTA ST S, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-118310-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH SORRENTO ESTATES LOT 31</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224572&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-118310-DW
+Issued: 2026-12-17
+Address: 6178 EVANGELISTA ST S, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-118300-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 12</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1224562&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-118300-DW
+Issued: 2026-12-17
+Address: 2674 SOAPSTONE AV SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-116071-dw</guid>
+      <title>[Salem] NSFD 5BED/3BATH LANDAU HEIGHTS LOT 11</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1222258&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-116071-DW
+Issued: 2026-12-17
+Address: 2682 SOAPSTONE AV SE, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|salem|26-107664-dw</guid>
+      <title>[Salem] NSFD 4BED/2BATH New Single Family Dwelling</title>
+      <link>https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Structure_Permits/FeatureServer/0/query?where=FOLDERRSN+%3D+1213549&amp;outFields=FOLDERNUMBER%2CPROPERTYADDRESS%2CISSUEDDATE%2CSUBDESCRIPTION%2CWORKDESCRIPTION%2CSTATUS%2CFOLDERDESCRIPTION&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: 26-107664-DW
+Issued: 2026-12-17
+Address: 3769 CROISAN CREEK RD S, Salem, OR
+Contractor: 
+Valuation: 
+Units: </description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">OR|medford|brnw26-03784</guid>
+      <title>[Medford] 1 STY : 3/2</title>
+      <link>https://maps.medfordmaps.org/arcgis/rest/services/Public/HousingProduction_Service/FeatureServer/1/query?where=PERMIT_NO+%3D+%27BRNW26-03784%27&amp;outFields=PERMIT_NO%2Cissued%2Csite_addr%2Cpermitsubtype%2Cstatus_1%2CHOUSING_TYPE%2CHOUSING_UNITS&amp;returnGeometry=false&amp;f=html</link>
+      <description>Category: SINGLE_FAMILY
+Score: 15
+Permit: BRNW26-03784
+Issued: 2026-12-17
+Address: 3726 LUCHU ST, Medford, OR
+Contractor: 
+Valuation: 
+Units: 1</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -483,7 +511,7 @@ Units: </description>
     <item>
       <guid isPermaLink="false">OR|redmond|711-26-002161-dwl</guid>
       <title>[Redmond] NEW SFD 1946 SQ FT DWL W/ 415 SQ FT GARAGE AND 132 SQ FT PORCH/COVERED PATIO (4 BED/2 BATH)</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-04&amp;EndDate=2026-12-18&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-04&amp;EndDate=2026-12-18&amp;sort=permitID&amp;sortdir=ASC&amp;page=7</link>
       <description>Category: SINGLE_FAMILY
 Score: 20
 Permit: 711-26-002161-DWL
@@ -668,7 +696,7 @@ Units: 1</description>
     <item>
       <guid isPermaLink="false">OR|deschutes county|247-26-004885-dwl</guid>
       <title>[Deschutes County] NEW SFD</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-04&amp;EndDate=2026-12-18&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
+      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-04&amp;EndDate=2026-12-18&amp;sort=permitID&amp;sortdir=ASC&amp;page=2</link>
       <description>Category: SINGLE_FAMILY
 Score: 15
 Permit: 247-26-004885-DWL
@@ -3733,39 +3761,6 @@ Issued: 2026-10-19
 Address: 61228 SE WAGYU DR, BEND, OR 97702
 Contractor: Stone Bridge Homes NW, LLC
 Valuation: 558431.31
-Units: </description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605764</guid>
-      <title>[Bend] Brooksmill HS 6_ Cypress Farmhouse_ GR_ Combo Building Permit 
-
-*No expired or conditions, see comments**SF
-*CoB water district**SF</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605764
-Issued: 2026-10-19
-Address: 1232 SW BONNIEWOOD PL, BEND, OR 97702
-Contractor: Lennar Northwest LLC
-Valuation: 406129.73
-Units: </description>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|bend|prnc202605462</guid>
-      <title>[Bend] PT357 - TBD NE Petrosa Ave - Single Family Dwelling
-COB 3/4 wm
-no expired conditions chw</title>
-      <link>https://services5.arcgis.com/JisFYcK2mIVg9ueP/arcgis/rest/services/Permits_and_Contractors_Table/FeatureServer/0</link>
-      <description>Category: SINGLE_FAMILY
-Score: 23
-Permit: PRNC202605462
-Issued: 2026-10-19
-Address: 3878 NE PETROSA AVE, BEND, OR 97701
-Contractor: PAHLISCH HOMES
-Valuation: 422022.15
 Units: </description>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
     </item>

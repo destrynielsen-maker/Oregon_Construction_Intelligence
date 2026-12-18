@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:33:35+00:00",
+  "generated_at": "2026-12-18T18:31:31+00:00",
   "builders": [
     {
       "contractor": "Lennar Northwest LLC",
@@ -135,11 +135,11 @@
     },
     {
       "contractor": "LENNAR NORTHWEST LLC",
-      "permits_90d": 4,
-      "single_family": 3,
+      "permits_90d": 5,
+      "single_family": 4,
       "multifamily": 1,
       "commercial": 0,
-      "combined_valuation": 1425509.73,
+      "combined_valuation": 1811255.77,
       "jurisdictions": [
         "Eugene",
         "Redmond"
