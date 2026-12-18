@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:44:38+00:00",
+  "generated_at": "2026-12-18T00:41:40+00:00",
   "builders": [
     {
       "contractor": "Lennar Northwest LLC",
@@ -15,11 +15,11 @@
     },
     {
       "contractor": "PAHLISCH HOMES",
-      "permits_90d": 20,
-      "single_family": 16,
+      "permits_90d": 19,
+      "single_family": 15,
       "multifamily": 4,
       "commercial": 0,
-      "combined_valuation": 8422702.43,
+      "combined_valuation": 7917282.98,
       "jurisdictions": [
         "Bend"
       ],
@@ -165,18 +165,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 1034886.54,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 23
-    },
-    {
-      "contractor": "MONTEVISTA HOMES",
-      "permits_90d": 3,
-      "single_family": 3,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 954681.75,
       "jurisdictions": [
         "Bend"
       ],
@@ -351,6 +339,18 @@
         "Deschutes County"
       ],
       "top_score": 45
+    },
+    {
+      "contractor": "MONTEVISTA HOMES",
+      "permits_90d": 2,
+      "single_family": 2,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 631407.3700000001,
+      "jurisdictions": [
+        "Bend"
+      ],
+      "top_score": 23
     },
     {
       "contractor": "AKAMAI BUILDERS LLC",
@@ -719,18 +719,6 @@
       "multifamily": 0,
       "commercial": 0,
       "combined_valuation": 644746.21,
-      "jurisdictions": [
-        "Bend"
-      ],
-      "top_score": 28
-    },
-    {
-      "contractor": "CTL CONSTRUCTION, INC.",
-      "permits_90d": 1,
-      "single_family": 1,
-      "multifamily": 0,
-      "commercial": 0,
-      "combined_valuation": 642665.09,
       "jurisdictions": [
         "Bend"
       ],
