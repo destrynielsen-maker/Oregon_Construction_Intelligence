@@ -28,6 +28,21 @@ REVIEW_FIELDS = ("issued_date", "address", "permit_type", "building_use", "proje
 LAYOUTS = {"csv": ".csv", "xlsx": ".xlsx", "malheur-monthly-pdf": ".pdf"}
 
 
+# Only the STR/DWL codes established by the Ontario and Pendleton collectors.
+# An ID can contradict the manifest. It cannot supply an issuing authority.
+_EPERMITTING_ISSUERS = {"124": "Baker City", "489": "La Grande", "653": "Ontario", "673": "Pendleton"}
+
+
+def _check_issuer_code(number, issuer):
+    match = re.fullmatch(r"([0-9]{3})-[0-9]{2}-[0-9]{6}-(?:STR|DWL)", number, re.IGNORECASE)
+    if not match:
+        return
+    expected = _EPERMITTING_ISSUERS.get(match[1])
+    recognized = any(issuer.strip().casefold() == name.casefold() for name in _EPERMITTING_ISSUERS.values())
+    if (expected or recognized) and issuer != expected:
+        raise ValueError("permit code conflicts with verified issuer")
+
+
 def _iso_day(value):
     if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
         raise ValueError("report period must use YYYY-MM-DD")
@@ -89,6 +104,7 @@ def _permit(cells, manifest, start, end, epoch_1904):
         issuer = manifest["fixed_issuer"]
     if not issuer:
         raise ValueError("issuer did not match a verified authority")
+    _check_issuer_code(number, issuer)
     day_format = manifest.get("date_format", "%Y-%m-%d")
     issued = _day(cells["issued_date"], day_format, epoch_1904)
     if not start <= issued <= end:

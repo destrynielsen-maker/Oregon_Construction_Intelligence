@@ -32,7 +32,7 @@ def manifest(data, **options):
     return result
 
 
-def xlsx():
+def xlsx(number="00012"):
     sheet_ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
     rel_ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
     values = ["Permit ID", "Issue Date", "Type", "Site", "Description"]
@@ -51,11 +51,45 @@ def xlsx():
         workbook.writestr("xl/_rels/workbook.xml.rels", '<Relationships><Relationship Id="rId7" '
                           'Target="/xl/worksheets/report.xml"/></Relationships>')
         workbook.writestr("xl/worksheets/report.xml", sheet)
-        workbook.writestr("xl/sharedStrings.xml", f'<sst xmlns="{sheet_ns}"><si><t>00012</t></si></sst>')
+        workbook.writestr("xl/sharedStrings.xml", f'<sst xmlns="{sheet_ns}"><si><t>{number}</t></si></sst>')
     return buffer.getvalue()
 
 
 class AuthorizedImportTest(unittest.TestCase):
+    def test_issuer_codes_check_both_directions_without_assigning_an_agency(self):
+        for code, city in (("124", "Baker City"), ("489", "La Grande"), ("653", "Ontario"), ("673", "Pendleton")):
+            with self.subTest(city=city):
+                valid = ROW.replace(b"124-", code.encode() + b"-").replace(b"Baker City,", b"City,")
+                other_code = valid.replace(code.encode() + b"-26-", b"879-26-").replace(b"-STR", b"-dwl")
+                other_issuer = valid.replace(b"City,", b"County,")
+                data = HEADER + valid + other_code + other_issuer
+                profile = manifest(data, issuers={"City": city, "County": "Umatilla County"}, expected_rows=3)
+                out = preview(data, profile, {}, TODAY)
+                self.assertEqual([p["jurisdiction"] for p in out["additions"]], [city])
+                self.assertEqual(out["rejected"], [
+                    {"row": n, "reason": "permit code conflicts with verified issuer"} for n in (3, 4)
+                ])
+                saved = Permit.from_dict(out["additions"][0])
+                replay = preview(data, profile, {saved.key: saved}, TODAY)
+                self.assertEqual(replay["unchanged_ids"], [saved.key])
+                self.assertEqual(list(replay["record_evidence"]), [saved.key])
+                self.assertEqual((replay["additions"], replay["corrections"]), ([], []))
+                self.assertEqual(replay["rejected"], out["rejected"])
+
+    def test_fixed_issuer_conflict_and_unrelated_issuer(self):
+        data = xlsx("879-26-000001-DWL")
+        profile = manifest(data, layout="xlsx", sheet="Issued", issuers=None,
+                           fixed_issuer="Pendleton", issued_only=True,
+                           columns={"permit_number": "Permit ID", "issued_date": "Issue Date",
+                                    "permit_type": "Type", "address": "Site", "description": "Description"})
+        out = preview(data, profile, {}, TODAY)
+        self.assertEqual(out["rejected"], [{"row": 2, "reason": "permit code conflicts with verified issuer"}])
+        self.assertEqual((out["additions"], out["corrections"], out["record_evidence"]), ([], [], {}))
+        alias = preview(data, {**profile, "fixed_issuer": " pendleton "}, {}, TODAY)
+        self.assertEqual(alias["rejected"], out["rejected"])
+        other = preview(data, {**profile, "fixed_issuer": "Umatilla County"}, {}, TODAY)
+        self.assertEqual([p["jurisdiction"] for p in other["additions"]], ["Umatilla County"])
+
     def test_new_work_is_not_always_a_new_building(self):
         # Synthetic mixed register. All seven rows are issued and reviewed.
         # Only three authorize a primary building.
