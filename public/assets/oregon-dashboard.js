@@ -40,6 +40,9 @@
     timeZone: 'America/Denver', month: 'short', day: 'numeric', year: 'numeric',
     hour: 'numeric', minute: '2-digit', timeZoneName: 'short',
   });
+  const mountainDate = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Denver', year: 'numeric', month: '2-digit', day: '2-digit'
+  });
   const state = {
     records: [], byKey: new Map(), health: new Map(), matches: [], page: 0, sort: 'issued',
     direction: 'desc', ready: false
@@ -216,14 +219,15 @@
       return {from: controls.issuedFrom.value, through: controls.issuedTo.value, custom: true};
     }
     const rollingDays = Number(controls.days.value);
-    let cutoff = '';
-    if (rollingDays) {
-      const date = new Date();
-      date.setDate(date.getDate() - rollingDays);
-      cutoff = date.toISOString().slice(0, 10);
-    }
+    if (!rollingDays) return {from: '', through: '', custom: false};
+
+    // Count today as day one. Use UTC only for calendar arithmetic across DST changes.
+    const {year, month, day} = Object.fromEntries(
+      mountainDate.formatToParts(new Date()).map(({type, value}) => [type, value])
+    );
+    const start = new Date(Date.UTC(Number(year), Number(month) - 1, Number(day) - rollingDays + 1));
     return {
-      from: cutoff, through: '', custom: false
+      from: start.toISOString().slice(0, 10), through: [year, month, day].join('-'), custom: false
     };
   }
 
@@ -242,7 +246,7 @@
     const parts = [];
     if (from || through) {
       const period = from && through ? from + ' through ' + through : from ? 'Since ' + from : 'Through ' + through;
-      parts.push(custom ? 'Custom dates · ' + period : period);
+      parts.push(custom ? 'Custom dates · ' + period : period + ' (Mountain calendar)');
     }
     if (basis) parts.push(basis === 'official' ? 'Official issue dates' : 'First observed issued dates');
     if (status) parts.push('Source status · ' + status);
