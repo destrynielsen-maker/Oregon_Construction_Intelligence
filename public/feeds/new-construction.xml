@@ -5,6 +5,20 @@
     <link>https://destrynielsen-maker.github.io/Oregon_Construction_Intelligence/</link>
     <description>Oregon new-construction permit intelligence</description>
     <item>
+      <guid isPermaLink="false">OR|beaverton|r2026-04730</guid>
+      <title>[Beaverton] Scholls Heights Lot 24  2603G</title>
+      <link>https://prod.buildinginbeaverton.org/lookup-record</link>
+      <description>Category: SINGLE_FAMILY
+Score: 25
+Permit: R2026-04730
+Issued: 2026-12-18
+Address: 12360 SW SILVERTIP ST BEAVERTON OR 97007
+Contractor: Pacific Lifestyle Homes
+Valuation: 533953.59
+Units: </description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="false">OR|redmond|711-26-002158-dwl</guid>
       <title>[Redmond] NEW SFD 1916 SQ FT DWL W/ 648 SQ FT GARAGE AND 74 SQ FT PORCH/COVERED PATIO (3 BED/2 BATH)</title>
       <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&amp;EndDate=2026-12-19&amp;sort=permitID&amp;sortdir=ASC&amp;page=6</link>
@@ -3826,20 +3840,6 @@ Issued: 2026-11-10
 Address: 829 N 4TH ST, NYSSA, OR 97913
 Contractor: 
 Valuation: 277194.86
-Units: 1</description>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="false">OR|deschutes county|247-26-001733-dwl</guid>
-      <title>[Deschutes County] NSFD W/ ATTACHED GARAGE</title>
-      <link>https://webapps.deschutes.org/CDDPermits/?StartDate=2026-11-10&amp;EndDate=2026-11-24&amp;sort=permitID&amp;sortdir=ASC&amp;page=1</link>
-      <description>Category: SINGLE_FAMILY
-Score: 15
-Permit: 247-26-001733-DWL
-Issued: 2026-11-10
-Address: 18876 CHOCTAW RD BEND, OR 97702
-Contractor: 
-Valuation: 375416.37
 Units: 1</description>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     </item>

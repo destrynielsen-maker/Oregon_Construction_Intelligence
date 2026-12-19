@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:40:37+00:00",
+  "generated_at": "2026-12-19T06:34:07+00:00",
   "builders": [
     {
       "contractor": "Lennar Northwest LLC",
@@ -855,6 +855,18 @@
         "Eugene"
       ],
       "top_score": 53
+    },
+    {
+      "contractor": "Pacific Lifestyle Homes",
+      "permits_90d": 1,
+      "single_family": 1,
+      "multifamily": 0,
+      "commercial": 0,
+      "combined_valuation": 533953.59,
+      "jurisdictions": [
+        "Beaverton"
+      ],
+      "top_score": 25
     },
     {
       "contractor": "A & E PLUMBING LLC",
