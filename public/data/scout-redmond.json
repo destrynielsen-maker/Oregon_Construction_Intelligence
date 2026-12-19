@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:34:07+00:00",
+  "generated_at": "2026-12-19T12:31:11+00:00",
   "issuer": "Redmond",
   "permits": [
     {
@@ -24,7 +24,7 @@
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-18T18:31:31+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000650-dwl",
@@ -42,13 +42,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=6",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-17T08:40:42+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000654-dwl",
@@ -72,7 +72,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-15T12:40:22+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000653-dwl",
@@ -96,7 +96,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-15T12:40:22+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000652-dwl",
@@ -120,7 +120,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-12T12:38:25+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-002161-dwl",
@@ -138,13 +138,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=6",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=7",
       "classification": "SINGLE_FAMILY",
       "qualifies": true,
       "score": 20,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-001943-dwl",
@@ -168,7 +168,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000651-dwl",
@@ -192,7 +192,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T08:50:16+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000649-dwl",
@@ -210,13 +210,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=6",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-000648-dwl",
@@ -234,13 +234,13 @@
       "owner": null,
       "status": "Permit Issued",
       "source_name": "Deschutes County Building Permits, City of Redmond",
-      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=5",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=6",
       "classification": "MULTIFAMILY",
       "qualifies": true,
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-08T12:35:09+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-001988-dwl",
@@ -264,7 +264,7 @@
       "score": 50,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-002100-str",
@@ -288,7 +288,7 @@
       "score": 45,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-25-002422-str",
@@ -312,7 +312,7 @@
       "score": 55,
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-11T18:07:46+00:00",
-      "last_seen_at": "2026-12-19T06:34:07+00:00"
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     },
     {
       "key": "OR|redmond|711-26-001296-dwl",
@@ -433,6 +433,30 @@
       "new_construction_confidence": "HIGH",
       "first_seen_at": "2026-12-05T23:06:40+00:00",
       "last_seen_at": "2026-12-08T19:30:24+00:00"
+    },
+    {
+      "key": "OR|redmond|711-26-001816-dwl",
+      "state": "OR",
+      "jurisdiction": "Redmond",
+      "permit_number": "711-26-001816-DWL",
+      "issued_date": "2026-12-18",
+      "permit_type": "New - Single Family Dwelling",
+      "building_use": "Single Family Dwelling",
+      "project_name": "NEW SFD ATTACHED (ZERO LOT LINE) ***TOWNHOME*** 1772 SQ FT DWL W/ 227 SQ FT GARAGE AND 55 SQ FT PATIO (3 BED/3 BATH)",
+      "address": "727 NW WALNUT PL REDMOND, OR 97756",
+      "units": 1,
+      "valuation": 329817.83,
+      "contractor": "LENNAR NORTHWEST LLC",
+      "owner": null,
+      "status": "Permit Issued",
+      "source_name": "Deschutes County Building Permits, City of Redmond",
+      "source_url": "https://webapps.deschutes.org/CDDPermits/?StartDate=2026-12-05&EndDate=2026-12-19&sort=permitID&sortdir=ASC&page=6",
+      "classification": "MULTIFAMILY",
+      "qualifies": true,
+      "score": 45,
+      "new_construction_confidence": "HIGH",
+      "first_seen_at": "2026-12-19T12:31:11+00:00",
+      "last_seen_at": "2026-12-19T12:31:11+00:00"
     }
   ]
 }

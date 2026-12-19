@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:34:07+00:00",
+  "generated_at": "2026-12-19T12:31:11+00:00",
   "builders": [
     {
       "contractor": "Lennar Northwest LLC",
@@ -86,6 +86,19 @@
       "top_score": 48
     },
     {
+      "contractor": "LENNAR NORTHWEST LLC",
+      "permits_90d": 6,
+      "single_family": 4,
+      "multifamily": 2,
+      "commercial": 0,
+      "combined_valuation": 2141073.6,
+      "jurisdictions": [
+        "Eugene",
+        "Redmond"
+      ],
+      "top_score": 45
+    },
+    {
       "contractor": "HIVE DEVELOPMENT LLC",
       "permits_90d": 6,
       "single_family": 5,
@@ -132,19 +145,6 @@
         "Bend"
       ],
       "top_score": 53
-    },
-    {
-      "contractor": "LENNAR NORTHWEST LLC",
-      "permits_90d": 5,
-      "single_family": 4,
-      "multifamily": 1,
-      "commercial": 0,
-      "combined_valuation": 1811255.77,
-      "jurisdictions": [
-        "Eugene",
-        "Redmond"
-      ],
-      "top_score": 45
     },
     {
       "contractor": "Momentasize Construction Inc.",
